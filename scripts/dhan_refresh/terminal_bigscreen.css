@@ -125,3 +125,18 @@
 #pg-mon .bk b{font:700 17px var(--mono,monospace)} #pg-mon .bk small{font-size:10.5px;color:var(--mute)}
 #pg-mon table.cm td{text-align:center;min-width:46px}
 :root[data-theme="light"] #pg-mon .it{color:#000}
+
+/* Value tab: how to invest in an index (terminal_invest.js) */
+#ivx{display:flex;flex-direction:column;gap:8px;border:1px solid var(--accent);padding:10px;margin:6px 0 10px;background:var(--panel)}
+#ivx .ivchips{gap:4px}#ivx .chip.on{background:var(--accent);color:#000;border-color:var(--accent)}
+#ivx .ivhd{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between}
+#ivx .ivhd h3{margin:0;font:700 18px var(--mono,monospace);color:var(--accent);border:0;padding:0}
+#ivx .ivv{display:flex;gap:8px;align-items:baseline}#ivx .ivv b{font-size:16px}
+#ivx .ivwarn{margin:0;padding:6px 10px;border-left:3px solid var(--warn);background:color-mix(in srgb,var(--warn) 10%,transparent);font-size:13px}
+#ivx .ivhow{margin:0;padding:8px 10px;border-left:3px solid var(--up);background:color-mix(in srgb,var(--up) 8%,transparent);font-size:13.5px;line-height:1.5}
+#ivx table{font-size:12.5px}#ivx td,#ivx th{padding:4px 6px;vertical-align:top}#ivx td .sm{font-size:11px;color:var(--mute);white-space:normal;max-width:300px}
+#ivx tr.bestr td{background:color-mix(in srgb,var(--up) 12%,transparent)!important}
+#ivx tr.sipr td{opacity:.85}
+#ivx .ivh4{margin:6px 0 0;font:700 12px var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:#ffcf80}
+#ivx .ivm tr.go{cursor:pointer}
+#vm .dbar.ivlink .dl{text-decoration:underline dotted;cursor:pointer}

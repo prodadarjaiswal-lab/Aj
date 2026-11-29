@@ -577,7 +577,8 @@ def build_site(site: Path, root: Path = ROOT) -> dict:
         spk = {}
     spk_js = json.dumps(spk, separators=(",", ":"))
     news_js = json.dumps(_load(root / "docs/news.json") or {}, separators=(",", ":")).replace("</", "<\\/")
-    html = html[:j] + f"<script>window.SPK={spk_js};window.NEWS={news_js};window.LAB=/*LAB*/{lab_js}/*LAB*/;window.MACRO=/*MACRO*/{mac_js}/*MACRO*/;window.PLAY=/*PLAY*/{play_js}/*PLAY*/;window.MVIEW=/*MVIEW*/{mv_js}/*MVIEW*/;</script>\n<script>\n" + VALUE_JS + "\n</script>\n<script>\n" + AZ_JS.read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[j:]
+    iinv_js = json.dumps(_load(root / "docs/index-invest.json") or {}, separators=(",", ":")).replace("</", "<\\/")
+    html = html[:j] + f"<script>window.SPK={spk_js};window.NEWS={news_js};window.IINV={iinv_js};window.LAB=/*LAB*/{lab_js}/*LAB*/;window.MACRO=/*MACRO*/{mac_js}/*MACRO*/;window.PLAY=/*PLAY*/{play_js}/*PLAY*/;window.MVIEW=/*MVIEW*/{mv_js}/*MVIEW*/;</script>\n<script>\n" + VALUE_JS + "\n</script>\n<script>\n" + AZ_JS.read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[j:]
     # Terminal look: dark by default; the button in the tab bar switches light/dark and the choice is kept in this browser.
     html = html.replace('<div class="tabs" role="tablist">',
                         '<div class="tabs" role="tablist"><button class="tab" id="thbtn" title="Light or dark" aria-label="Switch light or dark">Light</button>', 1)
@@ -593,7 +594,7 @@ def build_site(site: Path, root: Path = ROOT) -> dict:
     html = html.replace("</style>", (here / "terminal_bigscreen.css").read_text(encoding="utf-8") + "\n</style>", 1)
     k = html.rfind("</body>")
     k = k if k >= 0 else len(html)
-    html = html[:k] + "<script>\n" + (here / "terminal_bigscreen.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_monitor.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[k:]
+    html = html[:k] + "<script>\n" + (here / "terminal_bigscreen.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_invest.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_monitor.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[k:]
     for must in ('data-t="stk"', 'data-t="ide"', 'const sk=t==="stk",ide=t==="ide"', 'h==="stocks"', 'data-t="term"', 'id="term"', '"term","screener"', 'h==="term"', 'data-t="pf"', 'id="allsel"', 'id="az"', '"pf","az"'):
         if must not in html:
             raise RuntimeError(f"desk page changed shape; could not insert the Terminal tab ({must})")
