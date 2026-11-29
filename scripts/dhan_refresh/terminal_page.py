@@ -578,7 +578,8 @@ def build_site(site: Path, root: Path = ROOT) -> dict:
     spk_js = json.dumps(spk, separators=(",", ":"))
     news_js = json.dumps(_load(root / "docs/news.json") or {}, separators=(",", ":")).replace("</", "<\\/")
     iinv_js = json.dumps(_load(root / "docs/index-invest.json") or {}, separators=(",", ":")).replace("</", "<\\/")
-    html = html[:j] + f"<script>window.SPK={spk_js};window.NEWS={news_js};window.IINV={iinv_js};window.LAB=/*LAB*/{lab_js}/*LAB*/;window.MACRO=/*MACRO*/{mac_js}/*MACRO*/;window.PLAY=/*PLAY*/{play_js}/*PLAY*/;window.MVIEW=/*MVIEW*/{mv_js}/*MVIEW*/;</script>\n<script>\n" + VALUE_JS + "\n</script>\n<script>\n" + AZ_JS.read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[j:]
+    fpick_js = json.dumps(_load(root / "journal/factor-picks.json") or {}, separators=(",", ":")).replace("</", "<\\/")
+    html = html[:j] + f"<script>window.SPK={spk_js};window.NEWS={news_js};window.IINV={iinv_js};window.FPICK={fpick_js};window.LAB=/*LAB*/{lab_js}/*LAB*/;window.MACRO=/*MACRO*/{mac_js}/*MACRO*/;window.PLAY=/*PLAY*/{play_js}/*PLAY*/;window.MVIEW=/*MVIEW*/{mv_js}/*MVIEW*/;</script>\n<script>\n" + VALUE_JS + "\n</script>\n<script>\n" + AZ_JS.read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[j:]
     # Terminal look: dark by default; the button in the tab bar switches light/dark and the choice is kept in this browser.
     html = html.replace('<div class="tabs" role="tablist">',
                         '<div class="tabs" role="tablist"><button class="tab" id="thbtn" title="Light or dark" aria-label="Switch light or dark">Light</button>', 1)
