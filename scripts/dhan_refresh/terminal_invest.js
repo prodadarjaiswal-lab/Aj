@@ -36,7 +36,7 @@ function drill(name){const b=V.idx[name];if(!b)return"";cur=name;const iv=IV[nam
       Its worst month in the test would be <b class="down">${R(best.worst_m_rs)}</b> at this size and its deepest fall <b class="down">${R(best.mdd_rs)}</b>. That is an investment's risk, not a trade's: to keep even the worst month under your Rs ${F(ml,0)} max loss, invest at most <b>${R(cap1)}</b>.</p>`})():"";
   const M=members(b);
   return `<div class="ivhd"><div><h3>${E(name)}</h3><span class="sm">${E(b.from)} to ${E(b.to)} · ${b.years} years of daily closes${b.etf?` · ETF ${E(b.etf)}`:" · no index ETF in our list; use an index fund or the stocks below"}</span></div>
-   ${iv?`<div class="ivv"><b class="${iv.pct>0.67?"up":iv.pct<0.33?"down":"warn"}">${iv.pct>0.67?"Cheap":iv.pct<0.33?"Expensive":"Fair"}</b><span class="sm">P/E ${F(iv.pe,1)} vs usual ${F(iv.med,1)} · risk premium cheaper than ${Math.round(iv.pct*100)}% of its history</span></div>`:""}
+   ${iv?`<div class="ivv"><b class="${iv.pct>0.67?"up":iv.pct<0.33?"down":"warn"}">${iv.pct>0.67?"Undervalued":iv.pct<0.33?"Overvalued":"Fair"}</b><span class="sm">P/E ${F(iv.pe,1)} vs usual ${F(iv.med,1)} · risk premium cheaper than ${Math.round(iv.pct*100)}% of its history</span></div>`:""}
    <button class="chip" data-ivclose="1">Close</button></div>
    ${b.provisional?`<p class="ivwarn">Provisional: ${E(b.why)}.</p>`:`<p class="sm"><b>Why this pick:</b> ${E(b.why)}.</p>`}
    ${how}

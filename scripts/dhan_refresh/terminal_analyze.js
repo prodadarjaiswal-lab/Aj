@@ -296,7 +296,7 @@ function sum(){const el=$("tm-sum");if(!el)return;const R=WK.stocks||[],PK=picks
 /* Terminal tab: what is likely next, in four tiles, then how the desk trades (ADARSH 27 Nov: forward-looking, decisive) */
 function nextView(){const host=document.querySelector("#term .twrap");if(!host||$("tm-next"))return;const V=window.MVIEW||{},Y=window.PLAY||{},M=window.MACRO||{},K=V.desk||{};
   const pc=(x,d=1)=>x==null?"–":(x>0?"+":"")+(x*100).toFixed(d)+"%";const vx=V.vix,mv=(M.view||{}),q=mv.pct;
-  const val=q==null?null:q<0.33?["Expensive","down","Don't chase; add only on dips."]:q>0.67?["Cheap","up","Accumulate quality on weakness."]:["Fair","","Be selective."];
+  const val=q==null?null:q<0.33?["Overvalued","down","Don't chase; add only on dips."]:q>0.67?["Undervalued","up","Accumulate quality on weakness."]:["Fair","","Be selective."];
   const fav=(Y.use||[]).slice(0,2).map(x=>x.name),bad=(Y.avoid||[]).slice(0,1).map(x=>x.name);
   const t=[];
   t.push(`<div><h4>Market type</h4><b class="big">${E(String(V.label||V.regime_text||Y.label||"–").split(":")[0])}</b><p>Nifty ${pc(V.r63!=null?V.r63:V.nifty_r63)} over 3 months, ${pc(V.vs200!=null?V.vs200:V.nifty_vs200)} vs its 200-day.</p></div>`);
@@ -559,19 +559,19 @@ try{const r=document.getElementById("research"),t=document.getElementById("tm-ey
    and a Damodaran-style valuation of indices and their ETFs on the Terminal tab ---------- */
 const ETF_IDX={NIFTYBEES:"Nifty 50",BANKBEES:"Nifty Bank",ITBEES:"Nifty IT",PSUBNKBEES:"Nifty PSU Bank"};
 function ivRows(){const I=((window.MACRO||{}).idxval)||[];return I.map(x=>Object.assign({},x,{etf:Object.keys(ETF_IDX).find(k=>ETF_IDX[k]===x.name)||null,
-  v:x.pct>0.67?["Cheap","up"]:x.pct<0.33?["Expensive","down"]:["Fair","warn"]})).sort((a,b)=>b.pct-a.pct)}
+  v:x.pct>0.67?["Undervalued","up"]:x.pct<0.33?["Overvalued","down"]:["Fair","warn"]})).sort((a,b)=>b.pct-a.pct)}
 function recs(){const mv=$("tm-move");if(!mv||$("tm-rec"))return;
   const row=document.createElement("div");row.id="tm-row";mv.parentNode.insertBefore(row,mv);row.appendChild(mv);
-  const vp=(window.DAMV||[]).slice(0,4),near=vp.length?[]:(window.DAMN||[]).slice(0,3),seen=new Set(),tp=techPicks(12).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,4),IV=ivRows(),cheapIdx=IV.filter(x=>x.v[0]==="Cheap").slice(0,2),bestIdx=cheapIdx.length?[]:IV.slice(0,1);
+  const vp=(window.DAMV||[]).slice(0,4),near=vp.length?[]:(window.DAMN||[]).slice(0,3),seen=new Set(),tp=techPicks(12).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,4),IV=ivRows(),cheapIdx=IV.filter(x=>x.v[0]==="Undervalued").slice(0,2),bestIdx=cheapIdx.length?[]:IV.slice(0,1);
   const ch=s=>{const d=dayChg(s);return `<span class="dv ${d.c>0?"up":d.c<0?"down":""}">${d.c==null?"":P(d.c,2)}</span>`};
   const vr=z=>`<button class="rk" data-mk="${E(z.s)}"><span class="rn">${E(z.s)}</span>${ch(z.s)}<span class="rl">${E(z.line)}</span></button>`;
   const ir=x=>`<button class="rk" data-mk="${E(x.etf||x.name)}"><span class="rn">${E(x.etf?x.etf+" ("+x.name+")":x.name)}</span>${ch(x.etf||x.name)}<span class="rl">${x.v[0]}: risk premium cheaper than ${Math.round(x.pct*100)}% of its history · P/E ${F(x.pe,1)} vs usual ${F(x.med,1)}</span></button>`;
   const tr=z=>`<button class="rk" data-mk="${E(z.s)}"><span class="rn">${E(z.s)}</span>${ch(z.s)}<span class="rl">${E(SETUPS[z.k]||z.k)} · target first ${Math.round(z.m.tf*100)}%, stop first ${Math.round(z.m.sf*100)}% · ${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}R</span><span class="rl">Entry ${F(z.pl.e)} · <b class="down">Stop ${F(z.pl.st)}</b> · <b class="up">Target ${F(z.pl.tg)}</b> · Qty ${z.qty}</span></button>`;
   const d=document.createElement("div");d.id="tm-rec";d.className="pnl";
   d.innerHTML=`<div class="head"><h2>Recommendations</h2><span class="sm">tap any to analyze</span></div>
-   <div class="rt2"><div class="rtile"><h4>Value picks <span class="sm">Damodaran tests · hold 1–3 years</span></h4>${vp.map(vr).join("")}${near.length?`<p class="sm">No stock passes all three value tests today. Closest: earn well above their cost of capital, low debt, priced below value, but by less than 25%.</p>${near.map(vr).join("")}`:""}${cheapIdx.map(ir).join("")}${bestIdx.length?`<p class="sm">No index is cheap against its own history. Least expensive:</p>${bestIdx.map(ir).join("")}`:""}</div>
-   <div class="rtile"><h4>Technical picks <span class="sm">setups · up to 15 sessions</span></h4>${tp.map(tr).join("")||'<p class="sm">No setup that suits this market fired on the last close.</p>'}</div></div>
-   <p class="sm">Value and technical are separate lists. Qty from Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)} capital. Detail: Value and Technical tabs.</p>`;
+   <div class="rt2"><div class="rtile"><h4>Value discount picks <span class="sm">Damodaran tests · hold 1–3 years</span></h4>${vp.map(vr).join("")}${near.length?`<p class="sm">No stock passes all three value tests today. Closest: earn well above their cost of capital, low debt, priced below value, but by less than 25%.</p>${near.map(vr).join("")}`:""}${cheapIdx.map(ir).join("")}${bestIdx.length?`<p class="sm">No index is undervalued against its own history. Least overvalued:</p>${bestIdx.map(ir).join("")}`:""}</div>
+   <div class="rtile"><h4>Momentum picks <span class="sm">setups · up to 15 sessions</span></h4>${tp.map(tr).join("")||'<p class="sm">No setup that suits this market fired on the last close.</p>'}</div></div>
+   <p class="sm">Value discount and momentum picks are separate lists. Qty from Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)} capital. Detail: Value and Technical tabs.</p>`;
   row.appendChild(d)}
 function idxVal(){const host=$("tm-row");if(!host||$("tm-iv"))return;const R=ivRows();if(!R.length)return;const M=window.MACRO||{};
   const etfNote={JUNIORBEES:"Next 50: no index P/E feed yet",CPSEETF:"CPSE: no index P/E feed yet",MON100:"Nasdaq 100: US index, not valued here",GOLDBEES:"Gold: no earnings, so it can only be priced, not valued",SILVERBEES:"Silver: no earnings, priced not valued",LIQUIDBEES:"Liquid: cash, earns about the overnight rate"};
@@ -579,11 +579,11 @@ function idxVal(){const host=$("tm-row");if(!host||$("tm-iv"))return;const R=ivR
   d.innerHTML=`<div class="head"><h2>What indices and ETFs are worth</h2><span class="sm">10-year bond ${M.gsec!=null?F(M.gsec,2)+"%":"–"} · cheapest first</span></div>
    <div class="scroll"><table class="rt"><tr><th>Index</th><th>ETF</th><th class="n">P/E (usual)</th><th class="n">Earnings yield</th><th class="n">Risk premium (usual)</th><th class="n">Cheaper than</th><th>Verdict</th></tr>
    ${R.map(x=>`<tr class="go" data-mk="${E(x.etf||x.name)}"><td>${E(x.name.replace(/^Nifty /,"Nifty "))}</td><td>${x.etf?`<button class="lnk" data-mk="${E(x.etf)}">${E(x.etf)}</button>`:'<span class="sm">–</span>'}</td><td class="n">${F(x.pe,1)} <span class="sm">(${F(x.med,1)})</span></td><td class="n">${(x.ey*100).toFixed(1)}%</td><td class="n">${(x.erp*100).toFixed(1)}% <span class="sm">(${(x.erp_med*100).toFixed(1)}%)</span></td><td class="n">${Math.round(x.pct*100)}% of ${x.n} months</td><td><b class="${x.v[1]}">${x.v[0]}</b></td></tr>`).join("")}</table></div>
-   <p class="sm">Damodaran's way to value a market: the risk premium is the earnings yield (1 ÷ P/E) plus the growth the index can sustain (ROE × retained profit) minus the risk-free rate (the 10-year bond less India's default spread, ${R[0].rf!=null?(R[0].rf*100).toFixed(1)+"%":"–"}). A higher premium than usual means you are paid more to own stocks, so the index is cheaper. Each index is ranked against its own monthly history, because sectors like FMCG always trade at high P/Es. Cheap = cheaper than two-thirds of its history, Expensive = dearer than two-thirds. P/E is NSE's last published figure scaled to today's price (${E(M.asof||"")}). An index ETF is worth what its index is worth. ${Object.values(etfNote).join(". ")}.</p>`;
+   <p class="sm">Damodaran's way to value a market: the risk premium is the earnings yield (1 ÷ P/E) plus the growth the index can sustain (ROE × retained profit) minus the risk-free rate (the 10-year bond less India's default spread, ${R[0].rf!=null?(R[0].rf*100).toFixed(1)+"%":"–"}). A higher premium than usual means you are paid more to own stocks, so the index is cheaper. Each index is ranked against its own monthly history, because sectors like FMCG always trade at high P/Es. Undervalued = cheaper than two-thirds of its history, Overvalued = dearer than two-thirds. P/E is NSE's last published figure scaled to today's price (${E(M.asof||"")}). An index ETF is worth what its index is worth. ${Object.values(etfNote).join(". ")}.</p>`;
   host.parentNode.insertBefore(d,host.nextSibling);
   d.addEventListener("click",e=>{const b=e.target.closest("[data-mk]");if(b&&window.azGo){e.stopPropagation();azGo(b.dataset.mk)}})}
 setTimeout(()=>{try{recs();idxVal()}catch(e){console.error("recs",e)}
   const r=$("tm-rec");if(r)r.addEventListener("click",e=>{const b=e.target.closest("[data-mk]");if(b&&window.azGo){e.stopPropagation();azGo(b.dataset.mk)}})},20);
 /* shared with the Monitor tab (terminal_monitor.js) */
-window.AJX={dayChg,RS,MK,STK};
+window.AJX={dayChg,RS,MK,STK,techPicks:n=>techPicks(n),ivRows:()=>ivRows(),SETUPS};
 })();

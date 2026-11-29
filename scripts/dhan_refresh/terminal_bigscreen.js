@@ -22,10 +22,13 @@ const CODES=[
   ["LVI","Volume surge (Monitor)",()=>reveal("mon-lvi","monitor")],
   ["MOV","Movers: gainers and losers (Monitor)",()=>reveal("mon-mov","monitor")],
   ["OWN","FII / DII holding changes (Monitor)",()=>reveal("mon-own","monitor")],
+  ["VDP","Value discount picks (Monitor)",()=>reveal("mon-vdp","monitor")],
+  ["MOM","Momentum picks (Monitor)",()=>reveal("mon-mom","monitor")],
+  ["IVAL","Every index: undervalued, fair or overvalued (Monitor)",()=>reveal("mon-ival","monitor")],
   ["PERF","Performance matrix 1D to 1Y (Monitor)",()=>reveal("mon-perf","monitor")],
   ["CORR","Correlation matrix (Monitor)",()=>reveal("mon-corr","monitor")],
   ["ECO","Macro and world indices (Monitor)",()=>reveal("mon-eco","monitor")],
-  ["REC","Recommendations: value picks and technical picks",()=>reveal("tm-rec")],
+  ["REC","Recommendations: value discount picks and momentum picks",()=>reveal("tm-rec")],
   ["IV","What indices and ETFs are worth",()=>reveal("tm-iv")],
   ["NEXT","What's likely next",()=>reveal("tm-next")],
   ["IDEA","Index trade ideas and their tests",()=>reveal("sec-ide")],
@@ -62,7 +65,7 @@ function build(){const hd=document.querySelector("header");if(!hd||$("fbar"))ret
   const f=document.createElement("div");f.id="fbar";
   f.innerHTML=`<form id="fform" autocomplete="off"><input id="fcmd" list="az-list" placeholder="Code or name, then Enter  (? = codes)" aria-label="Function code or name" spellcheck="false"><button class="go" type="submit">GO</button></form>
    <div class="keys">${[["1","TERM"],["2","TECH"],["3","VAL"],["4","NEWS"],["5","MON"]].map(([n,c])=>`<button type="button" class="fk" data-fc="${c}"><b>${n}</b>${c}</button>`).join("")}
-   ${["IMAP","SECT","PERF","CORR","MOST","OWN","WEI","REC","IV","IDEA"].map(c=>`<button type="button" class="fk alt opt" data-fc="${c}">${c}</button>`).join("")}<button type="button" class="fk alt" data-fc="HELP">?</button></div><span id="fmsg" role="status"></span>`;
+   ${["VDP","MOM","IVAL","IMAP","SECT","PERF","CORR","MOST","OWN","WEI","REC","IDEA"].map(c=>`<button type="button" class="fk alt opt" data-fc="${c}">${c}</button>`).join("")}<button type="button" class="fk alt" data-fc="HELP">?</button></div><span id="fmsg" role="status"></span>`;
   const s=document.createElement("div");s.id="sbar";
   s.innerHTML=`<span>IST <b id="sb-clk">--:--:--</b></span><span>NSE <b id="sb-ses">…</b></span><span class="am">${asof.replace(/[<]/g,"&lt;")}</span><span id="sb-live"></span>
    <span class="zm"><button type="button" class="fk alt" id="sb-zo" aria-label="Smaller text">A−</button><span id="sb-z">100%</span><button type="button" class="fk alt" id="sb-zi" aria-label="Bigger text">A+</button></span>`;
