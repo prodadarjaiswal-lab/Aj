@@ -584,4 +584,6 @@ function idxVal(){const host=$("tm-row");if(!host||$("tm-iv"))return;const R=ivR
   d.addEventListener("click",e=>{const b=e.target.closest("[data-mk]");if(b&&window.azGo){e.stopPropagation();azGo(b.dataset.mk)}})}
 setTimeout(()=>{try{recs();idxVal()}catch(e){console.error("recs",e)}
   const r=$("tm-rec");if(r)r.addEventListener("click",e=>{const b=e.target.closest("[data-mk]");if(b&&window.azGo){e.stopPropagation();azGo(b.dataset.mk)}})},20);
+/* shared with the Monitor tab (terminal_monitor.js) */
+window.AJX={dayChg,RS,MK,STK};
 })();

@@ -589,10 +589,11 @@ def build_site(site: Path, root: Path = ROOT) -> dict:
     html = html[:k] + theme + html[k:]
     # Big-screen console look (ADARSH 29 Nov): black/amber skin, multi-panel grid on wide screens, function-code bar.
     here = Path(__file__).parent
+    html = html.replace("<div class=\"wrap\">", "<script>window.AJ_H0=location.hash;</script>\n<div class=\"wrap\">", 1)   # the desk rewrites unknown hashes; remember #mon
     html = html.replace("</style>", (here / "terminal_bigscreen.css").read_text(encoding="utf-8") + "\n</style>", 1)
     k = html.rfind("</body>")
     k = k if k >= 0 else len(html)
-    html = html[:k] + "<script>\n" + (here / "terminal_bigscreen.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[k:]
+    html = html[:k] + "<script>\n" + (here / "terminal_bigscreen.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_monitor.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[k:]
     for must in ('data-t="stk"', 'data-t="ide"', 'const sk=t==="stk",ide=t==="ide"', 'h==="stocks"', 'data-t="term"', 'id="term"', '"term","screener"', 'h==="term"', 'data-t="pf"', 'id="allsel"', 'id="az"', '"pf","az"'):
         if must not in html:
             raise RuntimeError(f"desk page changed shape; could not insert the Terminal tab ({must})")

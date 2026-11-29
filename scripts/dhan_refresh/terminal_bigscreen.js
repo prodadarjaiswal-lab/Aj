@@ -1,6 +1,6 @@
 /* Function bar for big screens (ADARSH 29 Nov 2026): type a code or a name and press Enter, like a market terminal.
    Codes jump to the existing tabs and panels; anything else opens Analyze for that stock, index, ETF or MCX contract.
-   Keys: any letter starts typing a code, 1-4 switch tabs, Esc clears, ? shows the codes. Nothing here changes data. */
+   Keys: any letter starts typing a code, 1-5 switch tabs, Esc clears, ? shows the codes. Nothing here changes data. */
 (function(){
 const $=id=>document.getElementById(id);
 const pageBtn=n=>[...document.querySelectorAll(".tabs .tab")].find(b=>!b.dataset.t&&b.textContent.trim().toLowerCase()===n);
@@ -14,7 +14,17 @@ const CODES=[
   ["3 / VAL","Value: Damodaran detail and macro",()=>goPage("value")],
   ["4 / NEWS","News and how each kind moved prices",()=>goPage("news")],
   ["WEI / MKT","Markets board: indices, ETFs, MCX",tables],
-  ["MOST","Moved the most today",()=>reveal("tm-move")],
+  ["5 / MON","Monitor: everything on one screen",()=>goPage("monitor")],
+  ["IMAP","Sector heat map (Monitor)",()=>reveal("mon-imap","monitor")],
+  ["SECT","Sector dashboard (Monitor)",()=>reveal("mon-sect","monitor")],
+  ["BRDT","Market internals: breadth (Monitor)",()=>reveal("mon-brdt","monitor")],
+  ["MOST","Most active by turnover (Monitor)",()=>reveal("mon-most","monitor")],
+  ["LVI","Volume surge (Monitor)",()=>reveal("mon-lvi","monitor")],
+  ["MOV","Movers: gainers and losers (Monitor)",()=>reveal("mon-mov","monitor")],
+  ["OWN","FII / DII holding changes (Monitor)",()=>reveal("mon-own","monitor")],
+  ["PERF","Performance matrix 1D to 1Y (Monitor)",()=>reveal("mon-perf","monitor")],
+  ["CORR","Correlation matrix (Monitor)",()=>reveal("mon-corr","monitor")],
+  ["ECO","Macro and world indices (Monitor)",()=>reveal("mon-eco","monitor")],
   ["REC","Recommendations: value picks and technical picks",()=>reveal("tm-rec")],
   ["IV","What indices and ETFs are worth",()=>reveal("tm-iv")],
   ["NEXT","What's likely next",()=>reveal("tm-next")],
@@ -22,11 +32,11 @@ const CODES=[
   ["PF","Portfolio",()=>{try{tab("pf")}catch(e){}}],
   ["HELP / ?","Show or hide this list",()=>help()],
 ];
-const MAP={"1":0,TERM:0,TERMINAL:0,"2":1,TECH:1,TECHNICAL:1,"3":2,VAL:2,VALUE:2,"4":3,NEWS:3,TOP:3,CN:3,WEI:4,MKT:4,MARKETS:4,MOST:5,MOV:5,REC:6,RECS:6,
-  IV:7,WORTH:7,NEXT:8,IDEA:9,IDEAS:9,PF:10,PORT:10,PORTFOLIO:10,HELP:11,"?":11};
+const MAP={"1":0,TERM:0,TERMINAL:0,"2":1,TECH:1,TECHNICAL:1,"3":2,VAL:2,VALUE:2,"4":3,NEWS:3,TOP:3,CN:3,WEI:4,MKT:4,MARKETS:4};
+CODES.forEach((c,i)=>c[0].split(" / ").forEach(k=>{if(MAP[k]==null)MAP[k]=i}));Object.assign(MAP,{MON:CODES.findIndex(c=>c[0]==="5 / MON"),MONITOR:CODES.findIndex(c=>c[0]==="5 / MON"),RECS:CODES.findIndex(c=>c[0]==="REC"),WORTH:CODES.findIndex(c=>c[0]==="IV"),IDEAS:CODES.findIndex(c=>c[0]==="IDEA"),PORT:CODES.findIndex(c=>c[0]==="PF"),PORTFOLIO:CODES.findIndex(c=>c[0]==="PF"),HELP:CODES.length-1,"?":CODES.length-1});
 function help(){let h=$("fhelp");if(h){h.remove();return}h=document.createElement("div");h.id="fhelp";h.setAttribute("role","dialog");h.setAttribute("aria-label","Function codes");
   h.innerHTML=`<h3>Function codes · type + Enter</h3><table>${CODES.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td></tr>`).join("")}<tr><td>Any name</td><td>Opens Analyze: RELIANCE, NIFTY 50, GOLDBEES, Gold…</td></tr></table>
-   <p class="sm">Keys: start typing anywhere to use the bar · 1-4 switch tabs · Esc clears · A− / A+ resize text for a big screen.</p>`;
+   <p class="sm">Keys: start typing anywhere to use the bar · 1-5 switch tabs · Esc clears · A− / A+ resize text for a big screen.</p>`;
   document.body.appendChild(h);h.addEventListener("click",()=>h.remove())}
 function run(q){q=(q||"").trim();if(!q)return;const k=MAP[q.toUpperCase()];msg("");
   if(k!=null){CODES[k][2]();return}
@@ -51,8 +61,8 @@ function build(){const hd=document.querySelector("header");if(!hd||$("fbar"))ret
   const asof=(document.querySelector("header .sub,header p")||{}).textContent||"";
   const f=document.createElement("div");f.id="fbar";
   f.innerHTML=`<form id="fform" autocomplete="off"><input id="fcmd" list="az-list" placeholder="Code or name, then Enter  (? = codes)" aria-label="Function code or name" spellcheck="false"><button class="go" type="submit">GO</button></form>
-   <div class="keys">${[["1","TERM"],["2","TECH"],["3","VAL"],["4","NEWS"]].map(([n,c])=>`<button type="button" class="fk" data-fc="${c}"><b>${n}</b>${c}</button>`).join("")}
-   ${["WEI","MOST","REC","IV","NEXT","IDEA","PF"].map(c=>`<button type="button" class="fk alt opt" data-fc="${c}">${c}</button>`).join("")}<button type="button" class="fk alt" data-fc="HELP">?</button></div><span id="fmsg" role="status"></span>`;
+   <div class="keys">${[["1","TERM"],["2","TECH"],["3","VAL"],["4","NEWS"],["5","MON"]].map(([n,c])=>`<button type="button" class="fk" data-fc="${c}"><b>${n}</b>${c}</button>`).join("")}
+   ${["IMAP","SECT","PERF","CORR","MOST","OWN","WEI","REC","IV","IDEA"].map(c=>`<button type="button" class="fk alt opt" data-fc="${c}">${c}</button>`).join("")}<button type="button" class="fk alt" data-fc="HELP">?</button></div><span id="fmsg" role="status"></span>`;
   const s=document.createElement("div");s.id="sbar";
   s.innerHTML=`<span>IST <b id="sb-clk">--:--:--</b></span><span>NSE <b id="sb-ses">…</b></span><span class="am">${asof.replace(/[<]/g,"&lt;")}</span><span id="sb-live"></span>
    <span class="zm"><button type="button" class="fk alt" id="sb-zo" aria-label="Smaller text">A−</button><span id="sb-z">100%</span><button type="button" class="fk alt" id="sb-zi" aria-label="Bigger text">A+</button></span>`;
@@ -65,7 +75,7 @@ function build(){const hd=document.querySelector("header");if(!hd||$("fbar"))ret
   document.addEventListener("keydown",e=>{const a=document.activeElement,typing=a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.tagName==="SELECT"||a.isContentEditable);
     if(e.key==="Escape"){const h=$("fhelp");if(h)h.remove();const i=$("fcmd");if(i){i.value="";i.blur()}msg("");return}
     if(typing||e.ctrlKey||e.metaKey||e.altKey)return;
-    if(/^[1-4]$/.test(e.key)){e.preventDefault();run(e.key);return}
+    if(/^[1-5]$/.test(e.key)){e.preventDefault();run(e.key);return}
     if(e.key==="?"){e.preventDefault();help();return}
     if(/^[a-zA-Z]$/.test(e.key)){const i=$("fcmd");if(i){i.focus();i.value="";}}})}
 const st=document.createElement("style");st.textContent=".fflash{outline:2px solid #ffd23f!important;outline-offset:2px;transition:outline-color 1.4s}";(document.head||document.body).appendChild(st);
