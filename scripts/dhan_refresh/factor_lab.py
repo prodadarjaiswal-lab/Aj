@@ -280,7 +280,10 @@ def update_record(rec: dict, lab: dict, data: dict, nifty: dict) -> dict:
     mon = last[:7]
     closes = {s: dict(zip(o["d"], o["c"])) for s, o in data.items()}
     have = {(m["d"][:7], m["rule"]) for m in rec["months"]}
-    for k in (lab.get("keep") or []) + (lab.get("leaning") or []):
+    # add picks only in the first 3 sessions of a month, like the back-test (formed on the month's first close),
+    # so a run late in a month never books a 2-day "month"
+    session = sum(1 for d in dates[-5:] if d[:7] == mon)
+    for k in [] if session > 3 else (lab.get("keep") or []) + (lab.get("leaning") or []):
         if (mon, k) in have:
             continue
         rec["months"].append({"d": last, "rule": k, "grade": "keep" if k in lab.get("keep", []) else "leaning",
@@ -324,7 +327,7 @@ def render(lab: dict, rec: dict) -> list:
         i_, o_ = r["in"], r["out"]
         L.append(f"| {r['name']} | {r['verdict'].upper()}{' (Holm)' if r['holm'] else ''} | {pc(i_.get('ex'))} ({i_.get('t_ex')}) | "
                  f"{pc(o_.get('ex'))} ({o_.get('t_ex')}) | {pc(o_.get('net'))} | {pc(o_.get('cagr'), 1)} | {pc(o_.get('nifty_cagr'), 1)} | "
-                 f"{pc(o_.get('maxdd'), 0)} | {pc(o_.get('turnover'), 0)} |")
+                 f"{pc(o_.get('maxdd'), 0)} | {(o_.get('turnover') or 0) * 100:.0f}% |")
     L.append("")
     for k, v in lab.get("untested", {}).items():
         L.append(f"- Not tested: {v}.")

@@ -52,7 +52,7 @@ def test_record_adds_then_settles():
     data, nifty = _mk(True)
     lab = F.run(data, nifty)
     lab["leaning"] = lab["leaning"] or ["mom_nse"]
-    cut = next(i for i in range(len(nifty["d"]) - 40, 0, -1) if nifty["d"][i][:7] != nifty["d"][i - 1][:7]) - 5
+    cut = next(i for i in range(len(nifty["d"]) - 40, 0, -1) if nifty["d"][i][:7] != nifty["d"][i - 1][:7]) + 2
     early = {s: {k: (v[:cut] if isinstance(v, list) else v) for k, v in o.items()} for s, o in data.items()}
     lab0 = F.run(early, {"d": nifty["d"][:cut], "c": nifty["c"][:cut]})
     lab0["leaning"] = lab0["leaning"] or ["mom_nse"]
