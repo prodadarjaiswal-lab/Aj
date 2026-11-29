@@ -1,0 +1,142 @@
+/* Big-screen console skin (ADARSH 29 Nov 2026): black ground, amber function bar and panel headers,
+   high-contrast tabular numbers, square dense panels, and a multi-panel grid that fills wide screens.
+   Loaded last, so it wins over the desk and terminal styles. Light theme keeps the old look. */
+:root[data-theme="dark"]{
+  --bg:#000; --panel:#0b0d10; --ink:#f4f4f0; --mute:#a3a9b0; --line:#2c3138;
+  --accent:#ffa028; --accent2:#5ec8ff; --amber:#ffa028; --up:#2ee66b; --down:#ff4b45; --warn:#ffd23f;
+  --soft:#171a1f; --chip:#171a1f; --bar:#1f242b; --hdr:#14181d; color-scheme:dark}
+:root[data-theme="dark"] body{background:#000;color:var(--ink)}
+:root[data-theme="dark"] body::before{background:#000}
+
+/* fill the screen: no narrow column on a monitor or TV */
+@media (min-width:1280px){
+  .wrap{max-width:none!important;margin:0 12px!important}
+  #term .twrap,#term .twrap>*{max-width:none}
+}
+
+/* header: amber title, slim sticky bar */
+:root[data-theme="dark"] header{background:#000;border-bottom:2px solid var(--accent);padding-block:8px 6px;gap:6px}
+:root[data-theme="dark"] header h1{font:700 20px/1.1 var(--mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+:root[data-theme="dark"] .tabs{gap:4px}
+:root[data-theme="dark"] .tab{font:700 13px var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;border-radius:2px;padding:6px 12px;
+  background:#1b1f25;border:1px solid #3a414a;color:var(--accent)}
+:root[data-theme="dark"] .tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#000}
+:root[data-theme="dark"] .tab:hover{border-color:var(--accent)}
+
+/* panels: square, thin rule, amber uppercase header strip */
+:root[data-theme="dark"] .pnl,:root[data-theme="dark"] .panel,:root[data-theme="dark"] #term .panel,
+:root[data-theme="dark"] .dd,:root[data-theme="dark"] #term .nx>div,:root[data-theme="dark"] .pc{border-radius:2px!important;border-color:var(--line);background:var(--panel)}
+:root[data-theme="dark"] #term .pnl>.head:first-child,:root[data-theme="dark"] #term .panel>.head:first-child,
+:root[data-theme="dark"] #term #tm-next>.head:first-child,:root[data-theme="dark"] #term .pnl>h2:first-child{
+  margin:-14px -14px 6px;padding:5px 12px;background:var(--hdr);border-bottom:1px solid var(--accent)}
+:root[data-theme="dark"] #term #tm-next>.head:first-child{margin:0 0 6px}
+:root[data-theme="dark"] #term h2,:root[data-theme="dark"] .pnl h2,:root[data-theme="dark"] details.sec>summary h2{
+  font:700 14px/1.3 var(--mono,monospace);letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+:root[data-theme="dark"] #term h4,:root[data-theme="dark"] #term h3{color:#ffcf80;letter-spacing:.04em}
+
+/* numbers: bright, tabular, green up / red down */
+:root[data-theme="dark"] td.n,:root[data-theme="dark"] .num,:root[data-theme="dark"] .dv,:root[data-theme="dark"] .mono{font-variant-numeric:tabular-nums;color:#fff}
+:root[data-theme="dark"] .up,:root[data-theme="dark"] td.n.up,:root[data-theme="dark"] .dv.up,:root[data-theme="dark"] .good{color:var(--up)!important}
+:root[data-theme="dark"] .down,:root[data-theme="dark"] td.n.down,:root[data-theme="dark"] .dv.down,:root[data-theme="dark"] .bad{color:var(--down)!important}
+:root[data-theme="dark"] th{color:#ffcf80;background:#101317;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
+:root[data-theme="dark"] td{border-bottom-color:#1e2329}
+:root[data-theme="dark"] tbody tr:nth-child(even) td,:root[data-theme="dark"] table.rt tr:nth-child(even) td{background:#07090b}
+:root[data-theme="dark"] tr.go:hover td,:root[data-theme="dark"] .rk:hover{background:#1a2430!important}
+:root[data-theme="dark"] .lnk,:root[data-theme="dark"] td a,:root[data-theme="dark"] button.link{color:var(--accent2)}
+:root[data-theme="dark"] .sm,:root[data-theme="dark"] .note{color:var(--mute)}
+
+/* multi-panel grid on wide screens: Terminal page panels sit side by side like a launchpad */
+/* wide-screen launchpad: left column = what moved + full markets board; right = recommendations | what's next,
+   then index valuation and index ideas. Wrappers come from terminal_bigscreen.js and vanish on narrow screens. */
+#bs-g,#bs-l,#bs-r,#bs-t{display:contents}
+@media (min-width:1500px){
+  #term #bs-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px;align-items:start}
+  #term #bs-l,#term #bs-r{display:flex;flex-direction:column;gap:10px;min-width:0}
+  #term #bs-t{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:10px;align-items:start}
+  #term #bs-g .pnl,#term #bs-g .panel,#term #bs-g details,#term #bs-g #tm-next{margin:0;min-width:0}
+  #term #tm-next .nx{grid-template-columns:1fr}
+}
+@media (min-width:2300px){
+  #term #bs-g{grid-template-columns:minmax(0,1fr) minmax(0,2.4fr)}
+  #term #bs-t{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+:root[data-theme="dark"] #term details.tm-tables>summary,:root[data-theme="dark"] #term details.sec>summary{background:var(--hdr);border:1px solid var(--line);border-bottom:1px solid var(--accent);padding:5px 12px;
+  font:700 14px var(--mono,monospace);letter-spacing:.07em;text-transform:uppercase;color:var(--accent);cursor:pointer}
+:root[data-theme="dark"] #term details.tm-tables>summary *{color:var(--accent)}
+
+/* function bar: command line + code keys + IST clock and feed status */
+#fbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:600 12px var(--mono,ui-monospace,monospace)}
+#fbar form{display:flex;align-items:center;gap:0;flex:1 1 300px;max-width:520px}
+#fbar input{flex:1;min-width:0;max-width:none;font:600 14px var(--mono,monospace);text-transform:uppercase;border-radius:2px 0 0 2px;padding:6px 10px;
+  background:#000;color:#ffd23f;border:1px solid var(--accent)}
+#fbar input::placeholder{color:#8a7440;text-transform:none}
+#fbar .go{font:800 13px var(--mono,monospace);background:#1fae4b;color:#000;border:1px solid #1fae4b;border-radius:0 2px 2px 0;padding:6px 10px;cursor:pointer}
+#fbar .keys{display:flex;flex-wrap:wrap;gap:4px}
+#fbar .fk{font:700 12px var(--mono,monospace);letter-spacing:.04em;background:#c8102e;color:#fff;border:0;border-radius:2px;padding:5px 8px;cursor:pointer}
+#fbar .fk b{color:#ffd23f;margin-right:4px}
+#fbar .fk.alt{background:#1b1f25;color:var(--accent);border:1px solid #3a414a}
+#fbar .fk:focus-visible,#fbar .go:focus-visible{outline:2px solid #ffd23f;outline-offset:1px}
+#sbar{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font:600 12px var(--mono,monospace);color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+#sbar b{color:var(--ink)} #sbar .on{color:var(--up)} #sbar .off{color:var(--down)} #sbar .am{color:var(--accent)}
+#sbar #sb-live{text-transform:none}
+#sbar .zm{margin-left:auto;display:flex;gap:4px}
+#fhelp{position:fixed;z-index:40;right:16px;top:120px;max-width:min(560px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:#05070a;
+  border:1px solid var(--accent);border-radius:2px;padding:12px 14px;font:13px/1.5 var(--mono,monospace);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.6)}
+#fhelp h3{margin:0 0 6px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+#fhelp table{font-size:13px} #fhelp td:first-child{color:#ffd23f;font-weight:700;width:90px}
+#fmsg{color:var(--warn)}
+:root[data-theme="light"] #fbar input{background:#fff;color:#7a4a00}
+:root[data-theme="light"] #fhelp{background:#fff}
+@media (max-width:700px){#fbar .keys,#sbar .zm,#sbar .am,#sbar #sb-live{display:none}}
+
+/* Monitor tab: dense function panels (terminal_monitor.js) */
+#pg-mon .mgrid{display:flex;flex-direction:column;gap:8px}
+#pg-mon .mcol{display:contents}
+@media (min-width:1200px){#pg-mon .mgrid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);align-items:start}#pg-mon .mcol{display:flex;flex-direction:column;gap:8px;min-width:0}}
+@media (min-width:2300px){#pg-mon .mgrid{grid-template-columns:minmax(0,2.2fr) minmax(0,1fr)}}
+#pg-mon .mp{background:var(--panel);border:1px solid var(--line);border-radius:2px;min-width:0;display:flex;flex-direction:column}
+#pg-mon .mh{display:flex;align-items:baseline;gap:8px;padding:4px 10px;background:var(--hdr,var(--soft));border-bottom:1px solid var(--accent);font:700 13px var(--mono,monospace);text-transform:uppercase;letter-spacing:.06em}
+#pg-mon .mh .mc{background:#c8102e;color:#fff;padding:0 6px;border-radius:2px;font-size:11.5px}
+#pg-mon .mh b{color:var(--accent)} #pg-mon .mh .ms{margin-left:auto;color:var(--mute);font-weight:500;text-transform:none;letter-spacing:0;font-size:11.5px}
+#pg-mon .mb{padding:8px 10px;display:flex;flex-direction:column;gap:6px;min-width:0}
+#pg-mon .mt{overflow-x:auto}
+#pg-mon table{font-size:12.5px;width:100%}
+#pg-mon th,#pg-mon td{padding:2px 6px!important;white-space:nowrap}
+#pg-mon td.n{font-family:var(--mono,monospace)}
+#pg-mon tr.gsep td{background:#101317!important;color:#ffcf80;font:700 11px var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase}
+#pg-mon .mn{margin:0;font-size:11.5px;color:var(--mute)} #pg-mon .mn2{font-size:11px;color:var(--mute)}
+#pg-mon .am{color:#ffd23f}
+#pg-mon .mlk{background:none;border:0;padding:0;font:600 12.5px var(--mono,monospace);color:var(--ink);cursor:pointer}
+#pg-mon .mlk:hover{color:var(--accent);text-decoration:underline}
+#pg-mon .m2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px}
+#pg-mon .mseg{align-self:flex-start}
+#pg-mon .imap{display:flex;flex-wrap:wrap;gap:3px}
+#pg-mon .isec{border:1px solid #2a2f36;min-width:0;display:flex;flex-direction:column}
+#pg-mon .ish{display:flex;justify-content:space-between;gap:6px;padding:1px 4px;font:700 10.5px var(--mono,monospace);background:#0f1215;letter-spacing:.04em}
+#pg-mon .itl{display:flex;flex-wrap:wrap;gap:1px;padding:1px}
+#pg-mon .it{flex:1 1 58px;min-width:58px;min-height:34px;border:0;padding:2px 3px;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font:600 10.5px var(--mono,monospace);line-height:1.15;overflow:hidden}
+#pg-mon .it span{max-width:100%;overflow:hidden;text-overflow:ellipsis}#pg-mon .it small{font-size:10px;opacity:.95}
+#pg-mon .it:hover{outline:1px solid #ffd23f}
+#pg-mon .bbar{display:flex;height:10px;border-radius:1px;overflow:hidden;background:#222}#pg-mon .bbar i{display:block}
+#pg-mon .bu{background:#1fae4b}#pg-mon .bd{background:#d22d28}#pg-mon .bn{background:#555}
+#pg-mon .bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:4px}
+#pg-mon .bk{border:1px solid var(--line);padding:4px 6px;display:flex;flex-direction:column;min-width:0}
+#pg-mon .bk span{font-size:10.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pg-mon .bk b{font:700 17px var(--mono,monospace)} #pg-mon .bk small{font-size:10.5px;color:var(--mute)}
+#pg-mon table.cm td{text-align:center;min-width:46px}
+:root[data-theme="light"] #pg-mon .it{color:#000}
+
+/* Value tab: how to invest in an index (terminal_invest.js) */
+#ivx{display:flex;flex-direction:column;gap:8px;border:1px solid var(--accent);padding:10px;margin:6px 0 10px;background:var(--panel)}
+#ivx .ivchips{gap:4px}#ivx .chip.on{background:var(--accent);color:#000;border-color:var(--accent)}
+#ivx .ivhd{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between}
+#ivx .ivhd h3{margin:0;font:700 18px var(--mono,monospace);color:var(--accent);border:0;padding:0}
+#ivx .ivv{display:flex;gap:8px;align-items:baseline}#ivx .ivv b{font-size:16px}
+#ivx .ivwarn{margin:0;padding:6px 10px;border-left:3px solid var(--warn);background:color-mix(in srgb,var(--warn) 10%,transparent);font-size:13px}
+#ivx .ivhow{margin:0;padding:8px 10px;border-left:3px solid var(--up);background:color-mix(in srgb,var(--up) 8%,transparent);font-size:13.5px;line-height:1.5}
+#ivx table{font-size:12.5px}#ivx td,#ivx th{padding:4px 6px;vertical-align:top}#ivx td .sm{font-size:11px;color:var(--mute);white-space:normal;max-width:300px}
+#ivx tr.bestr td{background:color-mix(in srgb,var(--up) 12%,transparent)!important}
+#ivx tr.sipr td{opacity:.85}
+#ivx .ivh4{margin:6px 0 0;font:700 12px var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:#ffcf80}
+#ivx .ivm tr.go{cursor:pointer}
+#vm .dbar.ivlink .dl{text-decoration:underline dotted;cursor:pointer}

@@ -1085,6 +1085,11 @@ def run(dhan, root: Path) -> str:
     except Exception as e:
         print(f"  sizing from config failed, using {SIZE}: {e}")
     series, cap, fac = fetch(dhan, scrip, dt.date(2010, 1, 1), now.date())
+    try:                                              # Value tab: how to invest in each index, ranked by downside
+        import index_invest as II
+        print("  " + II.write(root, series, II.gold_series(dhan, scrip, dt.date(2010, 1, 1), now.date())), flush=True)
+    except Exception as e:
+        print(f"  index invest failed: {e}", flush=True)
     stocks = fetch_stocks(dhan, root, dt.date(2013, 1, 1), now.date())
     v = build(series, cap, fac, stocks)
     lp = root / "docs/ideas-log.json"
