@@ -43,17 +43,18 @@ const MP=[["imap","Sector heat map","Nifty 500 · tiles sized by turnover · tap
   ["sect","Sectors","sorted by today",()=>M.sect(M.rows())],
   ["perf","Performance 1 day to 1 year","indices · ETFs · commodities",()=>M.perf()],
   ["corr","What moves together","120-day correlation of daily returns",()=>M.corr()]];
+const MW=[["mom","Momentum picks","short, medium and long term · back-test grade · value",()=>M.mom()],["bt","Back-test status","every back-test the desk runs, and where it stands",()=>M.bt()]];
 const MS=[["mov","Top gainers and losers","today",()=>M.mov(M.rows())],
   ["brdt","Market breadth","Nifty 500",()=>M.brdt(M.rows())],
-  ["mom","Momentum picks","Rs 5,000 max loss on Rs 5,00,000",()=>M.mom()],
+  
   ["vdp","Value discount picks","Damodaran tests · not yet proven by our back-test",()=>M.vdp()],
   ["most","Most active","by turnover",()=>M.most(M.rows())],
   ["lvi","Volume surge","vs 20-day average",()=>M.lvi(M.rows())],
   ["own","FII and DII changes","last quarter",()=>M.own(M.rows())],
   ["eco","Macro and world","rates · rupee · oil · inflation",()=>M.eco()]];
-const ALLP=MP.concat(MS);
+const ALLP=MW.concat(MP,MS);
 function mp(x){return `<div class="mp" id="mon-${x[0]}"><div class="mh"><b>${E(x[1])}</b><span class="ms">${E(x[2])}</span></div><div class="mb">${(()=>{try{return x[3]()}catch(e){console.error("panel",x[0],e);return""}})()}</div></div>`}
-function paintMon(){const g=$("sg-mon");if(!g)return;g.innerHTML=`<div class="mgrid"><div class="mcol">${MP.map(mp).join("")}</div><div class="mcol">${MS.map(mp).join("")}</div></div>`}
+function paintMon(){const g=$("sg-mon");if(!g)return;g.innerHTML=`${MW.map(mp).join("")}<div class="mgrid"><div class="mcol">${MP.map(mp).join("")}</div><div class="mcol">${MS.map(mp).join("")}</div></div>`}
 function paintOne(k){const x=ALLP.find(y=>y[0]===k),el=$("mon-"+k);if(x&&el)el.querySelector(".mb").innerHTML=(()=>{try{return x[3]()}catch(e){return""}})()}
 function section(title,sub,el){const d=document.createElement("div");d.className="mp tsec";d.innerHTML=`<div class="mh"><b>${E(title)}</b><span class="ms">${E(sub)}</span></div><div class="mb"></div>`;
   el.hidden=false;el.style.display="";if(el.tagName==="DETAILS"){el.open=true;el.classList.add("inner")}d.querySelector(".mb").appendChild(el);return d}
@@ -76,7 +77,7 @@ function terminal(){const pg=$("pg-term");if(!pg||pg.querySelector("#sg-mon"))re
 function technical(){const pg=$("pg-tech");if(!pg||pg.querySelector("#sg-tech"))return;
   const kids=[...pg.children],rule=kids.find(c=>c.classList.contains("panel")),hd=kids.find(c=>c.classList.contains("head")),pcg=pg.querySelector(".pcg"),
         note=pcg&&pcg.nextElementSibling&&pcg.nextElementSibling.tagName==="P"?pcg.nextElementSibling:null,screens=$("sec-tech");
-  const top=lead("Momentum picks","entry, stop, target and quantity from Rs 5,000 max loss on Rs 5,00,000",M.mom());
+  const top=lead("Momentum picks","short, medium and long term · back-test grade · value",M.mom());
   const g=grid("sg-tech");pg.prepend(g);pg.prepend(top);
   if(pcg){const box=document.createElement("div");if(hd)hd.remove();box.appendChild(pcg);if(note)box.appendChild(note);
     card(g,{k:"cards",title:"Setup cards with Time Machine odds",glance:"10,000 replays per setup, after charges",el:box})}

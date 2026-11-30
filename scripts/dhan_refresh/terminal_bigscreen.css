@@ -170,3 +170,4 @@
 .tsec .mb>.pnl,.tsec .mb>.panel,.tsec .mb>details,.tsec .mb>#tm-next{margin:0;border:0;padding:0;background:none}
 #sg-low #pf[hidden]{display:flex!important}#sg-low #pf{max-width:none;margin:0;padding:0}
 .tsec .mb>#newsx>.head,.tsec #pf .pnl>h2{display:none}.tsec #pf .pnl{border:0;padding:0;background:none;box-shadow:none}
+#sg-mon>.mp{margin-bottom:8px}
