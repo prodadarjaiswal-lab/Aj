@@ -1,0 +1,1072 @@
+{
+ "asof": "2026-11-30",
+ "keep": [],
+ "leaning": [
+  "mom12_1",
+  "mom_nse",
+  "resid_mom",
+  "mom_trend"
+ ],
+ "sizing": {
+  "capital": 500000,
+  "names": 30,
+  "per_name": 16667,
+  "stop_pct": 0.15,
+  "max_loss_per_name": 2500,
+  "max_loss_rule": 5000
+ },
+ "rules": {
+  "mom12_1": {
+   "name": "Momentum 12-1: top 30 by 12-month return, skipping the last month",
+   "grade": "leaning",
+   "out": {
+    "months": 35,
+    "from": "2023-12-01",
+    "to": "2026-10-01",
+    "ex": 0.01273,
+    "t_ex": 1.92,
+    "net": 0.02073,
+    "t_net": 1.9,
+    "win_net": 0.657,
+    "cagr": 0.3123,
+    "nifty_cagr": 0.0511,
+    "maxdd": -0.2961,
+    "nifty_maxdd": -0.1434,
+    "sharpe": 1.18,
+    "beta": 1.0,
+    "turnover": 0.295
+   },
+   "picks": [
+    {
+     "sym": "STLTECH",
+     "px": 643.0,
+     "qty": 25,
+     "stop": 546.55,
+     "vol": 0.644,
+     "score": 7.183
+    },
+    {
+     "sym": "CUPID",
+     "px": 419.95,
+     "qty": 39,
+     "stop": 356.96,
+     "vol": 0.579,
+     "score": 3.749
+    },
+    {
+     "sym": "HFCL",
+     "px": 180.74,
+     "qty": 92,
+     "stop": 153.63,
+     "vol": 0.547,
+     "score": 2.398
+    },
+    {
+     "sym": "WELCORP",
+     "px": 2319.8,
+     "qty": 7,
+     "stop": 1971.83,
+     "vol": 0.465,
+     "score": 1.879
+    },
+    {
+     "sym": "MTARTECH",
+     "px": 5873.0,
+     "qty": 2,
+     "stop": 4992.05,
+     "vol": 0.608,
+     "score": 1.747
+    },
+    {
+     "sym": "SANSERA",
+     "px": 4871.1,
+     "qty": 3,
+     "stop": 4140.44,
+     "vol": 0.441,
+     "score": 1.658
+    },
+    {
+     "sym": "ATHERENERG",
+     "px": 2002.8,
+     "qty": 8,
+     "stop": 1702.38,
+     "vol": 0.483,
+     "score": 1.39
+    },
+    {
+     "sym": "CPPLUS",
+     "px": 4312.0,
+     "qty": 3,
+     "stop": 3665.2,
+     "vol": 0.425,
+     "score": 1.37
+    },
+    {
+     "sym": "ACUTAAS",
+     "px": 4085.0,
+     "qty": 4,
+     "stop": 3472.25,
+     "vol": 0.474,
+     "score": 1.337
+    },
+    {
+     "sym": "RUBICON",
+     "px": 1866.7,
+     "qty": 8,
+     "stop": 1586.69,
+     "vol": 0.44,
+     "score": 1.3
+    },
+    {
+     "sym": "LAURUSLABS",
+     "px": 2573.7,
+     "qty": 6,
+     "stop": 2187.64,
+     "vol": 0.324,
+     "score": 1.294
+    },
+    {
+     "sym": "SYRMA",
+     "px": 1610.9,
+     "qty": 10,
+     "stop": 1369.27,
+     "vol": 0.461,
+     "score": 0.997
+    },
+    {
+     "sym": "TDPOWERSYS",
+     "px": 651.75,
+     "qty": 25,
+     "stop": 553.99,
+     "vol": 0.575,
+     "score": 0.985
+    },
+    {
+     "sym": "PFOCUS",
+     "px": 226.25,
+     "qty": 73,
+     "stop": 192.31,
+     "vol": 0.554,
+     "score": 0.748
+    },
+    {
+     "sym": "ACMESOLAR",
+     "px": 433.8,
+     "qty": 38,
+     "stop": 368.73,
+     "vol": 0.391,
+     "score": 0.747
+    },
+    {
+     "sym": "SAILIFE",
+     "px": 1827.6,
+     "qty": 9,
+     "stop": 1553.46,
+     "vol": 0.367,
+     "score": 0.736
+    },
+    {
+     "sym": "SONACOMS",
+     "px": 918.9,
+     "qty": 18,
+     "stop": 781.06,
+     "vol": 0.324,
+     "score": 0.736
+    },
+    {
+     "sym": "APARINDS",
+     "px": 14001.0,
+     "qty": 1,
+     "stop": 11900.85,
+     "vol": 0.478,
+     "score": 0.729
+    },
+    {
+     "sym": "AETHER",
+     "px": 1789.0,
+     "qty": 9,
+     "stop": 1520.65,
+     "vol": 0.428,
+     "score": 0.72
+    },
+    {
+     "sym": "SHRIPISTON",
+     "px": 4232.2,
+     "qty": 3,
+     "stop": 3597.37,
+     "vol": 0.405,
+     "score": 0.707
+    },
+    {
+     "sym": "GLAND",
+     "px": 3468.8,
+     "qty": 4,
+     "stop": 2948.48,
+     "vol": 0.347,
+     "score": 0.699
+    },
+    {
+     "sym": "MCX",
+     "px": 4100.7,
+     "qty": 4,
+     "stop": 3485.59,
+     "vol": 0.412,
+     "score": 0.668
+    },
+    {
+     "sym": "CEMPRO",
+     "px": 1321.3,
+     "qty": 12,
+     "stop": 1123.11,
+     "vol": 0.526,
+     "score": 0.654
+    },
+    {
+     "sym": "INOXINDIA",
+     "px": 2217.6,
+     "qty": 7,
+     "stop": 1884.96,
+     "vol": 0.444,
+     "score": 0.651
+    },
+    {
+     "sym": "LENSKART",
+     "px": 734.15,
+     "qty": 22,
+     "stop": 624.03,
+     "vol": 0.344,
+     "score": 0.633
+    },
+    {
+     "sym": "KIRLOSENG",
+     "px": 1725.1,
+     "qty": 9,
+     "stop": 1466.33,
+     "vol": 0.493,
+     "score": 0.625
+    },
+    {
+     "sym": "CRAFTSMAN",
+     "px": 12150.0,
+     "qty": 1,
+     "stop": 10327.5,
+     "vol": 0.371,
+     "score": 0.606
+    },
+    {
+     "sym": "BBOX",
+     "px": 878.8,
+     "qty": 18,
+     "stop": 746.98,
+     "vol": 0.473,
+     "score": 0.595
+    },
+    {
+     "sym": "ANANDRATHI",
+     "px": 2440.0,
+     "qty": 6,
+     "stop": 2074.0,
+     "vol": 0.189,
+     "score": 0.59
+    },
+    {
+     "sym": "RRKABEL",
+     "px": 1795.1,
+     "qty": 9,
+     "stop": 1525.83,
+     "vol": 0.431,
+     "score": 0.572
+    }
+   ]
+  },
+  "mom_nse": {
+   "name": "Risk-adjusted momentum (NSE Momentum 30 style): 6- and 12-month return divided by volatility",
+   "grade": "leaning",
+   "out": {
+    "months": 35,
+    "from": "2023-12-01",
+    "to": "2026-10-01",
+    "ex": 0.00745,
+    "t_ex": 1.1,
+    "net": 0.01525,
+    "t_net": 1.52,
+    "win_net": 0.543,
+    "cagr": 0.2393,
+    "nifty_cagr": 0.0511,
+    "maxdd": -0.2574,
+    "nifty_maxdd": -0.1434,
+    "sharpe": 1.06,
+    "beta": 0.78,
+    "turnover": 0.351
+   },
+   "picks": [
+    {
+     "sym": "ANANDRATHI",
+     "px": 2440.0,
+     "qty": 6,
+     "stop": 2074.0,
+     "vol": 0.189,
+     "score": 3.0
+    },
+    {
+     "sym": "ATHERENERG",
+     "px": 2002.8,
+     "qty": 8,
+     "stop": 1702.38,
+     "vol": 0.483,
+     "score": 3.0
+    },
+    {
+     "sym": "CUPID",
+     "px": 419.95,
+     "qty": 39,
+     "stop": 356.96,
+     "vol": 0.579,
+     "score": 3.0
+    },
+    {
+     "sym": "LAURUSLABS",
+     "px": 2573.7,
+     "qty": 6,
+     "stop": 2187.64,
+     "vol": 0.324,
+     "score": 3.0
+    },
+    {
+     "sym": "DIVISLAB",
+     "px": 12158.5,
+     "qty": 1,
+     "stop": 10334.73,
+     "vol": 0.261,
+     "score": 2.976
+    },
+    {
+     "sym": "RUBICON",
+     "px": 1866.7,
+     "qty": 8,
+     "stop": 1586.69,
+     "vol": 0.44,
+     "score": 2.838
+    },
+    {
+     "sym": "SANSERA",
+     "px": 4871.1,
+     "qty": 3,
+     "stop": 4140.44,
+     "vol": 0.441,
+     "score": 2.58
+    },
+    {
+     "sym": "WELCORP",
+     "px": 2319.8,
+     "qty": 7,
+     "stop": 1971.83,
+     "vol": 0.465,
+     "score": 2.492
+    },
+    {
+     "sym": "WELSPUNLIV",
+     "px": 286.78,
+     "qty": 58,
+     "stop": 243.76,
+     "vol": 0.486,
+     "score": 2.431
+    },
+    {
+     "sym": "SAILIFE",
+     "px": 1827.6,
+     "qty": 9,
+     "stop": 1553.46,
+     "vol": 0.367,
+     "score": 2.344
+    },
+    {
+     "sym": "CPPLUS",
+     "px": 4312.0,
+     "qty": 3,
+     "stop": 3665.2,
+     "vol": 0.425,
+     "score": 2.251
+    },
+    {
+     "sym": "GLAND",
+     "px": 3468.8,
+     "qty": 4,
+     "stop": 2948.48,
+     "vol": 0.347,
+     "score": 2.155
+    },
+    {
+     "sym": "SONACOMS",
+     "px": 918.9,
+     "qty": 18,
+     "stop": 781.06,
+     "vol": 0.324,
+     "score": 2.133
+    },
+    {
+     "sym": "PVRINOX",
+     "px": 1645.1,
+     "qty": 10,
+     "stop": 1398.33,
+     "vol": 0.333,
+     "score": 2.062
+    },
+    {
+     "sym": "AETHER",
+     "px": 1789.0,
+     "qty": 9,
+     "stop": 1520.65,
+     "vol": 0.428,
+     "score": 1.896
+    },
+    {
+     "sym": "MCX",
+     "px": 4100.7,
+     "qty": 4,
+     "stop": 3485.59,
+     "vol": 0.412,
+     "score": 1.734
+    },
+    {
+     "sym": "NAVINFLUOR",
+     "px": 10390.5,
+     "qty": 1,
+     "stop": 8831.92,
+     "vol": 0.361,
+     "score": 1.675
+    },
+    {
+     "sym": "LENSKART",
+     "px": 734.15,
+     "qty": 22,
+     "stop": 624.03,
+     "vol": 0.344,
+     "score": 1.673
+    },
+    {
+     "sym": "HONASA",
+     "px": 531.9,
+     "qty": 31,
+     "stop": 452.11,
+     "vol": 0.334,
+     "score": 1.653
+    },
+    {
+     "sym": "STLTECH",
+     "px": 643.0,
+     "qty": 25,
+     "stop": 546.55,
+     "vol": 0.644,
+     "score": 1.645
+    },
+    {
+     "sym": "SHYAMMETL",
+     "px": 1319.0,
+     "qty": 12,
+     "stop": 1121.15,
+     "vol": 0.291,
+     "score": 1.641
+    },
+    {
+     "sym": "ANTHEM",
+     "px": 1020.65,
+     "qty": 16,
+     "stop": 867.55,
+     "vol": 0.291,
+     "score": 1.629
+    },
+    {
+     "sym": "ACUTAAS",
+     "px": 4085.0,
+     "qty": 4,
+     "stop": 3472.25,
+     "vol": 0.474,
+     "score": 1.627
+    },
+    {
+     "sym": "EMCURE",
+     "px": 2323.1,
+     "qty": 7,
+     "stop": 1974.63,
+     "vol": 0.331,
+     "score": 1.617
+    },
+    {
+     "sym": "FEDERALBNK",
+     "px": 377.6,
+     "qty": 44,
+     "stop": 320.96,
+     "vol": 0.267,
+     "score": 1.575
+    },
+    {
+     "sym": "AUROPHARMA",
+     "px": 1858.0,
+     "qty": 8,
+     "stop": 1579.3,
+     "vol": 0.266,
+     "score": 1.575
+    },
+    {
+     "sym": "INOXINDIA",
+     "px": 2217.6,
+     "qty": 7,
+     "stop": 1884.96,
+     "vol": 0.444,
+     "score": 1.567
+    },
+    {
+     "sym": "BOSCHLTD",
+     "px": 53100.0,
+     "qty": 0,
+     "stop": 45135.0,
+     "vol": 0.311,
+     "score": 1.545
+    },
+    {
+     "sym": "ACMESOLAR",
+     "px": 433.8,
+     "qty": 38,
+     "stop": 368.73,
+     "vol": 0.391,
+     "score": 1.517
+    },
+    {
+     "sym": "PTCIL",
+     "px": 25410.0,
+     "qty": 0,
+     "stop": 21598.5,
+     "vol": 0.374,
+     "score": 1.51
+    }
+   ]
+  },
+  "resid_mom": {
+   "name": "Residual momentum: 12-1 month return left after the Nifty's move, divided by its own noise",
+   "grade": "leaning",
+   "out": {
+    "months": 35,
+    "from": "2023-12-01",
+    "to": "2026-10-01",
+    "ex": 0.00876,
+    "t_ex": 1.62,
+    "net": 0.0166,
+    "t_net": 1.9,
+    "win_net": 0.657,
+    "cagr": 0.2597,
+    "nifty_cagr": 0.0511,
+    "maxdd": -0.2697,
+    "nifty_maxdd": -0.1434,
+    "sharpe": 1.15,
+    "beta": 1.0,
+    "turnover": 0.34
+   },
+   "picks": [
+    {
+     "sym": "STLTECH",
+     "px": 643.0,
+     "qty": 25,
+     "stop": 546.55,
+     "vol": 0.644,
+     "score": 4.123
+    },
+    {
+     "sym": "LAURUSLABS",
+     "px": 2573.7,
+     "qty": 6,
+     "stop": 2187.64,
+     "vol": 0.324,
+     "score": 3.595
+    },
+    {
+     "sym": "CUPID",
+     "px": 419.95,
+     "qty": 39,
+     "stop": 356.96,
+     "vol": 0.579,
+     "score": 3.279
+    },
+    {
+     "sym": "SANSERA",
+     "px": 4871.1,
+     "qty": 3,
+     "stop": 4140.44,
+     "vol": 0.441,
+     "score": 3.151
+    },
+    {
+     "sym": "HFCL",
+     "px": 180.74,
+     "qty": 92,
+     "stop": 153.63,
+     "vol": 0.547,
+     "score": 3.122
+    },
+    {
+     "sym": "WELCORP",
+     "px": 2319.8,
+     "qty": 7,
+     "stop": 1971.83,
+     "vol": 0.465,
+     "score": 3.041
+    },
+    {
+     "sym": "ANANDRATHI",
+     "px": 2440.0,
+     "qty": 6,
+     "stop": 2074.0,
+     "vol": 0.189,
+     "score": 2.961
+    },
+    {
+     "sym": "SONACOMS",
+     "px": 918.9,
+     "qty": 18,
+     "stop": 781.06,
+     "vol": 0.324,
+     "score": 2.703
+    },
+    {
+     "sym": "CPPLUS",
+     "px": 4312.0,
+     "qty": 3,
+     "stop": 3665.2,
+     "vol": 0.425,
+     "score": 2.522
+    },
+    {
+     "sym": "MTARTECH",
+     "px": 5873.0,
+     "qty": 2,
+     "stop": 4992.05,
+     "vol": 0.608,
+     "score": 2.388
+    },
+    {
+     "sym": "DIVISLAB",
+     "px": 12158.5,
+     "qty": 1,
+     "stop": 10334.73,
+     "vol": 0.261,
+     "score": 2.375
+    },
+    {
+     "sym": "ACUTAAS",
+     "px": 4085.0,
+     "qty": 4,
+     "stop": 3472.25,
+     "vol": 0.474,
+     "score": 2.363
+    },
+    {
+     "sym": "SYRMA",
+     "px": 1610.9,
+     "qty": 10,
+     "stop": 1369.27,
+     "vol": 0.461,
+     "score": 2.335
+    },
+    {
+     "sym": "RUBICON",
+     "px": 1866.7,
+     "qty": 8,
+     "stop": 1586.69,
+     "vol": 0.44,
+     "score": 2.313
+    },
+    {
+     "sym": "MOTHERSON",
+     "px": 172.93,
+     "qty": 96,
+     "stop": 146.99,
+     "vol": 0.365,
+     "score": 2.308
+    },
+    {
+     "sym": "ATHERENERG",
+     "px": 2002.8,
+     "qty": 8,
+     "stop": 1702.38,
+     "vol": 0.483,
+     "score": 2.259
+    },
+    {
+     "sym": "SAILIFE",
+     "px": 1827.6,
+     "qty": 9,
+     "stop": 1553.46,
+     "vol": 0.367,
+     "score": 2.211
+    },
+    {
+     "sym": "GRANULES",
+     "px": 812.4,
+     "qty": 20,
+     "stop": 690.54,
+     "vol": 0.3,
+     "score": 2.201
+    },
+    {
+     "sym": "FEDERALBNK",
+     "px": 377.6,
+     "qty": 44,
+     "stop": 320.96,
+     "vol": 0.267,
+     "score": 2.148
+    },
+    {
+     "sym": "SHRIPISTON",
+     "px": 4232.2,
+     "qty": 3,
+     "stop": 3597.37,
+     "vol": 0.405,
+     "score": 2.138
+    },
+    {
+     "sym": "GLAND",
+     "px": 3468.8,
+     "qty": 4,
+     "stop": 2948.48,
+     "vol": 0.347,
+     "score": 2.031
+    },
+    {
+     "sym": "LLOYDSME",
+     "px": 1531.8,
+     "qty": 10,
+     "stop": 1302.03,
+     "vol": 0.371,
+     "score": 2.028
+    },
+    {
+     "sym": "CRAFTSMAN",
+     "px": 12150.0,
+     "qty": 1,
+     "stop": 10327.5,
+     "vol": 0.371,
+     "score": 1.959
+    },
+    {
+     "sym": "MCX",
+     "px": 4100.7,
+     "qty": 4,
+     "stop": 3485.59,
+     "vol": 0.412,
+     "score": 1.924
+    },
+    {
+     "sym": "MAHABANK",
+     "px": 98.9,
+     "qty": 168,
+     "stop": 84.06,
+     "vol": 0.366,
+     "score": 1.919
+    },
+    {
+     "sym": "ADANIPORTS",
+     "px": 1854.0,
+     "qty": 8,
+     "stop": 1575.9,
+     "vol": 0.311,
+     "score": 1.894
+    },
+    {
+     "sym": "HONASA",
+     "px": 531.9,
+     "qty": 31,
+     "stop": 452.11,
+     "vol": 0.334,
+     "score": 1.888
+    },
+    {
+     "sym": "LENSKART",
+     "px": 734.15,
+     "qty": 22,
+     "stop": 624.03,
+     "vol": 0.344,
+     "score": 1.882
+    },
+    {
+     "sym": "AETHER",
+     "px": 1789.0,
+     "qty": 9,
+     "stop": 1520.65,
+     "vol": 0.428,
+     "score": 1.822
+    },
+    {
+     "sym": "TVSMOTOR",
+     "px": 4613.9,
+     "qty": 3,
+     "stop": 3921.81,
+     "vol": 0.284,
+     "score": 1.821
+    }
+   ]
+  },
+  "mom_trend": {
+   "name": "Momentum when the Nifty is above its 200-day average, low volatility when it is below",
+   "grade": "leaning",
+   "out": {
+    "months": 35,
+    "from": "2023-12-01",
+    "to": "2026-10-01",
+    "ex": 0.00094,
+    "t_ex": 0.15,
+    "net": 0.00881,
+    "t_net": 1.47,
+    "win_net": 0.457,
+    "cagr": 0.1625,
+    "nifty_cagr": 0.0511,
+    "maxdd": -0.143,
+    "nifty_maxdd": -0.1434,
+    "sharpe": 1.0,
+    "beta": 0.84,
+    "turnover": 0.331
+   },
+   "picks": [
+    {
+     "sym": "ANANDRATHI",
+     "px": 2440.0,
+     "qty": 6,
+     "stop": 2074.0,
+     "vol": 0.189,
+     "score": 3.0
+    },
+    {
+     "sym": "ATHERENERG",
+     "px": 2002.8,
+     "qty": 8,
+     "stop": 1702.38,
+     "vol": 0.483,
+     "score": 3.0
+    },
+    {
+     "sym": "CUPID",
+     "px": 419.95,
+     "qty": 39,
+     "stop": 356.96,
+     "vol": 0.579,
+     "score": 3.0
+    },
+    {
+     "sym": "LAURUSLABS",
+     "px": 2573.7,
+     "qty": 6,
+     "stop": 2187.64,
+     "vol": 0.324,
+     "score": 3.0
+    },
+    {
+     "sym": "DIVISLAB",
+     "px": 12158.5,
+     "qty": 1,
+     "stop": 10334.73,
+     "vol": 0.261,
+     "score": 2.976
+    },
+    {
+     "sym": "RUBICON",
+     "px": 1866.7,
+     "qty": 8,
+     "stop": 1586.69,
+     "vol": 0.44,
+     "score": 2.838
+    },
+    {
+     "sym": "SANSERA",
+     "px": 4871.1,
+     "qty": 3,
+     "stop": 4140.44,
+     "vol": 0.441,
+     "score": 2.58
+    },
+    {
+     "sym": "WELCORP",
+     "px": 2319.8,
+     "qty": 7,
+     "stop": 1971.83,
+     "vol": 0.465,
+     "score": 2.492
+    },
+    {
+     "sym": "WELSPUNLIV",
+     "px": 286.78,
+     "qty": 58,
+     "stop": 243.76,
+     "vol": 0.486,
+     "score": 2.431
+    },
+    {
+     "sym": "SAILIFE",
+     "px": 1827.6,
+     "qty": 9,
+     "stop": 1553.46,
+     "vol": 0.367,
+     "score": 2.344
+    },
+    {
+     "sym": "CPPLUS",
+     "px": 4312.0,
+     "qty": 3,
+     "stop": 3665.2,
+     "vol": 0.425,
+     "score": 2.251
+    },
+    {
+     "sym": "GLAND",
+     "px": 3468.8,
+     "qty": 4,
+     "stop": 2948.48,
+     "vol": 0.347,
+     "score": 2.155
+    },
+    {
+     "sym": "SONACOMS",
+     "px": 918.9,
+     "qty": 18,
+     "stop": 781.06,
+     "vol": 0.324,
+     "score": 2.133
+    },
+    {
+     "sym": "PVRINOX",
+     "px": 1645.1,
+     "qty": 10,
+     "stop": 1398.33,
+     "vol": 0.333,
+     "score": 2.062
+    },
+    {
+     "sym": "AETHER",
+     "px": 1789.0,
+     "qty": 9,
+     "stop": 1520.65,
+     "vol": 0.428,
+     "score": 1.896
+    },
+    {
+     "sym": "MCX",
+     "px": 4100.7,
+     "qty": 4,
+     "stop": 3485.59,
+     "vol": 0.412,
+     "score": 1.734
+    },
+    {
+     "sym": "NAVINFLUOR",
+     "px": 10390.5,
+     "qty": 1,
+     "stop": 8831.92,
+     "vol": 0.361,
+     "score": 1.675
+    },
+    {
+     "sym": "LENSKART",
+     "px": 734.15,
+     "qty": 22,
+     "stop": 624.03,
+     "vol": 0.344,
+     "score": 1.673
+    },
+    {
+     "sym": "HONASA",
+     "px": 531.9,
+     "qty": 31,
+     "stop": 452.11,
+     "vol": 0.334,
+     "score": 1.653
+    },
+    {
+     "sym": "STLTECH",
+     "px": 643.0,
+     "qty": 25,
+     "stop": 546.55,
+     "vol": 0.644,
+     "score": 1.645
+    },
+    {
+     "sym": "SHYAMMETL",
+     "px": 1319.0,
+     "qty": 12,
+     "stop": 1121.15,
+     "vol": 0.291,
+     "score": 1.641
+    },
+    {
+     "sym": "ANTHEM",
+     "px": 1020.65,
+     "qty": 16,
+     "stop": 867.55,
+     "vol": 0.291,
+     "score": 1.629
+    },
+    {
+     "sym": "ACUTAAS",
+     "px": 4085.0,
+     "qty": 4,
+     "stop": 3472.25,
+     "vol": 0.474,
+     "score": 1.627
+    },
+    {
+     "sym": "EMCURE",
+     "px": 2323.1,
+     "qty": 7,
+     "stop": 1974.63,
+     "vol": 0.331,
+     "score": 1.617
+    },
+    {
+     "sym": "FEDERALBNK",
+     "px": 377.6,
+     "qty": 44,
+     "stop": 320.96,
+     "vol": 0.267,
+     "score": 1.575
+    },
+    {
+     "sym": "AUROPHARMA",
+     "px": 1858.0,
+     "qty": 8,
+     "stop": 1579.3,
+     "vol": 0.266,
+     "score": 1.575
+    },
+    {
+     "sym": "INOXINDIA",
+     "px": 2217.6,
+     "qty": 7,
+     "stop": 1884.96,
+     "vol": 0.444,
+     "score": 1.567
+    },
+    {
+     "sym": "BOSCHLTD",
+     "px": 53100.0,
+     "qty": 0,
+     "stop": 45135.0,
+     "vol": 0.311,
+     "score": 1.545
+    },
+    {
+     "sym": "ACMESOLAR",
+     "px": 433.8,
+     "qty": 38,
+     "stop": 368.73,
+     "vol": 0.391,
+     "score": 1.517
+    },
+    {
+     "sym": "PTCIL",
+     "px": 25410.0,
+     "qty": 0,
+     "stop": 21598.5,
+     "vol": 0.374,
+     "score": 1.51
+    }
+   ]
+  }
+ }
+}

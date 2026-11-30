@@ -22,7 +22,10 @@ const find=q=>{q=String(q||"").trim();if(!q)return null;if(INS[q])return INS[q];
   const s=u.split(" · ")[0].trim();if(INS[s])return INS[s];return Object.values(INS).find(x=>x.k.toUpperCase()===s||x.name.toUpperCase()===u)||null};
 
 /* ---------- prices ---------- */
-function live(x){const q=window.TLIVE;let a=q&&x.sid!=null&&(q[x.seg]||{})[String(x.sid)];if(a&&a[0]){const R0=((D.rs||{}).stocks||{})[x.k]||{},done=String(window.TLIVE_T||"").slice(0,10)===(D.rs||{}).pcd;return{ltp:a[0],pc:done?(R0.pc||null):(a[4]||null),t:window.TLIVE_T}}
+function live(x){const q=window.TLIVE;let a=q&&x.sid!=null&&(q[x.seg]||{})[String(x.sid)];if(a&&a[0]){const R0=((D.rs||{}).stocks||{})[x.k]||{},done=String(window.TLIVE_T||"").slice(0,10)===(D.rs||{}).pcd;let pc=done?(R0.pc||null):(a[4]||null);
+    /* Dhan's previous close is sometimes wrong (e.g. TECHM 1813.9 on 30 Nov vs our 906.95 close, so -49%): trust our own last close when they differ by over 25% */
+    if(!done&&pc){const ref=(x.mk&&x.mk.last)||((typeof RS!=="undefined"&&RS[x.k])||{}).last||((typeof TODAY!=="undefined"&&TODAY[x.k])||{}).c;if(ref&&Math.abs(pc/ref-1)>0.25)pc=ref}
+    return{ltp:a[0],pc,t:window.TLIVE_T}}
   const e=typeof LIVE!=="undefined"&&LIVE.eq&&LIVE.eq[x.k];return e&&e.ltp?{ltp:e.ltp,pc:e.pc||null,t:LIVE.t}:null}
 function closes(x){
   if(x.mk){const h=x.mk.hist;if(h&&h.c&&h.c.length>20)return{c:h.c.slice(),d:h.d.slice()};return{c:(x.mk.spark||[]).slice(),d:null}}
@@ -247,7 +250,7 @@ $("az-quick").innerHTML=["Nifty 50","Nifty Bank","NIFTYBEES","GOLD","SILVER","CR
 document.addEventListener("click",e=>{const b=e.target.closest("[data-az]");if(b)window.azGo(b.dataset.az)});
 $("az-proof").onclick=()=>{const p=$("proof");p.hidden=!p.hidden;$("az-proof").textContent=p.hidden?"Show proof":"Hide proof";if(!p.hidden)p.scrollIntoView()};
 document.addEventListener("tlive",()=>{if(CUR&&!$("az").hidden&&Date.now()-LAST>15000)render();sumLive();try{if($("tm-move"))movers()}catch(e){console.error("movers",e)}try{if($("tm-next"))nextView()}catch(e){console.error("next",e)}try{mvLive()}catch(e){console.error("mv",e)}
-  document.querySelectorAll("[data-lc]").forEach(el=>{const d=dayChg(el.dataset.lc);if(d.c==null)return;el.textContent=(d.live?F(d.ltp)+" ":"")+P(d.c,1);el.className=d.c>0?"up":d.c<0?"down":""})});
+  document.querySelectorAll("[data-lcp]").forEach(el=>{const d=dayChg(el.dataset.lcp);if(d.c==null)return;el.textContent=(d.live?F(d.ltp)+" ":"")+P(d.c,1);el.className=d.c>0?"up":d.c<0?"down":""})});
 {let s=null;try{s=localStorage.getItem("az-last")}catch(e){}open(s&&find(s)?s:"Nifty 50")}
 
 /* ---------- Terminal summary: what worked, in one place ---------- */
@@ -302,7 +305,7 @@ function nextView(){const host=document.querySelector("#term .twrap");if(!host)r
   const adj=x=>x==null?x:(1+x)*nk-1,V=Object.assign({},V0,{r63:adj(V0.r63!=null?V0.r63:V0.nifty_r63),vs200:adj(V0.vs200!=null?V0.vs200:V0.nifty_vs200)});
   if(V0.vix)V.vix=Object.assign({},V0.vix,{vix:V0.vix.vix*vk,day_pts:Math.round(V0.vix.day_pts*vk*nk),month_pts:Math.round(V0.vix.month_pts*vk*nk)});
   const pc=(x,d=1)=>x==null?"–":(x>0?"+":"")+(x*100).toFixed(d)+"%";const vx=V.vix,mv=(M.view||{}),q=mv.pct;
-  const val=q==null?null:q<0.33?["Expensive","down","Don't chase; add only on dips."]:q>0.67?["Cheap","up","Accumulate quality on weakness."]:["Fair","","Be selective."];
+  const val=q==null?null:q<0.33?["Overvalued","down","Don't chase; add only on dips."]:q>0.67?["Undervalued","up","Accumulate quality on weakness."]:["Fair","","Be selective."];
   const fav=(Y.use||[]).slice(0,2).map(x=>x.name),bad=(Y.avoid||[]).slice(0,1).map(x=>x.name);
   const t=[];
   t.push(`<div><h4>Market type</h4><b class="big">${E(String(V.label||V.regime_text||Y.label||"–").split(":")[0])}</b><p>Nifty ${pc(V.r63!=null?V.r63:V.nifty_r63)} over 3 months, ${pc(V.vs200!=null?V.vs200:V.nifty_vs200)} vs its 200-day.</p></div>`);
@@ -429,7 +432,7 @@ function swingScore(s){const r=RS[s];if(!r||(r.turnover_cr||0)<10||ranAlready(s)
   if(r.rsi!=null&&(r.rsi<45||r.rsi>72))sc-=0.7;if(!why.length)return null;return{s,sc,why:[...new Set(why)].slice(0,3)}}
 function bestSwing(n=5,pool){return (pool||STK).map(swingScore).filter(Boolean).sort((a,b)=>b.sc-a.sc).slice(0,n)}
 function pcard(z,kind){const p=plan(z.s),d=dayChg(z.s),r=RS[z.s]||{};
-  return `<button class="pc" data-mk="${E(z.s)}"><div class="pct"><b>${E(z.s)}</b><span data-lc="${E(z.s)}" class="${d.c>0?"up":d.c<0?"down":""}">${d.c==null?"":(d.live?F(d.ltp)+" ":"")+P(d.c,1)}</span></div>${spark(z.s)}
+  return `<button class="pc" data-mk="${E(z.s)}"><div class="pct"><b>${E(z.s)}</b><span data-lcp="${E(z.s)}" class="${d.c>0?"up":d.c<0?"down":""}">${d.c==null?"":(d.live?F(d.ltp)+" ":"")+P(d.c,1)}</span></div>${spark(z.s)}
    <p class="sm">${E(kind==="v"?z.line:z.why.join(" · "))}</p>${kind==="v"?"":p?`<div class="pl"><span>Buy ~${F(p.last)}</span><span class="down">Stop ${F(p.stop)}</span><span class="up">Target ${F(p.tgt)}</span><span>Qty ${p.qty}</span></div>`:""}</button>`}
 /* live day change for a board row: live price vs the feed's previous close (a[4]), else the last close baked into the page */
 /* the nightly market view with Nifty and VIX figures moved to today's live prices */
@@ -442,17 +445,21 @@ function mvLive(){const el=$("mv-live");if(!el)return;const V=LVIEW(),vx=V.vix,p
    ${vx?`<div class="sumbar"><span>Tomorrow's range (India VIX ${F(vx.vix,1)}): <b>±${vx.day_pts} pts</b></span><span>Next month: <b>±${vx.month_pts} pts</b></span><span>Chance of a 1.5%+ day: <b>${sh(vx.p_move15)}</b></span><span class="sm">range held ${sh(vx.hit1)} of ${vx.days} days (68% expected)</span></div>`:""}`}
 window.ajDayChg=(...a)=>dayChg(...a);window.ajMkChg=(...a)=>mkChg(...a);
 function mkChg(r){const x=INS[r.k],L=x&&live(x);if(L&&L.ltp){const pc=L.pc||r.last;if(pc)return{last:L.ltp,c:L.ltp/pc-1}}return{last:r.last,c:r.chg}}
-function movers(){const tw=document.querySelector("#term .twrap");if(!tw)return;const old=$("tm-move");const all=[];
-  Object.entries(MK.groups||{}).forEach(([g,rows])=>rows.forEach(r=>{if(/VIX|Liquid/i.test(r.name))return;const c=mkChg(r).c;if(c!=null)all.push({k:r.k,n:r.name,g,c,m:r.r21})}));
+/* Markets today: rebuilt on every live tick so the bars and the Nifty line show today's move, not the last close's */
+function lchg(r){const x=INS[r.k],L=x&&live(x);if(!L)return{c:r.chg,v:r.last,live:false};const lt=String(L.t||"").slice(0,10),base=r.d===lt?r.prev:(L.pc||r.last);return{c:base?L.ltp/base-1:r.chg,v:L.ltp,live:true}}
+function moversHTML(){const all=[];
+  Object.entries(MK.groups||{}).forEach(([g,rows])=>rows.forEach(r=>{if(/VIX|Liquid/i.test(r.name))return;const c=lchg(r).c;if(c!=null)all.push({k:r.k,n:r.name,g,c,m:r.r21})}));
   all.sort((a,b)=>b.c-a.c);const up=all.filter(x=>x.c>0).slice(0,5),dn=all.filter(x=>x.c<0).slice(-5).reverse(),mx=Math.max(...all.map(x=>Math.abs(x.c)),0.005);
-  const bar=x=>`<button class="dbar" data-mk="${E(x.k)}"><span class="dl">${E(x.n)}</span><span class="dt"><i class="${x.c>0?"gd":"bd"}" style="${x.c>0?"left":"right"}:50%;width:${Math.min(50,Math.abs(x.c)/mx*50)}%"></i></span><span class="dv ${x.c>0?"up":"down"}">${P(x.c,2)}</span></button>`;
-  const vx=(MK.groups.Indices||[]).find(r=>/VIX/.test(r.name)),n50=(MK.groups.Indices||[]).find(r=>r.k==="Nifty 50");
-  const nq=n50&&mkChg(n50),vq=vx&&mkChg(vx);
-  const d=old||document.createElement("div");d.id="tm-move";d.className="pnl tm-idx";
-  d.innerHTML=`<div class="head"><h2>Markets today</h2><span class="sm">${nq&&nq.last?`Nifty ${F(nq.last)} <b class="${nq.c>0?"up":"down"}">${P(nq.c,2)}</b>`:""}${vq&&vq.last?` · VIX ${F(vq.last,1)}`:""}</span></div>
+  const bar=x=>`<button class="dbar" data-mk="${E(x.k)}"><span class="dl">${E(x.n)}</span><span class="dt"><i class="${x.c>0?"gd":"bd"}" style="${x.c>0?"left":"right"}:50%;width:${Math.min(50,Math.abs(x.c)/mx*50)}%"></i></span><span class="dv ${x.c>0?"up":"down"}" data-tk="${E(x.k)}">${P(x.c,2)}</span></button>`;
+  const vx=(MK.groups.Indices||[]).find(r=>/VIX/.test(r.name)),n50=(MK.groups.Indices||[]).find(r=>r.k==="Nifty 50"),nq=n50&&lchg(n50),vq=vx&&lchg(vx);
+  return `<div class="head"><h2>Markets today${nq&&nq.live?' <span class="sm" style="color:var(--up)">● live</span>':""}</h2><span class="sm">${nq?`Nifty <b data-tk="n50">${F(nq.v)}</b> <b class="${nq.c>0?"up":"down"}">${P(nq.c,2)}</b>`:""}${vq?` · VIX ${F(vq.v,1)}`:""}</span></div>
    <h4 class="sm">Rose the most</h4><div class="dbars">${up.map(bar).join("")||'<p class="sm">none</p>'}</div><h4 class="sm">Fell the most</h4><div class="dbars">${dn.map(bar).join("")||'<p class="sm">none</p>'}</div>
-   <p class="sm">Indices, ETFs and MCX together; tap any to analyze.</p>`;
-  if(old)return;tw.insertBefore(d,tw.firstChild);
+   <p class="sm">Indices, ETFs and MCX together; tap any to analyze.</p>`}
+let MVT=0;document.addEventListener("tlive",()=>{const d=$("tm-move");if(!d||Date.now()-MVT<4000)return;MVT=Date.now();try{d.innerHTML=moversHTML()}catch(e){console.error("movers",e)}});
+function movers(){const tw=document.querySelector("#term .twrap");if(!tw||$("tm-move"))return;
+  const d=document.createElement("div");d.id="tm-move";d.className="pnl tm-idx";
+  d.innerHTML=moversHTML();
+  tw.insertBefore(d,tw.firstChild);
   /* the full board and the ticker strip fold away */
   const mk=$("tm-mk"),sec=mk&&mk.closest("section");if(sec){const f=document.createElement("details");f.className="tm-idx tm-tables";f.innerHTML="<summary>All indices, ETFs and MCX</summary>";sec.parentNode.insertBefore(f,sec);f.appendChild(sec)}
   const st=$("tm-strip");if(st)st.style.display="none"}
@@ -483,7 +490,7 @@ function techPicks(n=6){const cap=((window.CFG||{}).capital)||500000,ml=((window
   res.forEach(z=>{z.m=machine(z.c,z.pl);z.h=history(z.c,z.k);const sc=z.pl.e/z.last||1;z.qty=Math.max(0,Math.min(Math.floor(ml/z.pl.R),Math.floor(cap/z.pl.e)))});
   return res.filter(z=>z.m.avgR>0&&z.h.l<=z.h.w+1).sort((a,b)=>b.m.avgR-a.m.avgR).slice(0,n)}
 function tcard(z){const d=dayChg(z.s),m=z.m,w=x=>Math.round(x*100);
-  return `<button class="pc" data-mk="${E(z.s)}"><div class="pct"><b>${E(z.s)}</b><span data-lc="${E(z.s)}" class="${d.c>0?"up":d.c<0?"down":""}">${d.c==null?"":(d.live?F(d.ltp)+" ":"")+P(d.c,1)}</span></div>
+  return `<button class="pc" data-mk="${E(z.s)}"><div class="pct"><b>${E(z.s)}</b><span data-lcp="${E(z.s)}" class="${d.c>0?"up":d.c<0?"down":""}">${d.c==null?"":(d.live?F(d.ltp)+" ":"")+P(d.c,1)}</span></div>
    <p class="sm"><b>${E(SETUPS[z.k])}</b>${z.volx?` · volume ${F(z.volx,1)}× normal`:""}</p>${spark(z.s)}
    <div class="pl"><span>Entry ${F(z.pl.e)}</span><span class="down">Stop ${F(z.pl.st)}</span><span class="up">Target ${F(z.pl.tg)}</span><span>Qty ${z.qty}</span></div>
    <div class="odds" title="10,000 replays over 15 sessions"><i class="gd" style="width:${w(m.tf)}%"></i><i class="bd" style="width:${w(m.sf)}%"></i><i style="width:${w(m.nn)}%"></i></div>
@@ -554,9 +561,7 @@ function pages(){const tw=document.querySelector("#term .twrap");if(!tw||$("pg-t
   const vm=$("vm");if(vm){const vs=$("sec-val");pg.val.appendChild(vm);if(vs)vs.remove()}
   const nw=$("newsx");if(nw)pg.news.appendChild(nw);
   const best=$("tm-best");if(best)best.remove();
-  const fav=document.createElement("div");fav.id="tm-fav";const dv=(window.DAMV||[]).slice(0,2);
-  fav.innerHTML=`<div class="head"><h2>Favourable now</h2><span class="sm">tap a card to analyze</span></div><div class="pcg">${tp.slice(0,3).map(tcard).join("")}${dv.map(z=>pcard(z,"v")).join("")}</div>`;
-  [...tw.children].forEach(x=>pg.term.appendChild(x));const nx=$("tm-next");if(nx)nx.parentNode.insertBefore(fav,nx.nextSibling);
+  [...tw.children].forEach(x=>pg.term.appendChild(x));
   ["term","tech","val","news"].forEach(k=>tw.appendChild(pg[k]));
   /* four tabs: Terminal, Technical, Value, News; Analyze opens from any name */
   const bar=document.querySelector(".tabs");document.querySelectorAll(".tabs .tab[data-t]").forEach(b=>b.style.display="none");
@@ -574,4 +579,36 @@ function sumLive(){document.querySelectorAll("#tm-eye .chip[data-mk]").forEach(b
 try{sum()}catch(e){console.error("sum",e)}
 /* the Nifty 500 screener (all presets and filters) sits on the Terminal tab, above the at-a-glance cards */
 try{const r=document.getElementById("research"),t=document.getElementById("tm-eye");if(r&&t)t.parentNode.insertBefore(r,t.previousElementSibling)}catch(e){console.error("move screener",e)}
+
+/* ---------- 27 Nov (ADARSH): Recommendations next to "Markets today" (Value picks | Technical picks, kept separate),
+   and a Damodaran-style valuation of indices and their ETFs on the Terminal tab ---------- */
+const ETF_IDX={NIFTYBEES:"Nifty 50",BANKBEES:"Nifty Bank",ITBEES:"Nifty IT",PSUBNKBEES:"Nifty PSU Bank"};
+function ivRows(){const I=((window.MACRO||{}).idxval)||[];return I.map(x=>Object.assign({},x,{etf:Object.keys(ETF_IDX).find(k=>ETF_IDX[k]===x.name)||null,
+  v:x.pct>0.67?["Undervalued","up"]:x.pct<0.33?["Overvalued","down"]:["Fair","warn"]})).sort((a,b)=>b.pct-a.pct)}
+function recs(){const mv=$("tm-move");if(!mv||$("tm-rec"))return;
+  const row=document.createElement("div");row.id="tm-row";mv.parentNode.insertBefore(row,mv);row.appendChild(mv);
+  const vp=(window.DAMV||[]).slice(0,4),near=vp.length?[]:(window.DAMN||[]).slice(0,3),seen=new Set(),tp=techPicks(12).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,4),IV=ivRows(),cheapIdx=IV.filter(x=>x.v[0]==="Undervalued").slice(0,2),bestIdx=cheapIdx.length?[]:IV.slice(0,1);
+  const ch=s=>{const d=dayChg(s);return `<span class="dv ${d.c>0?"up":d.c<0?"down":""}">${d.c==null?"":P(d.c,2)}</span>`};
+  const vr=z=>`<button class="rk" data-mk="${E(z.s)}"><span class="rn">${E(z.s)}</span>${ch(z.s)}<span class="rl">${E(z.line)}</span></button>`;
+  const ir=x=>`<button class="rk" data-mk="${E(x.etf||x.name)}"><span class="rn">${E(x.etf?x.etf+" ("+x.name+")":x.name)}</span>${ch(x.etf||x.name)}<span class="rl">${x.v[0]}: risk premium cheaper than ${Math.round(x.pct*100)}% of its history · P/E ${F(x.pe,1)} vs usual ${F(x.med,1)}</span></button>`;
+  const tr=z=>`<button class="rk" data-mk="${E(z.s)}"><span class="rn">${E(z.s)}</span>${ch(z.s)}<span class="rl">${E(SETUPS[z.k]||z.k)} · target first ${Math.round(z.m.tf*100)}%, stop first ${Math.round(z.m.sf*100)}% · ${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}R</span><span class="rl">Entry ${F(z.pl.e)} · <b class="down">Stop ${F(z.pl.st)}</b> · <b class="up">Target ${F(z.pl.tg)}</b> · Qty ${z.qty}</span></button>`;
+  const d=document.createElement("div");d.id="tm-rec";d.className="pnl";
+  d.innerHTML=`<div class="head"><h2>Recommendations</h2><span class="sm">tap any to analyze</span></div>
+   <div class="rt2"><div class="rtile"><h4>Value discount picks <span class="sm">Damodaran tests · hold 1–3 years · untested by our back-test</span></h4>${vp.map(vr).join("")}${near.length?`<p class="sm">No stock passes all three value tests today. Closest: earn well above their cost of capital, low debt, priced below value, but by less than 25%.</p>${near.map(vr).join("")}`:""}${cheapIdx.map(ir).join("")}${bestIdx.length?`<p class="sm">No index is undervalued against its own history. Least overvalued:</p>${bestIdx.map(ir).join("")}`:""}</div>
+   <div class="rtile"><h4>Momentum picks <span class="sm">setups · up to 15 sessions</span></h4>${(()=>{const f=window.FPICK||{},r=(f.rules||{}).mom12_1;if(!r||!r.picks||!r.picks.length)return"";const o=r.out||{};return `<p class="sm"><b>Monthly 12-1 rule</b> · <b class="warn">${r.grade==="keep"?"Proven":"Leaning, not proven"}</b>: ${r.picks.slice(0,5).map(p=>E(p.sym)).join(", ")}… (${r.picks.length} names, Monitor MOM). Out of sample ${P(o.ex,2)}/month vs the average stock, t ${o.t_ex==null?"–":o.t_ex.toFixed(2)}; worst fall ${P(o.maxdd,0)}.</p>`})()}${tp.map(tr).join("")||'<p class="sm">No setup that suits this market fired on the last close.</p>'}</div></div>
+   <p class="sm">Value discount and momentum picks are separate lists. Qty from Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)} capital. Detail: Value and Technical tabs.</p>`;
+  row.appendChild(d)}
+function idxVal(){const host=$("tm-row");if(!host||$("tm-iv"))return;const R=ivRows();if(!R.length)return;const M=window.MACRO||{};
+  const etfNote={JUNIORBEES:"Next 50: no index P/E feed yet",CPSEETF:"CPSE: no index P/E feed yet",MON100:"Nasdaq 100: US index, not valued here",GOLDBEES:"Gold: no earnings, so it can only be priced, not valued",SILVERBEES:"Silver: no earnings, priced not valued",LIQUIDBEES:"Liquid: cash, earns about the overnight rate"};
+  const d=document.createElement("div");d.id="tm-iv";d.className="pnl";
+  d.innerHTML=`<div class="head"><h2>What indices and ETFs are worth</h2><span class="sm">10-year bond ${M.gsec!=null?F(M.gsec,2)+"%":"–"} · cheapest first</span></div>
+   <div class="scroll"><table class="rt"><tr><th>Index</th><th>ETF</th><th class="n">P/E (usual)</th><th class="n">Earnings yield</th><th class="n">Risk premium (usual)</th><th class="n">Cheaper than</th><th>Verdict</th></tr>
+   ${R.map(x=>`<tr class="go" data-mk="${E(x.etf||x.name)}"><td>${E(x.name.replace(/^Nifty /,"Nifty "))}</td><td>${x.etf?`<button class="lnk" data-mk="${E(x.etf)}">${E(x.etf)}</button>`:'<span class="sm">–</span>'}</td><td class="n">${F(x.pe,1)} <span class="sm">(${F(x.med,1)})</span></td><td class="n">${(x.ey*100).toFixed(1)}%</td><td class="n">${(x.erp*100).toFixed(1)}% <span class="sm">(${(x.erp_med*100).toFixed(1)}%)</span></td><td class="n">${Math.round(x.pct*100)}% of ${x.n} months</td><td><b class="${x.v[1]}">${x.v[0]}</b></td></tr>`).join("")}</table></div>
+   <p class="sm">Damodaran's way to value a market: the risk premium is the earnings yield (1 ÷ P/E) plus the growth the index can sustain (ROE × retained profit) minus the risk-free rate (the 10-year bond less India's default spread, ${R[0].rf!=null?(R[0].rf*100).toFixed(1)+"%":"–"}). A higher premium than usual means you are paid more to own stocks, so the index is cheaper. Each index is ranked against its own monthly history, because sectors like FMCG always trade at high P/Es. Undervalued = cheaper than two-thirds of its history, Overvalued = dearer than two-thirds. P/E is NSE's last published figure scaled to today's price (${E(M.asof||"")}). An index ETF is worth what its index is worth. ${Object.values(etfNote).join(". ")}.</p>`;
+  host.parentNode.insertBefore(d,host.nextSibling);
+  d.addEventListener("click",e=>{const b=e.target.closest("[data-mk]");if(b&&window.azGo){e.stopPropagation();azGo(b.dataset.mk)}})}
+setTimeout(()=>{try{recs();idxVal()}catch(e){console.error("recs",e)}
+  const r=$("tm-rec");if(r)r.addEventListener("click",e=>{const b=e.target.closest("[data-mk]");if(b&&window.azGo){e.stopPropagation();azGo(b.dataset.mk)}})},20);
+/* shared with the Monitor tab (terminal_monitor.js) */
+window.AJX={dayChg,RS,MK,STK,techPicks:n=>techPicks(n),ivRows:()=>ivRows(),SETUPS};
 })();

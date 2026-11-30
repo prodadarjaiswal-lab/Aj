@@ -126,5 +126,45 @@
   "changes": [
    "now passes in rising markets: Volume breakout above the 20-day high (existing setup)"
   ]
+ },
+ {
+  "asof": "2026-11-27",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "volbreak",
+   "don55",
+   "rsnew",
+   "qdrop10",
+   "qdrop",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "changes": [
+   "now passes in weak markets: Gap up of 3% or more that holds into the close on 2x volume",
+   "now passes in rising markets: Volume breakout above the 20-day high (existing setup)"
+  ]
+ },
+ {
+  "asof": "2026-11-30",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "volbreak",
+   "don55",
+   "macd0",
+   "rsnew",
+   "qdrop10",
+   "qdrop",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "changes": [
+   "now passes in rising markets: MACD crosses above its signal line while above zero"
+  ]
  }
 ]
