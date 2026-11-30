@@ -1,6 +1,6 @@
-/* Function bar for big screens (ADARSH 29 Nov 2026): type a code or a name and press Enter, like a market terminal.
+/* Search bar (ADARSH 29 Nov 2026; codes and number keys removed 30 Nov, he found them ugly): type a name and press Enter.
    Codes jump to the existing tabs and panels; anything else opens Analyze for that stock, index, ETF or MCX contract.
-   Keys: any letter starts typing a code, 1-5 switch tabs, Esc clears, ? shows the codes. Nothing here changes data. */
+   Any letter starts typing, Esc clears. Nothing here changes data. */
 (function(){
 const $=id=>document.getElementById(id);
 const pageBtn=n=>[...document.querySelectorAll(".tabs .tab")].find(b=>!b.dataset.t&&b.textContent.trim().toLowerCase()===n);
@@ -42,8 +42,8 @@ function help(){let h=$("fhelp");if(h){h.remove();return}h=document.createElemen
    <p class="sm">Keys: start typing anywhere to use the bar · 1-5 switch tabs · Esc clears · A− / A+ resize text for a big screen.</p>`;
   document.body.appendChild(h);h.addEventListener("click",()=>h.remove())}
 function run(q){q=(q||"").trim();if(!q)return;const k=MAP[q.toUpperCase()];msg("");
-  if(k!=null){CODES[k][2]();return}
-  if(window.azGo){window.azGo(q);setTimeout(()=>{const e=$("az-empty");if(e&&!e.hidden&&/Nothing found/.test(e.textContent))msg(`No code or name "${q}". Type ? for codes.`)},120)}}
+  
+  if(window.azGo){window.azGo(q);setTimeout(()=>{const e=$("az-empty");if(e&&!e.hidden&&/Nothing found/.test(e.textContent))msg(`Nothing found for "${q}".`)},120)}}
 function msg(t){const m=$("fmsg");if(m)m.textContent=t}
 
 /* zoom for big screens, kept in this browser */
@@ -63,9 +63,8 @@ function mirrorLive(){const src=$("tm-livenote")||$("livenote"),dst=$("sb-live")
 function build(){const hd=document.querySelector("header");if(!hd||$("fbar"))return;
   const asof=(document.querySelector("header .sub,header p")||{}).textContent||"";
   const f=document.createElement("div");f.id="fbar";
-  f.innerHTML=`<form id="fform" autocomplete="off"><input id="fcmd" list="az-list" placeholder="Code or name, then Enter  (? = codes)" aria-label="Function code or name" spellcheck="false"><button class="go" type="submit">GO</button></form>
-   <div class="keys">${[["1","TERM"],["2","TECH"],["3","VAL"],["4","NEWS"],["5","MON"]].map(([n,c])=>`<button type="button" class="fk" data-fc="${c}"><b>${n}</b>${c}</button>`).join("")}
-   ${["VDP","MOM","IVAL","IMAP","SECT","PERF","CORR","MOST","OWN","WEI","REC","IDEA"].map(c=>`<button type="button" class="fk alt opt" data-fc="${c}">${c}</button>`).join("")}<button type="button" class="fk alt" data-fc="HELP">?</button></div><span id="fmsg" role="status"></span>`;
+  f.innerHTML=`<form id="fform" autocomplete="off"><input id="fcmd" list="az-list" placeholder="Search a stock, index, ETF or commodity" aria-label="Search a stock, index, ETF or commodity" spellcheck="false"><button class="go" type="submit">Open</button></form>
+   <span id="fmsg" role="status"></span>`;
   const s=document.createElement("div");s.id="sbar";
   s.innerHTML=`<span>IST <b id="sb-clk">--:--:--</b></span><span>NSE <b id="sb-ses">…</b></span><span class="am">${asof.replace(/[<]/g,"&lt;")}</span><span id="sb-live"></span>
    <span class="zm"><button type="button" class="fk alt" id="sb-zo" aria-label="Smaller text">A−</button><span id="sb-z">100%</span><button type="button" class="fk alt" id="sb-zi" aria-label="Bigger text">A+</button></span>`;
@@ -78,8 +77,6 @@ function build(){const hd=document.querySelector("header");if(!hd||$("fbar"))ret
   document.addEventListener("keydown",e=>{const a=document.activeElement,typing=a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.tagName==="SELECT"||a.isContentEditable);
     if(e.key==="Escape"){const h=$("fhelp");if(h)h.remove();const i=$("fcmd");if(i){i.value="";i.blur()}msg("");return}
     if(typing||e.ctrlKey||e.metaKey||e.altKey)return;
-    if(/^[1-5]$/.test(e.key)){e.preventDefault();run(e.key);return}
-    if(e.key==="?"){e.preventDefault();help();return}
     if(/^[a-zA-Z]$/.test(e.key)){const i=$("fcmd");if(i){i.focus();i.value="";}}})}
 const st=document.createElement("style");st.textContent=".fflash{outline:2px solid #ffd23f!important;outline-offset:2px;transition:outline-color 1.4s}";(document.head||document.body).appendChild(st);
 /* on a wide screen the full markets board starts open: that is the dense view a big screen is for */
@@ -87,5 +84,5 @@ const openBoard=()=>{if(innerWidth>=1500){const d=document.querySelector("#term 
 function layout(){const pg=$("pg-term");if(!pg||$("bs-g"))return;const q=id=>$(id),mv=q("tm-move"),rec=q("tm-rec"),nx=q("tm-next"),iv=q("tm-iv"),ide=q("sec-ide"),mk=pg.querySelector("details.tm-tables");
   if(!mv||!rec||!nx)return;const el=id=>{const d=document.createElement("div");d.id=id;return d};const g=el("bs-g"),l=el("bs-l"),r=el("bs-r"),t=el("bs-t");
   const anchor=q("tm-row")||mv;anchor.parentNode.insertBefore(g,anchor);g.append(l,r);l.append(mv);if(mk)l.append(mk);r.append(t);t.append(rec,nx);if(iv)r.append(iv);if(ide)r.append(ide)}
-let tries=0;const t=setInterval(()=>{if(document.querySelector("header")&&((pageBtn("terminal")&&$("tm-iv"))||++tries>40)){clearInterval(t);build();try{layout()}catch(e){console.error("layout",e)}openBoard()}},150);
+let tries=0;const t=setInterval(()=>{if(document.querySelector("header")&&((pageBtn("terminal")&&$("tm-iv"))||++tries>40)){clearInterval(t);build()}},150);
 })();

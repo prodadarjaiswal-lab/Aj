@@ -123,37 +123,7 @@ function ival(){let I=[];try{I=X.ivRows?X.ivRows():[]}catch(e){}if(!I.length)ret
      return `<tr><td>${lnk(x.name)}</td><td><b class="${v[1]}">${v[0]}</b></td><td class="n">${F(x.pe,1)}</td><td class="n">${F(x.med,1)}</td><td class="n">${(x.erp*100).toFixed(1)}%</td><td class="n">${Math.round(x.pct*100)}%</td><td class="n ${UD(d.c)}">${P(d.c,2)}</td><td class="n ${UD(y)}">${P(y,1)}</td><td>${x.etf?lnk(x.etf):'<span class="mn2">–</span>'}</td><td class="mn2">${b?`<button class="mlk" data-ivgo="${E(x.name)}">${E(bw?bw.t:"")}${b.provisional?" *":""}</button>`:"–"}</td></tr>`}))+
    `<p class="mn">Damodaran's implied risk premium (earnings yield + sustainable growth − risk-free) ranked against each index's own monthly history: Undervalued = cheaper than two-thirds of its history, Overvalued = dearer than two-thirds. "Best way to hold" opens the Value tab drill-down${Object.values(B).some(b=>b.provisional)?" (* provisional until the long back-test runs)":""}.</p>`}
 
-function render(){const pg=$("pg-mon");if(!pg)return;const R=rows();
-  pg.innerHTML=`<div class="mgrid"><div class="mcol">
-   ${pnl("imap","IMAP","Sector heat map","Nifty 500 · tap a tile",imap(R))}
-   ${pnl("ival","IVAL","Index valuation","every index · undervalued, fair or overvalued",ival())}
-   ${pnl("sect","SECT","Sector dashboard","sorted by today",sect(R))}
-   ${pnl("perf","PERF","Performance matrix","indices · ETFs · MCX",perf())}
-   ${pnl("corr","CORR","Correlation matrix","daily returns",corr())}
-  </div><div class="mcol">
-   ${pnl("vdp","VDP","Value discount picks","Damodaran tests · 1–3 years · untested by back-test",vdp())}
-   ${pnl("mom","MOM","Momentum picks","monthly 12-1 rule · leaning, not proven · plus setups",mom())}
-   ${pnl("brdt","BRDT","Market internals","breadth · Nifty 500",brdt(R))}
-   ${pnl("most","MOST","Most active","by turnover",most(R))}
-   ${pnl("lvi","LVI","Volume surge","vs 20-day average",lvi(R))}
-   ${pnl("mov","MOV","Movers","today",mov(R))}
-   ${pnl("own","OWN","Institutional changes","last quarter",own(R))}
-   ${pnl("eco","ECO","Macro and world","rates · FX · oil · inflation",eco())}
-  </div></div>`;
-  const st=$("mon-st");if(st)st.textContent=new Date().toLocaleTimeString("en-IN",{timeZone:"Asia/Kolkata",hour12:false})}
-
-function mount(){const tw=document.querySelector("#term .twrap"),bar=document.querySelector(".tabs");if(!tw||!bar||$("pg-mon"))return false;
-  const term=[...bar.querySelectorAll(".tab")].find(b=>!b.dataset.t&&b.textContent.trim()==="Terminal");if(!term)return false;
-  const pg=document.createElement("div");pg.id="pg-mon";pg.className="twrap";pg.style.display="none";tw.appendChild(pg);
-  const b=document.createElement("button");b.className="tab";b.textContent="Monitor";b.setAttribute("aria-selected","false");term.after(b);
-  const show=on=>{pg.style.display=on?"":"none";b.setAttribute("aria-selected",on?"true":"false")};
-  b.onclick=()=>{term.click();const t=$("pg-term");if(t)t.style.display="none";term.setAttribute("aria-selected","false");show(true);render();try{history.replaceState(null,"","#mon")}catch(e){}};
-  bar.addEventListener("click",e=>{const x=e.target.closest(".tab");if(x&&x!==b)show(false)},true);
-  pg.addEventListener("click",e=>{const im=e.target.closest("[data-im]");if(im){IM=im.dataset.im;const p=$("mon-imap");if(p)p.querySelector(".mb").innerHTML=imap(rows());return}
-    const g=e.target.closest("[data-ivgo]");if(g){const vb=[...document.querySelectorAll(".tabs .tab")].find(x=>!x.dataset.t&&x.textContent.trim()==="Value");if(vb)vb.click();setTimeout(()=>{if(window.ivOpen)window.ivOpen(g.dataset.ivgo)},150);return}
-    const k=e.target.closest("[data-mk]");if(k&&window.azGo){e.stopPropagation();window.azGo(k.dataset.mk)}});
-  let last=0;document.addEventListener("tlive",()=>{if(pg.style.display==="none")return;const n=Date.now();if(n-last<5000)return;last=n;try{render()}catch(e){console.error("monitor",e)}});
-  if(/^#(mon|monitor)$/.test(window.AJ_H0||location.hash))setTimeout(()=>b.click(),60);
-  return true}
-let n=0;const t=setInterval(()=>{let ok=false;try{ok=mount()}catch(e){console.error("monitor",e);ok=true}if(ok||++n>40)clearInterval(t)},200);
+/* 30 Nov (ADARSH): no Monitor tab any more. The Terminal tab (terminal_simple.js) shows each of these as a card that
+   renders only when opened. */
+window.AJM={rows,imap,ival,sect,perf,corr,vdp,mom,brdt,most,lvi,mov,own,eco,setIM:m=>{IM=m}};
 })();
