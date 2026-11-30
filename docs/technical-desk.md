@@ -1,18 +1,20 @@
 # Technical desk · data to 2026-11-27
 
-Back-test: 497 Nifty 500 stocks from 2015-11-02; first years in-sample, from 2024-11-27 out-of-sample. A signal is used only if it beat the average stock in both periods (t >= 2, 100+ cases, better ATR-trade result). Excess = return minus Nifty 50 over 10 trading days after the signal first appears. Re-tested daily.
+Back-test: 498 Nifty 500 stocks from 2015-11-03; first years in-sample, from 2024-11-27 out-of-sample. A signal is used only if it beat the average stock in both periods (t >= 2, 100+ cases, better ATR-trade result). Excess = return minus Nifty 50 over 10 trading days after the signal first appears. Re-tested daily.
 
 ## Signals that passed
 
 | Signal | Market | Cases (last 2y) | Beat Nifty | Avg excess 10d | Typical stock |
 |---|---|---|---|---|---|
-| New 52-week closing high on 1.5x average volume | rising | 1,038 | 54% | +1.55% | +0.27% |
-| Tightest range in 7 days, inside the prior bar, in an uptrend | rising | 3,216 | 51% | +0.70% | +0.27% |
-| Donchian breakout: close above the 55-day high (turtle rule) | rising | 2,529 | 51% | +0.81% | +0.27% |
-| Relative strength line at a 1-year high before the price is | rising | 269 | 55% | +1.70% | +0.27% |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | rising | 730 | 54% | +0.96% | +0.27% |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days | rising | 158 | 56% | +1.34% | +0.27% |
-| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | rising | 2,065 | 52% | +1.12% | +0.27% |
+| New 52-week closing high on 1.5x average volume | rising | 1,038 | 54% | +1.55% | +0.20% |
+| Tightest range in 7 days, inside the prior bar, in an uptrend | rising | 3,216 | 51% | +0.70% | +0.20% |
+| Volume breakout above the 20-day high (existing setup) | rising | 2,486 | 48% | +0.54% | +0.20% |
+| Donchian breakout: close above the 55-day high (turtle rule) | rising | 2,529 | 51% | +0.81% | +0.20% |
+| Relative strength line at a 1-year high before the price is | rising | 269 | 55% | +1.70% | +0.20% |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | rising | 730 | 54% | +0.96% | +0.20% |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days | rising | 158 | 56% | +1.34% | +0.20% |
+| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | rising | 2,065 | 52% | +1.12% | +0.20% |
+| Gap up of 3% or more that holds into the close on 2x volume | weak | 278 | 51% | +1.31% | +0.21% |
 
 ## Signals that failed (do not use for a verdict)
 
@@ -22,8 +24,6 @@ Back-test: 497 Nifty 500 stocks from 2015-11-02; first years in-sample, from 202
 - Short dip in an uptrend: RSI(2) under 10 while above the 200-day average
 - Supertrend(10, 3) turns up
 - Accumulation: up-day volume 1.5x down-day volume over 50 days, above the 50-day average
-- Gap up of 3% or more that holds into the close on 2x volume
-- Volume breakout above the 20-day high (existing setup)
 - Pullback in an uptrend (existing setup)
 - MACD crosses above its signal line while above zero
 - Bollinger squeeze breakout: band width in its lowest 20% of 6 months, close above the upper band
@@ -478,7 +478,7 @@ TATATECH: 705.2 | new - | RSI 55.1 | ADX 17.5 buyers | ST up | MACD above signal
 TBOTEK: 1475.8 | new rsi2 | RSI 33.7 | ADX 15.3 sellers | ST down | MACD below signal | -8.2/2.6 | hi -16.7 | RS -19.3 | vol 0.81x | ATR 3.58%
 TCS: 2572.5 | new adx,ibs | RSI 62.5 | ADX 25.2 buyers | ST up | MACD above signal | 10.3/8.8 | hi -23.2 | RS 7.5 | vol 0.73x | ATR 2.83%
 TDPOWERSYS: 617.6 | new - | RSI 43.5 | ADX 21.6 sellers | ST down | MACD above signal | -12.3/2.4 | hi -27.9 | RS -20.9 | vol 0.42x | ATR 5.94%
-TECHM: 1813.9 | new ibs | RSI 58.4 | ADX 23.6 buyers | ST up | MACD below signal | 7.6/18.1 | hi -3.0 | RS 9.7 | vol 0.69x | ATR 2.6%
+TECHM: 907.0 | new ibs | RSI 58.4 | ADX 23.6 buyers | ST up | MACD below signal | 7.6/18.1 | hi -3.0 | RS 9.7 | vol 0.69x | ATR 2.6%
 TECHNOE: 894.6 | new - | RSI 43.0 | ADX 21.8 buyers | ST up | MACD below signal | -4.7/-14.8 | hi -35.4 | RS -16.7 | vol 0.64x | ATR 3.51%
 TEGA: 1510.0 | new - | RSI 32.3 | ADX 23.6 sellers | ST down | MACD below signal | -17.2/-12.0 | hi -31.3 | RS -14.4 | vol 0.2x | ATR 4.95%
 TEJASNET: 402.5 | new - | RSI 36.6 | ADX 24.4 sellers | ST down | MACD above signal | -9.7/-15.6 | hi -37.6 | RS -26.1 | vol 0.65x | ATR 3.39%
