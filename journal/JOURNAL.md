@@ -1,10 +1,10 @@
 # Evidence Desk journal
 
-Last updated by the daily run: **30 Nov 2026 01:31 IST**, market data as of the close of **2026-11-27**. This file is rebuilt automatically every run. Research software, not advice.
+Last updated by the daily run: **30 Nov 2026 09:27 IST**, market data as of the close of **2026-11-27**. This file is rebuilt automatically every run. Research software, not advice.
 
 ## Today in one paragraph
 
-Nifty 50 closed at 25,607.2 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 0 for weak markets. Trade plans printed: 50, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 684 (31 closed, 653 open).
+Nifty 50 closed at 25,607.2 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 8 for rising markets, 1 for weak markets. Trade plans printed: 53, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 687 (31 closed, 656 open).
 
 ## Today's playbook (feeds the Trading Terminal)
 
@@ -157,9 +157,9 @@ How to read: *vs average stock* is the extra 21-day return over the average Nift
 
 ## Every recommendation and what happened
 
-The desk printed **684 trade plans** since 2026-11-13. **0** passed every check (a real call); the rest failed at least one check, most often the many-signals test, and were shown as plans only. Each plan is scored on Dhan daily bars: stop first if the stop and target are touched the same day, otherwise target, otherwise sold at the 21st close. Rupee results use the plan's own share count and 0.25% charges.
+The desk printed **687 trade plans** since 2026-11-13. **0** passed every check (a real call); the rest failed at least one check, most often the many-signals test, and were shown as plans only. Each plan is scored on Dhan daily bars: stop first if the stop and target are touched the same day, otherwise target, otherwise sold at the 21st close. Rupee results use the plan's own share count and 0.25% charges.
 
-- Closed so far: 31 (target 12, stop 19, time exit 0); open: 653.
+- Closed so far: 31 (target 12, stop 19, time exit 0); open: 656.
 - All plans, including open ones marked to the last close: average -0.2%, -0.6% vs the Nifty, 0.426 beat the Nifty, Rs -30,636 if every plan had been taken.
 - Closed plans only: average -0.4%, Rs -3,503.
 - Real calls (all checks passed): 0.
@@ -170,8 +170,8 @@ The desk printed **684 trade plans** since 2026-11-13. **0** passed every check 
 | don55 | 88 | 2 | 0 / 2 / 0 | -0.9% | -0.6% | -7,527 |
 | nr7 | 71 | 1 | 1 / 0 / 0 | +0.1% | +0.4% | -1,625 |
 | qdrop10 | 39 | 0 | 0 / 0 / 0 | +1.0% | +1.1% | 2,815 |
+| volbreak | 30 | 1 | 1 / 0 / 0 | -1.3% | -1.2% | -3,031 |
 | hi52v | 29 | 1 | 0 / 1 / 0 | -1.1% | -1.2% | -3,514 |
-| volbreak | 27 | 1 | 1 / 0 / 0 | -1.3% | -1.2% | -3,031 |
 | downtrend | 24 | 3 | 2 / 1 / 0 | +0.9% | -0.3% | 1,308 |
 | qdrop | 17 | 1 | 0 / 1 / 0 | +1.0% | +1.2% | 1,429 |
 
@@ -181,9 +181,9 @@ The desk printed **684 trade plans** since 2026-11-13. **0** passed every check 
 |---|---|---|---|
 | dips | 55 | +1.4% | 0.636 |
 | rising | 258 | -0.4% | 0.372 |
-| score0 | 120 | +0.2% | 0.475 |
-| score2 | 330 | -0.8% | 0.415 |
-| score4 | 201 | -0.1% | 0.423 |
+| score0 | 120 | -0.2% | 0.467 |
+| score2 | 330 | -0.9% | 0.412 |
+| score4 | 201 | -0.3% | 0.418 |
 | score6 | 86 | +0.1% | 0.465 |
 
 Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip signals, *score0/2/4/6* = the research screener's score bands (score0 is a random control group). These are days old, so they say very little yet; they become meaningful after 21 trading days.
@@ -226,13 +226,16 @@ Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip
 | 2026-11-27 | EIHOTEL | nr7 | 338.0 | 311.0 | 378.5 | 147 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | DIVISLAB | flag | 11550 | 10825 | 12650 | 4 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | DEEPAKFERT | flag | 1446 | 1316 | 1642 | 34 | no | open | 0 | n/a | n/a | 0 |
+| 2026-11-27 | DATAPATTNS | volbreak | 4335 | 3910 | 4975 | 11 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | CRAFTSMAN | flag | 12000 | 11075 | 13400 | 4 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | COROMANDEL | nr7 | 1960 | 1848 | 2128 | 25 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | CIPLA | nr7 | 1440 | 1374 | 1540 | 34 | no | open | 0 | n/a | n/a | 0 |
+| 2026-11-27 | CHOICEIN | volbreak | 770 | 731 | 829 | 64 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | CAPLIPOINT | qdrop10 | 2065 | 1875 | 2350 | 24 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | BLUESTARCO | flag | 1736 | 1588 | 1958 | 28 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | BHEL | nr7 | 422.0 | 387.5 | 474.0 | 118 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | BEML | hi52v | 2345 | 1950 | 2940 | 12 | no | open | 0 | n/a | n/a | 0 |
+| 2026-11-27 | BEL | volbreak | 411.5 | 388.0 | 447.0 | 121 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | BBOX | nr7 | 861 | 781 | 981 | 58 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | ASHOKLEY | qdrop10 | 151.5 | 138.75 | 170.75 | 330 | no | open | 0 | n/a | n/a | 0 |
 | 2026-11-27 | APOLLOTYRE | nr7 | 426.0 | 401.5 | 463.0 | 117 | no | open | 0 | n/a | n/a | 0 |
@@ -269,47 +272,44 @@ Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip
 | 2026-11-26 | MARICO | don55 | 939 | 896 | 1004 | 10 | no | open | 1 | -1.8% | -0.7% | -190 |
 | 2026-11-26 | MANAPPURAM | qdrop | 270.0 | 248.0 | 303.0 | 37 | no | open | 1 | +3.1% | +4.2% | 286 |
 | 2026-11-26 | M&M | flag | 3490 | 3250 | 3850 | 2 | no | open | 1 | -1.1% | -0.1% | -98 |
-| 2026-11-26 | LODHA | don55 | 1262 | 1156 | 1422 | 7 | no | open | 1 | -0.8% | +0.3% | -94 |
-| 2026-11-26 | LLOYDSME | qdrop10 | 1542 | 1350 | 1830 | 5 | no | open | 1 | +1.0% | +2.0% | 55 |
-| 2026-11-26 | LAURUSLABS | don55 | 2505 | 2310 | 2800 | 3 | no | open | 1 | -0.0% | +1.0% | -21 |
 
-Full ledger: `journal/recommendations.json` (684 plans).
+Full ledger: `journal/recommendations.json` (687 plans).
 
 ## The desk's own signal back-test
 
-The 30 signals behind the desk's buy lists, re-tested every run on Dhan daily data from 2015-11-02 (out-of-sample from 2024-11-27, 497 stocks). 7 pass the desk's single-signal test in rising markets; 0 of 30 survive the joint many-signals test (risk lab), which is why the desk makes no real calls. Moved here from the Trading Terminal so the terminal stays a clean screen.
+The 30 signals behind the desk's buy lists, re-tested every run on Dhan daily data from 2015-11-03 (out-of-sample from 2024-11-27, 498 stocks). 8 pass the desk's single-signal test in rising markets; 0 of 30 survive the joint many-signals test (risk lab), which is why the desk makes no real calls. Moved here from the Trading Terminal so the terminal stays a clean screen.
 
 | Signal | passes (rising) | passes (weak) | cases after | 10-day vs Nifty after | lift vs average stock | many-signals p | survives |
 |---|---|---|---|---|---|---|---|
-| Relative strength line at a 1-year high before the price is | yes | no | 269 | +1.70% | +1.43% | 0.434 | no |
-| Gap up of 3% or more that holds into the close on 2x volume | no | no | 233 | +1.66% | +1.40% | 0.434 | no |
-| New 52-week closing high on 1.5x average volume | yes | no | 1038 | +1.55% | +1.29% | 0.434 | no |
-| Proven stock 25% below its 52-week high, first close back above its 20-day average | no | no | 850 | +1.36% | +1.10% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days | yes | no | 158 | +1.34% | +1.07% | 0.434 | no |
-| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | yes | no | 2065 | +1.12% | +0.85% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | yes | no | 730 | +0.96% | +0.70% | 0.434 | no |
-| Donchian breakout: close above the 55-day high (turtle rule) | yes | no | 2529 | +0.81% | +0.54% | 0.434 | no |
-| Oversold bounce: RSI(14) under 30 yesterday, closes up today (trader-scanner) | no | no | 1499 | +0.75% | +0.49% | 0.434 | no |
-| Tightest range in 7 days, inside the prior bar, in an uptrend | yes | no | 3216 | +0.70% | +0.44% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 25%+ within 20 days | no | no | 39 | +0.68% | +0.41% | 0.434 | no |
-| Volume breakout above the 20-day high (existing setup) | no | no | 2486 | +0.54% | +0.27% | 0.434 | no |
-| MACD crosses above its signal line while above zero | no | no | 1730 | +0.47% | +0.20% | 0.434 | no |
-| Strong trend starting: ADX(14) crosses above 25 with buyers in control | no | no | 1095 | +0.41% | +0.15% | 0.434 | no |
-| Overextended: RSI(14) over 80 and 25% above the 50-day average (warning) | no | no | 118 | +0.41% | +0.14% | 0.434 | no |
-| 20-day closing-high breakout with turnover of Rs 10 crore or more (nse-day-trader / trader-scanner) | no | no | 6579 | +0.40% | +0.14% | 0.434 | no |
-| Trend template: price above rising 50, 150 and 200-day averages, near its 52-week high | no | no | 1380 | +0.31% | +0.04% | 0.434 | no |
-| Downtrend: below a falling 200-day average and 50-day below 200-day (warning) | no | no | 863 | +0.30% | +0.03% | 0.434 | no |
-| Pullback in an uptrend (existing setup) | no | no | 1950 | +0.29% | +0.02% | 0.434 | no |
-| Accumulation: up-day volume 1.5x down-day volume over 50 days, above the 50-day average | no | no | 2874 | +0.26% | -0.01% | 0.434 | no |
-| Three down closes in a row while above the 200-day average | no | no | 3273 | +0.18% | -0.08% | 0.434 | no |
-| Closes back above the 200-day average after 20+ days below | no | no | 512 | +0.16% | -0.11% | 0.434 | no |
-| Supertrend(10, 3) turns up | no | no | 1423 | +0.15% | -0.12% | 0.434 | no |
-| Closes in the bottom 20% of its day's range while above the 200-day average | no | no | 9289 | +0.15% | -0.12% | 0.434 | no |
-| Closes back above the 20-day average after 5+ days below, in an uptrend (trader-scanner) | no | no | 1456 | +0.11% | -0.15% | 0.434 | no |
-| Bollinger squeeze breakout: band width in its lowest 20% of 6 months, close above the upper band | no | no | 1522 | +0.10% | -0.17% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls to 25% below its 52-week high | no | no | 895 | +0.10% | -0.17% | 0.434 | no |
-| Short dip in an uptrend: RSI(2) under 10 while above the 200-day average | no | no | 3040 | +0.09% | -0.17% | 0.434 | no |
-| Oversold: RSI(14) under 30 (trader-scanner) | no | no | 1073 | -0.05% | -0.31% | 0.434 | no |
+| Relative strength line at a 1-year high before the price is | yes | no | 269 | +1.70% | +1.50% | 0.434 | no |
+| Gap up of 3% or more that holds into the close on 2x volume | no | yes | 233 | +1.66% | +1.47% | 0.434 | no |
+| New 52-week closing high on 1.5x average volume | yes | no | 1038 | +1.55% | +1.36% | 0.434 | no |
+| Proven stock 25% below its 52-week high, first close back above its 20-day average | no | no | 850 | +1.36% | +1.17% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days | yes | no | 158 | +1.34% | +1.14% | 0.434 | no |
+| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | yes | no | 2065 | +1.12% | +0.92% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | yes | no | 730 | +0.96% | +0.76% | 0.434 | no |
+| Donchian breakout: close above the 55-day high (turtle rule) | yes | no | 2529 | +0.81% | +0.61% | 0.434 | no |
+| Oversold bounce: RSI(14) under 30 yesterday, closes up today (trader-scanner) | no | no | 1499 | +0.75% | +0.56% | 0.434 | no |
+| Tightest range in 7 days, inside the prior bar, in an uptrend | yes | no | 3216 | +0.70% | +0.51% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 25%+ within 20 days | no | no | 39 | +0.68% | +0.48% | 0.434 | no |
+| Volume breakout above the 20-day high (existing setup) | yes | no | 2486 | +0.54% | +0.34% | 0.434 | no |
+| MACD crosses above its signal line while above zero | no | no | 1730 | +0.47% | +0.27% | 0.434 | no |
+| Strong trend starting: ADX(14) crosses above 25 with buyers in control | no | no | 1095 | +0.41% | +0.22% | 0.434 | no |
+| Overextended: RSI(14) over 80 and 25% above the 50-day average (warning) | no | no | 118 | +0.41% | +0.21% | 0.434 | no |
+| 20-day closing-high breakout with turnover of Rs 10 crore or more (nse-day-trader / trader-scanner) | no | no | 6579 | +0.40% | +0.21% | 0.434 | no |
+| Trend template: price above rising 50, 150 and 200-day averages, near its 52-week high | no | no | 1380 | +0.31% | +0.11% | 0.434 | no |
+| Downtrend: below a falling 200-day average and 50-day below 200-day (warning) | no | no | 863 | +0.30% | +0.10% | 0.434 | no |
+| Pullback in an uptrend (existing setup) | no | no | 1950 | +0.29% | +0.09% | 0.434 | no |
+| Accumulation: up-day volume 1.5x down-day volume over 50 days, above the 50-day average | no | no | 2874 | +0.26% | +0.06% | 0.434 | no |
+| Three down closes in a row while above the 200-day average | no | no | 3273 | +0.18% | -0.01% | 0.434 | no |
+| Closes back above the 200-day average after 20+ days below | no | no | 512 | +0.16% | -0.04% | 0.434 | no |
+| Supertrend(10, 3) turns up | no | no | 1423 | +0.15% | -0.05% | 0.434 | no |
+| Closes in the bottom 20% of its day's range while above the 200-day average | no | no | 9289 | +0.15% | -0.05% | 0.434 | no |
+| Closes back above the 20-day average after 5+ days below, in an uptrend (trader-scanner) | no | no | 1456 | +0.11% | -0.08% | 0.434 | no |
+| Bollinger squeeze breakout: band width in its lowest 20% of 6 months, close above the upper band | no | no | 1522 | +0.10% | -0.10% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls to 25% below its 52-week high | no | no | 895 | +0.10% | -0.10% | 0.434 | no |
+| Short dip in an uptrend: RSI(2) under 10 while above the 200-day average | no | no | 3040 | +0.09% | -0.10% | 0.434 | no |
+| Oversold: RSI(14) under 30 (trader-scanner) | no | no | 1073 | -0.05% | -0.24% | 0.434 | no |
 | Volatility contraction near the high: 10-day range under 60% of the 50-day range | no | no | 1 | n/a | n/a | None | no |
 
 ## The terminal's intraday back-test (last month)
@@ -328,7 +328,7 @@ Desk picks bought at 09:30, 12:30 or 15:00 on each of the last 22 sessions (2026
 
 ## Daily log, newest first
 
-- **2026-11-27** (run 30 Nov 2026 01:31 IST): Nifty 50 closed at 25,607.2 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 0 for weak markets. Trade plans printed: 50, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 684 (31 closed, 653 open).
+- **2026-11-27** (run 30 Nov 2026 09:27 IST): Nifty 50 closed at 25,607.2 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 8 for rising markets, 1 for weak markets. Trade plans printed: 53, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 687 (31 closed, 656 open).
 - **2026-11-26** (run 26 Nov 2026 22:27 IST): Nifty 50 closed at 25,884.5 (above its 200-day average, so the desk used its rising-market rules). 497 stocks loaded from Dhan. Desk signals passing its own back-test: 8 for rising markets, 1 for weak markets. Trade plans printed: 81, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 634 (26 closed, 608 open).
 
 ## How the desk works

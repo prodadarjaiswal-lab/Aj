@@ -76,8 +76,8 @@ function perf(){const I=INSTR();const ytd=x=>{const y=String(new Date().getFullY
     const hi=Math.max(...y),lo=Math.min(...y),yb=ytd(x);
     return{x,last,d:(()=>{const d=day(x.k);return d.c!=null?d.c:x.chg})(),w:ret(5),m:ret(21),q:ret(63),h:ret(126),y1:ret(252),ytd:yb?last/yb-1:null,vol:sd,fh:last/hi-1,fl:last/lo-1}});
   const hc=(v,cap)=>`<td class="n" style="${heat(v,cap)}">${P(v,1)}</td>`;
-  return `<div class="mt"><table><tr><th>Instrument</th><th class="n">Last</th><th class="n">1D</th><th class="n">1W</th><th class="n">1M</th><th class="n">3M</th><th class="n">6M</th><th class="n">1Y</th><th class="n">YTD</th><th class="n">Vol 1Y</th><th class="n">vs 52W hi</th><th class="n">vs 52W lo</th></tr>
-   ${R.map((z,i)=>`${i&&R[i-1].x.g!==z.x.g?`<tr class="gsep"><td colspan="12">${E(z.x.g)}</td></tr>`:i===0?`<tr class="gsep"><td colspan="12">${E(z.x.g)}</td></tr>`:""}<tr><td>${lnk(z.x.k)}<span class="mn2"> ${E(z.x.name&&z.x.name!==z.x.k?z.x.name:"")}</span></td><td class="n">${F(z.last)}</td>${hc(z.d,0.03)}${hc(z.w,0.05)}${hc(z.m,0.1)}${hc(z.q,0.2)}${hc(z.h,0.3)}${hc(z.y1,0.4)}${hc(z.ytd,0.4)}<td class="n">${z.vol?(z.vol*100).toFixed(0)+"%":"–"}</td><td class="n ${UD(z.fh)}">${P(z.fh,1)}</td><td class="n up">${P(z.fl,1)}</td></tr>`).join("")}</table></div>
+  return `<div class="mt"><table><tr><th>Instrument</th><th class="n">Last</th><th class="n">1D</th><th class="n">1W</th><th class="n">1M</th><th class="n">3M</th><th class="n">6M</th><th class="n">1Y</th><th class="n">YTD</th><th class="n">Vol 1Y</th><th class="n">vs 52W hi</th><th class="n">vs 52W lo</th><th>Value</th></tr>
+   ${R.map((z,i)=>`${i&&R[i-1].x.g!==z.x.g?`<tr class="gsep"><td colspan="13">${E(z.x.g)}</td></tr>`:i===0?`<tr class="gsep"><td colspan="13">${E(z.x.g)}</td></tr>`:""}<tr><td>${lnk(z.x.k)}<span class="mn2"> ${E(z.x.name&&z.x.name!==z.x.k?z.x.name:"")}</span></td><td class="n">${F(z.last)}</td>${hc(z.d,0.03)}${hc(z.w,0.05)}${hc(z.m,0.1)}${hc(z.q,0.2)}${hc(z.h,0.3)}${hc(z.y1,0.4)}${hc(z.ytd,0.4)}<td class="n">${z.vol?(z.vol*100).toFixed(0)+"%":"–"}</td><td class="n ${UD(z.fh)}">${P(z.fh,1)}</td><td class="n up">${P(z.fl,1)}</td><td>${(v=>v?`<b class="${VL(v)[1]}">${VL(v)[0]}</b>`:'<span class="mn2">–</span>')(IVM()[z.x.k])}</td></tr>`).join("")}</table></div>
    <p class="mn">From Dhan daily closes; Last and 1D follow the live feed when it runs. Vol 1Y = annualised volatility of daily moves.</p>`}
 function corr(){const I=INSTR().filter(x=>x.g==="Indices"&&x.k!=="India VIX"||["GOLD","SILVER","CRUDEOIL"].includes(x.k));
   const N=120,ser=I.map(x=>{const m={};x.hist.d.forEach((d,i)=>{if(i)m[d]=Math.log(x.hist.c[i]/x.hist.c[i-1])});return m});
@@ -92,13 +92,38 @@ function eco(){const M=window.MACRO||{},t=M.tiles||[],g=M.glob||[];
    ${g.length?tbl([["World index"],["Last",1],["1M",1],["As of"]],g.map(x=>`<tr><td>${E(x.name)}</td><td class="n">${F(x.v)}</td><td class="n ${UD(x.m1)}">${P(x.m1,1)}</td><td class="mn2">${E(x.d||"")}</td></tr>`)):""}
    <p class="mn">Macro tiles and world indices from the nightly refresh (${E(M.asof||"")}); monthly series show their latest month.</p>`}
 
+
+/* Value discount picks, momentum picks (same lists as the Terminal's Recommendations) and every index's valuation */
+const VL=x=>x.pct>0.67?["Undervalued","up"]:x.pct<0.33?["Overvalued","down"]:["Fair","warn"];
+const IVM=()=>{const o={};try{(X.ivRows?X.ivRows():[]).forEach(x=>{o[x.name]=x;if(x.etf)o[x.etf]=x})}catch(e){}return o};
+function vdp(){const V=(window.DAMV||[]).slice(0,10),N=V.length?[]:(window.DAMN||[]).slice(0,8);
+  const r=z=>{const d=day(z.s);return `<tr><td>${lnk(z.s)}</td><td class="n">${F(d.ltp)}</td><td class="n ${UD(d.c)}">${P(d.c,2)}</td><td class="mn2" style="white-space:normal">${E(z.line||"")}</td></tr>`};
+  return (V.length?tbl([["Stock"],["Last",1],["Day",1],["Why it is a discount"]],V.map(r))
+    :`<p class="mn" style="color:var(--warn)">No stock passes all three value tests today (earns above its cost of capital, debt/equity ≤ 1.5, priced 25%+ below value). Closest:</p>`+tbl([["Stock"],["Last",1],["Day",1],["How close"]],N.map(r)))+
+   `<p class="mn">Damodaran-style: return on capital vs cost of equity, two-stage value vs price, low debt; cyclicals left out. Hold 1–3 years; a value call, not a timing signal.</p>`}
+function mom(){let T=[];try{const seen=new Set();T=X.techPicks(30).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,10)}catch(e){}
+  const S=X.SETUPS||{};
+  return (T.length?tbl([["Stock"],["Setup"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Target 1st",1],["Avg R",1]],T.map(z=>`<tr><td>${lnk(z.s)}</td><td class="mn2" style="white-space:normal">${E(S[z.k]||z.k)}</td><td class="n">${F(z.pl.e)}</td><td class="n down">${F(z.pl.st)}</td><td class="n up">${F(z.pl.tg)}</td><td class="n">${z.qty}</td><td class="n">${Math.round(z.m.tf*100)}%</td><td class="n ${UD(z.m.avgR)}">${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}</td></tr>`))
+    :`<p class="mn">No setup that suits this market fired on the last close.</p>`)+
+   `<p class="mn">Setups that suit today's market type, entry at the last close, stop under the setup, target 2× risk, quantity from the Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)}. "Target 1st" = Time Machine odds the target is hit before the stop within 15 sessions.</p>`}
+function ival(){let I=[];try{I=X.ivRows?X.ivRows():[]}catch(e){}if(!I.length)return`<p class="mn">Index P/E history not loaded yet.</p>`;
+  const B=(window.IINV||{}).idx||{},G=(X.MK||{}).groups||{},H={};Object.values(G).forEach(a=>(a||[]).forEach(x=>H[x.k]=x));
+  const cnt=k=>I.filter(x=>VL(x)[0]===k).length;
+  return `<div class="bgrid" style="grid-template-columns:repeat(3,1fr)"><div class="bk"><span>Undervalued</span><b class="up">${cnt("Undervalued")}</b></div><div class="bk"><span>Fair</span><b class="warn">${cnt("Fair")}</b></div><div class="bk"><span>Overvalued</span><b class="down">${cnt("Overvalued")}</b></div></div>`+
+   tbl([["Index"],["Verdict"],["P/E",1],["Usual",1],["Risk prem.",1],["Cheaper than",1],["Day",1],["1Y",1],["ETF"],["Best way to hold"]],I.map(x=>{const v=VL(x),h=H[x.name],d0=day(x.name),d={c:d0.c!=null?d0.c:(h?h.chg:null)},c=h&&h.hist&&h.hist.c,y=c&&c.length>252?c[c.length-1]/c[c.length-253]-1:null,b=B[x.name],bw=b&&b.rows.find(r=>r.k===b.best);
+     return `<tr><td>${lnk(x.name)}</td><td><b class="${v[1]}">${v[0]}</b></td><td class="n">${F(x.pe,1)}</td><td class="n">${F(x.med,1)}</td><td class="n">${(x.erp*100).toFixed(1)}%</td><td class="n">${Math.round(x.pct*100)}%</td><td class="n ${UD(d.c)}">${P(d.c,2)}</td><td class="n ${UD(y)}">${P(y,1)}</td><td>${x.etf?lnk(x.etf):'<span class="mn2">–</span>'}</td><td class="mn2">${b?`<button class="mlk" data-ivgo="${E(x.name)}">${E(bw?bw.t:"")}${b.provisional?" *":""}</button>`:"–"}</td></tr>`}))+
+   `<p class="mn">Damodaran's implied risk premium (earnings yield + sustainable growth − risk-free) ranked against each index's own monthly history: Undervalued = cheaper than two-thirds of its history, Overvalued = dearer than two-thirds. "Best way to hold" opens the Value tab drill-down${Object.values(B).some(b=>b.provisional)?" (* provisional until the long back-test runs)":""}.</p>`}
+
 function render(){const pg=$("pg-mon");if(!pg)return;const R=rows();
   pg.innerHTML=`<div class="mgrid"><div class="mcol">
    ${pnl("imap","IMAP","Sector heat map","Nifty 500 · tap a tile",imap(R))}
+   ${pnl("ival","IVAL","Index valuation","every index · undervalued, fair or overvalued",ival())}
    ${pnl("sect","SECT","Sector dashboard","sorted by today",sect(R))}
    ${pnl("perf","PERF","Performance matrix","indices · ETFs · MCX",perf())}
    ${pnl("corr","CORR","Correlation matrix","daily returns",corr())}
   </div><div class="mcol">
+   ${pnl("vdp","VDP","Value discount picks","Damodaran tests · 1–3 years",vdp())}
+   ${pnl("mom","MOM","Momentum picks","setups · up to 15 sessions",mom())}
    ${pnl("brdt","BRDT","Market internals","breadth · Nifty 500",brdt(R))}
    ${pnl("most","MOST","Most active","by turnover",most(R))}
    ${pnl("lvi","LVI","Volume surge","vs 20-day average",lvi(R))}
@@ -116,6 +141,7 @@ function mount(){const tw=document.querySelector("#term .twrap"),bar=document.qu
   b.onclick=()=>{term.click();const t=$("pg-term");if(t)t.style.display="none";term.setAttribute("aria-selected","false");show(true);render();try{history.replaceState(null,"","#mon")}catch(e){}};
   bar.addEventListener("click",e=>{const x=e.target.closest(".tab");if(x&&x!==b)show(false)},true);
   pg.addEventListener("click",e=>{const im=e.target.closest("[data-im]");if(im){IM=im.dataset.im;const p=$("mon-imap");if(p)p.querySelector(".mb").innerHTML=imap(rows());return}
+    const g=e.target.closest("[data-ivgo]");if(g){const vb=[...document.querySelectorAll(".tabs .tab")].find(x=>!x.dataset.t&&x.textContent.trim()==="Value");if(vb)vb.click();setTimeout(()=>{if(window.ivOpen)window.ivOpen(g.dataset.ivgo)},150);return}
     const k=e.target.closest("[data-mk]");if(k&&window.azGo){e.stopPropagation();window.azGo(k.dataset.mk)}});
   let last=0;document.addEventListener("tlive",()=>{if(pg.style.display==="none")return;const n=Date.now();if(n-last<5000)return;last=n;try{render()}catch(e){console.error("monitor",e)}});
   if(/^#(mon|monitor)$/.test(window.AJ_H0||location.hash))setTimeout(()=>b.click(),60);

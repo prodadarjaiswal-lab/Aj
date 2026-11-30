@@ -132,16 +132,19 @@
   "rising": [
    "hi52v",
    "nr7",
+   "volbreak",
    "don55",
    "rsnew",
    "qdrop10",
    "qdrop",
    "flag"
   ],
-  "weak": [],
+  "weak": [
+   "gap"
+  ],
   "changes": [
-   "no longer passes in weak markets: Gap up of 3% or more that holds into the close on 2x volume",
-   "no longer passes in rising markets: Volume breakout above the 20-day high (existing setup)"
+   "now passes in weak markets: Gap up of 3% or more that holds into the close on 2x volume",
+   "now passes in rising markets: Volume breakout above the 20-day high (existing setup)"
   ]
  }
 ]

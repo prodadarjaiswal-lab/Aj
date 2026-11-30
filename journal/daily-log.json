@@ -37,23 +37,26 @@
  },
  {
   "asof": "2026-11-27",
-  "run_ist": "30 Nov 2026 01:31",
+  "run_ist": "30 Nov 2026 09:27",
   "stocks": 498,
   "rising": [
    "hi52v",
    "nr7",
+   "volbreak",
    "don55",
    "rsnew",
    "qdrop10",
    "qdrop",
    "flag"
   ],
-  "weak": [],
-  "plans": 50,
+  "weak": [
+   "gap"
+  ],
+  "plans": 53,
   "called": 0,
   "lab_keep": [],
   "changes": [],
-  "summary": "Nifty 50 closed at 25,607.2 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 0 for weak markets. Trade plans printed: 50, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 684 (31 closed, 653 open).",
+  "summary": "Nifty 50 closed at 25,607.2 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 8 for rising markets, 1 for weak markets. Trade plans printed: 53, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 687 (31 closed, 656 open).",
   "market": "rising",
   "play_use": [
    "hi52_vol",

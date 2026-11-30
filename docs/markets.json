@@ -1,61 +1,61 @@
 {
- "asof": "2026-11-27 16:21",
+ "asof": "2026-11-27 23:59",
  "source": "Dhan",
  "futures": {
   "GOLD": {
    "name": "Gold (MCX, Rs/10 g)",
    "contract": "GOLD-04DEC2026-FUT",
    "expiry": "2026-12-04",
-   "ltp": 125997.0,
-   "prev": 122272.0,
-   "chg": 0.03046,
-   "oi": 6138,
-   "high": 126251,
-   "low": 123779
+   "ltp": 125767.0,
+   "prev": 125198.0,
+   "chg": 0.00454,
+   "oi": 4733,
+   "high": 126400,
+   "low": 125500
   },
   "SILVER": {
    "name": "Silver (MCX, Rs/kg)",
    "contract": "SILVER-04DEC2026-FUT",
    "expiry": "2026-12-04",
-   "ltp": 154032.0,
-   "prev": 145843.0,
-   "chg": 0.05615,
-   "oi": 8510,
-   "high": 154804,
-   "low": 151188
+   "ltp": 154300.0,
+   "prev": 152322.0,
+   "chg": 0.01299,
+   "oi": 6119,
+   "high": 155178,
+   "low": 153999
   },
   "CRUDEOIL": {
    "name": "Crude oil (MCX, Rs/bbl)",
    "contract": "CRUDEOIL-18DEC2026-FUT",
    "expiry": "2026-12-18",
-   "ltp": 7951.0,
-   "prev": 7872.0,
-   "chg": 0.01004,
-   "oi": 8479,
-   "high": 8060,
-   "low": 7939
+   "ltp": 7840.0,
+   "prev": 7733.0,
+   "chg": 0.01384,
+   "oi": 6104,
+   "high": 7841,
+   "low": 7799
   },
   "NATURALGAS": {
    "name": "Natural gas (MCX, Rs/mmBtu)",
    "contract": "NATURALGAS-28DEC2026-FUT",
    "expiry": "2026-12-28",
-   "ltp": 332.8,
-   "prev": 335.1,
-   "chg": -0.00686,
-   "oi": 21309,
-   "high": 339.4,
-   "low": 332.1
+   "ltp": 322.2,
+   "prev": 327.4,
+   "chg": -0.01588,
+   "oi": 25535,
+   "high": 324.5,
+   "low": 321.3
   },
   "COPPER": {
    "name": "Copper (MCX, Rs/kg)",
    "contract": "COPPER-30NOV2026-FUT",
    "expiry": "2026-11-30",
-   "ltp": 1188.7,
-   "prev": 1127.15,
-   "chg": 0.05461,
-   "oi": 722,
-   "high": 1201,
-   "low": 1161.7
+   "ltp": 1176.85,
+   "prev": 1176.85,
+   "chg": 0.0,
+   "oi": 664,
+   "high": 0,
+   "low": 0
   }
  },
  "news": {},
