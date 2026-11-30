@@ -70,5 +70,54 @@
    "xs_rev1",
    "above200_rising"
   ]
+ },
+ {
+  "asof": "2026-11-30",
+  "run_ist": "30 Nov 2026 16:43",
+  "stocks": 498,
+  "rising": [
+   "hi52v",
+   "nr7",
+   "volbreak",
+   "don55",
+   "macd0",
+   "rsnew",
+   "qdrop10",
+   "qdrop",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "plans": 107,
+  "called": 0,
+  "lab_keep": [],
+  "changes": [
+   "Relative strength line crosses above its 50-day average added to avoid",
+   "now favoured: Beats the Nifty by 10%+ over 3 months, first day",
+   "now a warning: 20-day EMA crosses above the 50-day EMA",
+   "now a warning: OBV crosses above its 20-day EMA",
+   "now a warning: Close crosses above the 200-day average",
+   "now a warning: Close crosses below the 200-day average"
+  ],
+  "summary": "Nifty 50 closed at 26,150.5 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 9 for rising markets, 1 for weak markets. Trade plans printed: 107, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 794 (51 closed, 743 open).",
+  "market": "rising",
+  "play_use": [
+   "hi52_vol",
+   "rs_hi",
+   "roc10_10",
+   "rs3m_10",
+   "vol2_up"
+  ],
+  "play_avoid": [
+   "xs_mom12_low",
+   "bb_reenter",
+   "xs_rev1",
+   "xd_sma200",
+   "above200_rising",
+   "x_sma200",
+   "ema20_50",
+   "obv_x20"
+  ]
  }
 ]
