@@ -363,3 +363,22 @@ allowing for that. When nothing survives, the honest output is no call.
 **Where things live.** Desk: https://claude.ai/artifact/QHCtbgKuHA17eSSS4zbd9h. Code: `scripts/dhan_refresh/`.
 Journal: `journal/` in the repo, copied to the project's files as `journal/JOURNAL.md` by the daily task.
 
+## Stock-pick factors (monthly portfolios of 30, net of charges)
+
+Back-test 2015-11-03 to 2026-11-27 on 481 stocks; out of sample from 2023-11-28. Charges 0.35% per name replaced. Kept: none. Leaning (watch, not proven): mom12_1, mom_nse, resid_mom, mom_trend.
+
+| Rule | Verdict | In-sample vs avg stock /month (t) | Out-of-sample vs avg stock (t) | OOS net vs Nifty /month | OOS a year | Nifty a year | OOS worst fall | Turnover |
+|---|---|---|---|---|---|---|---|---|
+| Momentum 12-1: top 30 by 12-month return, skipping the last month | LEANING | +2.00% (5.01) | +1.27% (1.92) | +2.07% | +31.2% | +5.1% | -30% | 30% |
+| Risk-adjusted momentum (NSE Momentum 30 style): 6- and 12-month return divided by volatility | LEANING | +1.67% (4.23) | +0.74% (1.1) | +1.52% | +23.9% | +5.1% | -26% | 35% |
+| Residual momentum: 12-1 month return left after the Nifty's move, divided by its own noise | LEANING | +1.32% (3.68) | +0.88% (1.62) | +1.66% | +26.0% | +5.1% | -27% | 34% |
+| Closest to the 52-week high | DROP | +0.40% (1.04) | -0.02% (-0.03) | +0.62% | +12.1% | +5.1% | -21% | 76% |
+| Low volatility: lowest 1-year volatility | DROP | -0.61% (-1.52) | -0.85% (-1.44) | +0.03% | +5.4% | +5.1% | -15% | 9% |
+| Low beta: least sensitive to the Nifty over 1 year | DROP | +0.19% (0.47) | -0.39% (-0.92) | +0.45% | +10.9% | +5.1% | -16% | 18% |
+| Momentum + low volatility blend (average of the two scores) | DROP | +0.37% (1.0) | -0.51% (-0.98) | +0.28% | +8.3% | +5.1% | -19% | 33% |
+| Momentum when the Nifty is above its 200-day average, low volatility when it is below | LEANING | +1.38% (3.22) | +0.09% (0.15) | +0.88% | +16.2% | +5.1% | -14% | 33% |
+| 3-year losers (price-only value proxy, long-term reversal) | DROP | +1.13% (1.61) | -0.11% (-0.36) | +0.71% | +13.3% | +5.1% | -20% | 23% |
+
+- Not tested: Value (cheap on book value or earnings): needs point-in-time fundamentals, which this repo does not store.
+- Not tested: Quality (high ROE, low debt, steady earnings): needs point-in-time fundamentals, which this repo does not store.
+
