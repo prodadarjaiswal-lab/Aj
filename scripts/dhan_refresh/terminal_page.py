@@ -595,7 +595,7 @@ def build_site(site: Path, root: Path = ROOT) -> dict:
     html = html.replace("</style>", (here / "terminal_bigscreen.css").read_text(encoding="utf-8") + "\n</style>", 1)
     k = html.rfind("</body>")
     k = k if k >= 0 else len(html)
-    html = html[:k] + "<script>\n" + (here / "terminal_bigscreen.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_invest.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_monitor.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_simple.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[k:]
+    html = html[:k] + "<script>\n" + (here / "terminal_bigscreen.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_invest.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_monitor.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_simple.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n<script>\n" + (here / "terminal_tick.js").read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[k:]
     for must in ('data-t="stk"', 'data-t="ide"', 'const sk=t==="stk",ide=t==="ide"', 'h==="stocks"', 'data-t="term"', 'id="term"', '"term","screener"', 'h==="term"', 'data-t="pf"', 'id="allsel"', 'id="az"', '"pf","az"'):
         if must not in html:
             raise RuntimeError(f"desk page changed shape; could not insert the Terminal tab ({must})")

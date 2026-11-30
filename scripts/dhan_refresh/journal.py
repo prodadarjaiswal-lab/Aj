@@ -7,6 +7,9 @@ record, on the same Dhan history; no extra login, no extra schedule. Writes:
   journal/daily-log.json          one entry per trading day the run saw
   journal/indicator-lab.json      the indicator back-test (indicator_lab.py)
   journal/lab-today.json          stocks where an indicator the lab keeps fired on the last session
+  journal/factor-lab.json         monthly factor portfolios back-test (factor_lab.py), with every past month's picks
+  journal/factor-record.json      live record: each month's factor picks, settled at the next month's first close
+  journal/factor-picks.json       today's picks for the factor rules that survived (read by the terminal)
 Research software, not advice.
 """
 from __future__ import annotations
@@ -412,6 +415,24 @@ def run(root: Path, data: dict, nifty: dict, tech: dict | None = None, with_lab:
             play = dict(play, fired=(today or {}).get("use", {}), warned=(today or {}).get("avoid", {}))
             _w(jd / "playbook.json", play)
             msgs.append(f"playbook: {play['type']}, use {[x['k'] for x in play['use']]}, avoid {[x['k'] for x in play['avoid']]}")
+    # 1b. factor lab: monthly 30-stock portfolios for the factors with the best published evidence in India
+    flab, frec = _j(jd / "factor-lab.json", {}), _j(jd / "factor-record.json", {"months": []})
+    if with_lab:
+        try:
+            import factor_lab
+            flab = factor_lab.run(data, nifty, asof)
+            _w(jd / "factor-lab.json", flab, compact=True)
+            frec = factor_lab.update_record(frec, flab, data, nifty)
+            _w(jd / "factor-record.json", frec)
+            # the terminal reads this: rules that survived (keep) or lead (leaning), with today's 30 names each
+            _w(jd / "factor-picks.json", {"asof": flab["asof"], "keep": flab["keep"], "leaning": flab["leaning"],
+                                          "sizing": flab["sizing"],
+                                          "rules": {k: {"name": flab["rules"][k]["name"], "grade": flab["rules"][k]["verdict"],
+                                                        "out": flab["rules"][k]["out"], "picks": flab["today"][k]}
+                                                    for k in flab["keep"] + flab["leaning"]}})
+            msgs.append(f"factor lab: keep {flab['keep']}, leaning {flab['leaning']}")
+        except Exception as e:
+            msgs.append(f"factor lab FAILED: {str(e)[:200]}")
     # 2. recommendations ledger
     led_p = jd / "recommendations.json"
     ledger = _j(led_p, {"recs": []})
@@ -466,7 +487,11 @@ def run(root: Path, data: dict, nifty: dict, tech: dict | None = None, with_lab:
     log = sorted(log, key=lambda e: e["asof"])[-400:]
     _w(log_p, log)
     # 5. the journal
-    (jd / "JOURNAL.md").write_text(render(root, lab, ledger, log, picks, today, tech, play), encoding="utf-8")
+    md = render(root, lab, ledger, log, picks, today, tech, play)
+    if flab.get("rules"):
+        import factor_lab
+        md = md.rstrip() + "\n\n" + "\n".join(factor_lab.render(flab, frec)) + "\n"
+    (jd / "JOURNAL.md").write_text(md, encoding="utf-8")
     msgs.append(f"journal: {added} new plans, {a.get('plans', 0)} in ledger, log {len(log)} days")
     return " | ".join(msgs)
 
