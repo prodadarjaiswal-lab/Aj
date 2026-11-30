@@ -58,7 +58,11 @@ function terminal(){const pg=$("pg-term");if(!pg||pg.querySelector("#sg-term"))r
   card(g,{k:"own",title:"FII and DII changes",glance:"last quarter's holdings",fn:()=>M.own(M.rows())});
   card(g,{k:"eco",title:"Macro and world",glance:"rates, rupee, oil, inflation, world indices",fn:()=>M.eco()});
   if(news)card(g,{k:"news",title:"News",glance:"NSE announcements and how each kind moved prices",el:news});
-  [...pg.children].forEach(c=>{if(c!==mv&&c!==g&&c.id!=="tm-status")c.style.display="none"});   // leftovers (emptied layout rows, hidden stock half); the live status line stays
+  /* Roast Room 30 Nov: show the six decision cards; the other nine sit behind one "More market detail" line */
+  const more=[...g.children].slice(6);if(more.length){const m=document.createElement("button");m.type="button";m.className="smore";
+    const lab=on=>m.textContent=on?"Less market detail":`More market detail (${more.length})`;let on=false;lab(on);more.forEach(x=>x.hidden=true);
+    m.onclick=()=>{on=!on;more.forEach(x=>{x.hidden=!on;if(!on)x.open=false});lab(on)};g.after(m)}
+  [...pg.children].forEach(c=>{if(c!==mv&&c!==g&&c.id!=="tm-status"&&!c.classList.contains("smore"))c.style.display="none"});   // leftovers (emptied layout rows, hidden stock half); the live status line stays
 }
 
 function technical(){const pg=$("pg-tech");if(!pg||pg.querySelector("#sg-tech"))return;

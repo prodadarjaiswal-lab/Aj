@@ -161,3 +161,4 @@
 .slead .sb{display:flex;flex-direction:column;gap:6px;min-width:0;overflow-x:auto}
 #sbar .thb{margin-left:6px;background:none;border:1px solid var(--line);color:var(--mute);font:600 11px var(--mono,monospace);padding:2px 8px;border-radius:2px;cursor:pointer}
 .scard,.slead{scroll-margin-top:190px}@media (max-width:700px){.scard,.slead{scroll-margin-top:150px}}
+.smore{display:block;margin:2px 0 10px;background:none;border:1px solid var(--line);color:var(--accent);font:600 13px var(--mono,monospace);padding:8px 14px;border-radius:4px;cursor:pointer}.scard[hidden]{display:none}
