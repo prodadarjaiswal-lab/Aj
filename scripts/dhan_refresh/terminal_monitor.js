@@ -110,11 +110,48 @@ function momMonthly(){const q=FP();if(!q)return`<p class="mn">Monthly momentum r
   return `<p class="mn"><b>Monthly: ${E(r.name)}</b> · <b class="${g[1]}">${g[0]}</b> · as of ${E(f.asof||"")}</p><p class="mn">${fstat(o)}. Positive before and after the cut-off and net of charges, but not significant after the correction for testing many ideas at once.</p>`+
    tbl([["Stock"],["Last",1],["Day",1],["12-1 return",1],["Qty",1],["Stop",1],["Vol",1]],r.picks.map(p=>{const d=day(p.sym);return `<tr><td>${lnk(p.sym)}</td><td class="n">${F(d.ltp!=null?d.ltp:p.px)}</td><td class="n ${UD(d.c)}">${P(d.c,2)}</td><td class="n up">${P(p.score,0)}</td><td class="n">${p.qty}</td><td class="n down">${F(p.stop)}</td><td class="n">${p.vol==null?"–":Math.round(p.vol*100)+"%"}</td></tr>`}))+
    `<p class="mn">Form on the month's first close, hold one month, equal weight: Rs ${F(z.per_name||16667,0)} a name of Rs ${F(z.capital||500000,0)}, ${Math.round((z.stop_pct||0.15)*100)}% stop, so at most Rs ${F(z.max_loss_per_name||2500,0)} lost per name. 12-1 return = the 12 months to a month ago.${others.length?" Also leaning, not proven: "+others.map(x=>`${E(x.name)} (${P((x.out||{}).ex,2)}/month vs average)`).join("; ")+".":""}</p><p class="mn"><b>Short-term setups</b></p>`}
-function mom(){let T=[];try{const seen=new Set();T=X.techPicks(30).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,10)}catch(e){}
-  const S=X.SETUPS||{};
-  return momMonthly()+(T.length?tbl([["Stock"],["Setup"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Target 1st",1],["Avg R",1]],T.map(z=>`<tr><td>${lnk(z.s)}</td><td class="mn2" style="white-space:normal">${E(S[z.k]||z.k)}</td><td class="n">${F(z.pl.e)}</td><td class="n down">${F(z.pl.st)}</td><td class="n up">${F(z.pl.tg)}</td><td class="n">${z.qty}</td><td class="n">${Math.round(z.m.tf*100)}%</td><td class="n ${UD(z.m.avgR)}">${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}</td></tr>`))
-    :`<p class="mn">No setup that suits this market fired on the last close.</p>`)+
-   `<p class="mn">Setups that suit today's market type, entry at the last close, stop under the setup, target 2× risk, quantity from the Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)}. "Target 1st" = Time Machine odds the target is hit before the stop within 15 sessions.</p>`}
+/* Momentum picks by horizon (ADARSH 30 Nov): what to buy short, medium and long term, each with the back-test grade of the
+   rule behind it, and a last column for value. Short = trader-skill setups (lab test in today's market type + Time Machine);
+   medium = factor lab's monthly 12-1 momentum; long = factor lab's risk-adjusted 6/12-month momentum. */
+const valCell=s=>{const r=RS[s]||{},v=String(r.value||"").toLowerCase(),c=/cheap/.test(v)&&!/weak|loss/.test(v)?"up":/expensive|loss/.test(v)?"down":"warn";
+  const pe=r.pe>0?` · P/E ${F(r.pe,1)}${r.pe_sec>0?" vs sector "+F(r.pe_sec,1):""}`:"";return `<b class="${c}">${E(r.value||"–")}</b><span class="mn2">${pe}</span>`};
+const facRow=(r,n,hz)=>{const g=GR(r.grade),o=r.out||{};return (r.picks||[]).slice(0,n).map(p=>({hz,s:p.sym,rule:r.name.split(":")[0],
+  grade:`<b class="${g[1]}">${g[0]}</b><span class="mn2"> · ${P(o.ex,2)}/month vs avg stock, t ${o.t_ex==null?"–":o.t_ex.toFixed(2)}, ${o.months||"–"} months out of sample</span>`,
+  e:p.px,st:p.stop,tg:null,q:p.qty}))};
+function mom(){const S=X.SETUPS||{},Y=window.PLAY||{},mt=Y.type||"rising",L=(Y.setups)||{},f=window.FPICK||{},R=f.rules||{},rows=[];
+  let T=[];try{const seen=new Set();T=X.techPicks(30).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,6)}catch(e){}
+  T.forEach(z=>{const v=(L[z.k]||{})[mt],lab=v&&v[1]>=60?(v[0]>=0.002?["Leaning, not proven","warn"]:["Weak in this market","down"]):["No lab test, own record only","mn2"];
+    rows.push({hz:"Short term · up to 15 sessions",s:z.s,rule:S[z.k]||z.k,
+      grade:`<b class="${lab[1]}">${lab[0]}</b><span class="mn2">${v&&v[1]>=60?` · ${P(v[0],2)} vs avg stock over 21 days in ${E(mt)} markets (${v[1]} cases)`:""} · Time Machine: target first ${Math.round(z.m.tf*100)}%, avg ${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}R</span>`,
+      e:z.pl.e,st:z.pl.st,tg:z.pl.tg,q:z.qty})});
+  if(R.mom12_1)rows.push(...facRow(R.mom12_1,6,"Medium term · 1 month, rebalance monthly"));
+  if(R.mom_nse)rows.push(...facRow(R.mom_nse,6,"Long term · 6–12 months, review monthly"));
+  if(!rows.length)return`<p class="mn">No momentum picks yet: setups fire on the daily close and the factor lab runs nightly.</p>`;
+  let last="";const body=rows.map(z=>{const h=z.hz!==last?`<tr class="gsep"><td colspan="8">${E(z.hz)}</td></tr>`:"";last=z.hz;
+    return h+`<tr><td>${lnk(z.s)}</td><td class="mn2" style="white-space:normal">${E(z.rule)}</td><td class="mn2" style="white-space:normal;min-width:220px">${z.grade}</td><td class="n">${F(z.e)}</td><td class="n down">${F(z.st)}</td><td class="n up">${z.tg==null?"–":F(z.tg)}</td><td class="n">${z.q==null?"–":z.q}</td><td style="white-space:normal">${valCell(z.s)}</td></tr>`}).join("");
+  const sz=f.sizing||{};
+  return tbl([["Stock"],["Rule"],["Back-test grade"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Value"]],[body])+
+   `<p class="mn">Short term: entry at the last close, stop under the setup, target 2× risk, quantity from the Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)}. Medium and long term: ${sz.names||30}-name baskets, Rs ${F(sz.per_name||16667,0)} a name, ${Math.round((sz.stop_pct||0.15)*100)}% stop, no fixed target (sell when a name leaves the top ${sz.names||30} at the monthly rebalance). "Leaning, not proven" = positive out of sample but not significant after testing many ideas. Value = the desk's value model (cheap / fair / expensive) and P/E vs its sector.</p>`}
+
+/* every back-test in one place (ADARSH 30 Nov: "keep all of the back testing on the trading terminal only") */
+function bt(){const Y=window.PLAY||{},M=window.MVIEW||{},f=window.FPICK||{},R=f.rules||{},cnt=(a,k)=>(a||[]).filter(x=>x.v===k).length;
+  const st=(ok,lean)=>ok?`<b class="up">Proven</b>`:lean?`<b class="warn">Leaning, not proven</b>`:`<b class="down">Nothing proven</b>`;
+  const sv=(a,k)=>cnt(a,"PROVEN")?`<b class="up">Proven</b>`:cnt(a,"UNPROVEN")?`<b class="warn">Unproven</b>`:`<b class="down">All fail</b>`;
+  const fr=Object.values(R),fk=fr.filter(r=>r.grade==="keep").length,fl=fr.filter(r=>r.grade==="leaning").length;
+  const B=M.beliefs||[],I=M.ideas||[],Tm=M.timing||[],use=(Y.use||[]).length,av=(Y.avoid||[]).length;
+  const rows=[
+    ["Stock factors (factor lab)",`${fr.length} rules, monthly, ${(Object.values(R)[0]||{}).out?.from||"–"} to ${(Object.values(R)[0]||{}).out?.to||"–"}`,st(fk,fl),`${fk} proven, ${fl} leaning: ${fr.map(r=>E(r.name.split(":")[0])+" "+P((r.out||{}).ex,2)+"/mo").join("; ")}`,"Medium and long term momentum picks"],
+    ["Indicators and setups (desk journal)",`${Y.tested||78} indicators on Dhan daily data from ${E(Y.from||"–")}, out of sample since ${E(Y.cutoff||"–")}`,st(false,use),`${use} lean positive and ${av} lean negative in a ${E(Y.type||"")} market; 0 survive the many-ideas test`,"Short term picks, Which setup to use now (Technical)"],
+    ["Market beliefs (market view)",`${B.length} popular beliefs, out of sample since ${E(M.oos_from||"–")}`,sv(B),`${cnt(B,"PROVEN")} proven, ${cnt(B,"UNPROVEN")} unproven, ${cnt(B,"FAILS")} fail`,"Index trade ideas panel"],
+    ["Index trade ideas",`${I.length} hedged ideas, tested on data they were never fitted on`,sv(I),I.map(i=>`${E(i.t)}: <b class="${i.v==="FAILS"?"down":"warn"}">${E(i.v)}</b>`).join("; "),"Index trade ideas panel"],
+    ["Index timing rules",`${Tm.length} rules (trend, fear-buy and others) vs buy and hold`,sv(Tm),`${cnt(Tm,"PROVEN")} proven, ${cnt(Tm,"UNPROVEN")} unproven, ${cnt(Tm,"FAILS")} fail`,"Index trade ideas panel"],
+    ["Sector rotation",M.rot?`${M.rot.months} months`:"–",st(false,M.rot&&M.rot.t>1),M.rot?`${P(M.rot.mean,2)}/month, t ${M.rot.t}, hit ${Math.round(M.rot.hit*100)}%`:"–","Sectors panel"],
+    ["Low-risk stock screen",`Nifty 500, out of sample`,(M.screen_v==="PROVEN"?`<b class="up">Proven</b>`:`<b class="warn">Unproven</b>`),`${E(M.screen_v||"–")}: ${P(M.screen_m,2)}/month, hit ${Math.round((M.screen_hit||0)*100)}%`,"Index trade ideas panel"],
+    ["Value discount picks","no point-in-time fundamentals to test on",`<b class="down">Untested</b>`,"Damodaran-style value call, hold 1–3 years","Value tab"],
+  ];
+  return tbl([["Back-test"],["What was tested"],["Status"],["Result"],["Used in"]],rows.map(r=>`<tr>${r.map((c,i)=>`<td style="white-space:normal${i===3?";min-width:260px":""}">${c}</td>`).join("")}</tr>`))+
+   `<p class="mn">Every back-test the desk runs, in one place. All are rebuilt by the nightly refresh from Dhan data. "Proven" needs a positive result out of sample that survives the many-ideas correction; nothing is proven yet. Built ${E(f.asof||M.asof||"")}.</p>`}
+
 function ival(){let I=[];try{I=X.ivRows?X.ivRows():[]}catch(e){}if(!I.length)return`<p class="mn">Index P/E history not loaded yet.</p>`;
   const B=(window.IINV||{}).idx||{},G=(X.MK||{}).groups||{},H={};Object.values(G).forEach(a=>(a||[]).forEach(x=>H[x.k]=x));
   const cnt=k=>I.filter(x=>VL(x)[0]===k).length;
@@ -125,5 +162,5 @@ function ival(){let I=[];try{I=X.ivRows?X.ivRows():[]}catch(e){}if(!I.length)ret
 
 /* 30 Nov (ADARSH): no Monitor tab any more. The Terminal tab (terminal_simple.js) shows each of these as a card that
    renders only when opened. */
-window.AJM={rows,imap,ival,sect,perf,corr,vdp,mom,brdt,most,lvi,mov,own,eco,setIM:m=>{IM=m}};
+window.AJM={rows,imap,ival,sect,perf,corr,vdp,mom,bt,brdt,most,lvi,mov,own,eco,setIM:m=>{IM=m}};
 })();

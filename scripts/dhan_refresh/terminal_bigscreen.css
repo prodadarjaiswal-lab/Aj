@@ -162,3 +162,12 @@
 #sbar .thb{margin-left:6px;background:none;border:1px solid var(--line);color:var(--mute);font:600 11px var(--mono,monospace);padding:2px 8px;border-radius:2px;cursor:pointer}
 .scard,.slead{scroll-margin-top:190px}@media (max-width:700px){.scard,.slead{scroll-margin-top:150px}}
 .smore{display:block;margin:2px 0 10px;background:none;border:1px solid var(--line);color:var(--accent);font:600 13px var(--mono,monospace);padding:8px 14px;border-radius:4px;cursor:pointer}.scard[hidden]{display:none}
+/* detailed Terminal tab (30 Nov): Monitor grid on the Terminal tab, then the board, ideas, what's next and news, all open */
+#sg-mon,#sg-low{min-width:0;margin-top:10px}
+#sg-low{display:flex;flex-direction:column;gap:8px}
+.mon .mp{min-width:0;max-width:100%}.mon .mb{overflow-x:auto}
+.tsec .mb>details.inner>summary{display:none}
+.tsec .mb>.pnl,.tsec .mb>.panel,.tsec .mb>details,.tsec .mb>#tm-next{margin:0;border:0;padding:0;background:none}
+#sg-low #pf[hidden]{display:flex!important}#sg-low #pf{max-width:none;margin:0;padding:0}
+.tsec .mb>#newsx>.head,.tsec #pf .pnl>h2{display:none}.tsec #pf .pnl{border:0;padding:0;background:none;box-shadow:none}
+#sg-mon>.mp{margin-bottom:8px}

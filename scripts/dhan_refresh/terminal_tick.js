@@ -15,6 +15,8 @@ st.textContent=`.tk-up{animation:tkU 1.4s ease-out}.tk-dn{animation:tkD 1.4s eas
 #tk-pill i{flex:none;width:11px;height:11px;border-radius:50%;background:#888;display:inline-block}
 #tk-pill.on i{background:#22c55e}#tk-pill.off i{background:#ef4444}#tk-pill.off{border-color:#7f1d1d}
 #tk-pill.beat i{animation:tkB 1s ease-out}
+/* ADARSH 30 Nov: no status-line text under the search bar; the live pill says it all. Zoom and Light stay. */
+#sbar>span:not(.zm){display:none!important}#sbar{justify-content:flex-end}
 #tk-pill span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @keyframes tkB{0%{box-shadow:0 0 0 0 rgba(34,197,94,.95);transform:scale(1.6)}100%{box-shadow:0 0 0 12px rgba(34,197,94,0);transform:scale(1)}}`;
 document.head.appendChild(st);

@@ -36,39 +36,48 @@ const G={
   ival:()=>{let I=[];try{I=window.AJX.ivRows()}catch(e){}const n=k=>I.filter(x=>x.v[0]===k).length;return I.length?`<b class="up">${n("Undervalued")} undervalued</b> · <b class="warn">${n("Fair")} fair</b> · <b class="down">${n("Overvalued")} overvalued</b>`:""},
 };
 
-function terminal(){const pg=$("pg-term");if(!pg||pg.querySelector("#sg-term"))return;
+/* Terminal tab, fully detailed (ADARSH 30 Nov, 15:05 IST: "more detailed like the original Monitor tab"): Markets today, then every
+   Monitor panel open in a two-column grid (plain titles, no codes), then the markets board, index ideas, what's next and news, all open. */
+const MP=[["imap","Sector heat map","Nifty 500 · tiles sized by turnover · tap a tile",()=>M.imap(M.rows())],
+  ["ival","Index valuation","every index · undervalued, fair or overvalued",()=>M.ival()],
+  ["sect","Sectors","sorted by today",()=>M.sect(M.rows())],
+  ["perf","Performance 1 day to 1 year","indices · ETFs · commodities",()=>M.perf()],
+  ["corr","What moves together","120-day correlation of daily returns",()=>M.corr()]];
+const MW=[["mom","Momentum picks","short, medium and long term · back-test grade · value",()=>M.mom()],["bt","Back-test status","every back-test the desk runs, and where it stands",()=>M.bt()]];
+const MS=[["mov","Top gainers and losers","today",()=>M.mov(M.rows())],
+  ["brdt","Market breadth","Nifty 500",()=>M.brdt(M.rows())],
+  
+  ["vdp","Value discount picks","Damodaran tests · not yet proven by our back-test",()=>M.vdp()],
+  ["most","Most active","by turnover",()=>M.most(M.rows())],
+  ["lvi","Volume surge","vs 20-day average",()=>M.lvi(M.rows())],
+  ["own","FII and DII changes","last quarter",()=>M.own(M.rows())],
+  ["eco","Macro and world","rates · rupee · oil · inflation",()=>M.eco()]];
+const ALLP=MW.concat(MP,MS);
+function mp(x){return `<div class="mp" id="mon-${x[0]}"><div class="mh"><b>${E(x[1])}</b><span class="ms">${E(x[2])}</span></div><div class="mb">${(()=>{try{return x[3]()}catch(e){console.error("panel",x[0],e);return""}})()}</div></div>`}
+function paintMon(){const g=$("sg-mon");if(!g)return;g.innerHTML=`${MW.map(mp).join("")}<div class="mgrid"><div class="mcol">${MP.map(mp).join("")}</div><div class="mcol">${MS.map(mp).join("")}</div></div>`}
+function paintOne(k){const x=ALLP.find(y=>y[0]===k),el=$("mon-"+k);if(x&&el)el.querySelector(".mb").innerHTML=(()=>{try{return x[3]()}catch(e){return""}})()}
+function section(title,sub,el){const d=document.createElement("div");d.className="mp tsec";d.innerHTML=`<div class="mh"><b>${E(title)}</b><span class="ms">${E(sub)}</span></div><div class="mb"></div>`;
+  el.hidden=false;el.style.display="";if(el.tagName==="DETAILS"){el.open=true;el.classList.add("inner")}d.querySelector(".mb").appendChild(el);return d}
+function terminal(){const pg=$("pg-term");if(!pg||pg.querySelector("#sg-mon"))return;
   const mv=$("tm-move"),tables=pg.querySelector("details.tm-tables")||document.querySelector("#term details.tm-tables"),
         ide=$("sec-ide"),nx=$("tm-next"),news=$("newsx");
-  ["tm-rec","tm-iv"].forEach(id=>{const e=$(id);if(e)e.style.display="none"});   // now the Technical / Value tabs and the Index valuation card
-  const g=grid("sg-term");
-  if(mv){pg.prepend(mv)}
-  if(mv)mv.after(g);else pg.prepend(g);
-  if(tables)card(g,{k:"mk",title:"All indices, ETFs and commodities",glance:"live prices, 1-month change, 60-day chart",el:tables});
-  card(g,{k:"ival",title:"Index valuation",glance:G.ival,fn:()=>M.ival()});
-  if(ide)card(g,{k:"ide",title:"Index trade ideas (back-tested)",glance:"hedged ideas with their test results",el:ide});
-  if(nx)card(g,{k:"next",title:"What's likely next",glance:"market type and what usually follows",el:nx});
-  card(g,{k:"imap",title:"Sector heat map",glance:G.imap,fn:()=>M.imap(M.rows())});
-  card(g,{k:"mov",title:"Top gainers and losers",glance:G.mov,fn:()=>M.mov(M.rows())});
-  card(g,{k:"brdt",title:"Market breadth",glance:G.brdt,fn:()=>M.brdt(M.rows())});
-  card(g,{k:"most",title:"Most active",glance:G.most,fn:()=>M.most(M.rows())});
-  card(g,{k:"lvi",title:"Volume surge",glance:"volume vs the 20-day average",fn:()=>M.lvi(M.rows())});
-  card(g,{k:"sect",title:"Sectors",glance:"day, 1M, 3M, trend, P/E, FII change",fn:()=>M.sect(M.rows())});
-  card(g,{k:"perf",title:"Performance 1 day to 1 year",glance:"indices, ETFs and commodities",fn:()=>M.perf()});
-  card(g,{k:"corr",title:"What moves together",glance:"120-day correlation",fn:()=>M.corr()});
-  card(g,{k:"own",title:"FII and DII changes",glance:"last quarter's holdings",fn:()=>M.own(M.rows())});
-  card(g,{k:"eco",title:"Macro and world",glance:"rates, rupee, oil, inflation, world indices",fn:()=>M.eco()});
-  if(news)card(g,{k:"news",title:"News",glance:"NSE announcements and how each kind moved prices",el:news});
-  /* Roast Room 30 Nov: show the six decision cards; the other nine sit behind one "More market detail" line */
-  const more=[...g.children].slice(6);if(more.length){const m=document.createElement("button");m.type="button";m.className="smore";
-    const lab=on=>m.textContent=on?"Less market detail":`More market detail (${more.length})`;let on=false;lab(on);more.forEach(x=>x.hidden=true);
-    m.onclick=()=>{on=!on;more.forEach(x=>{x.hidden=!on;if(!on)x.open=false});lab(on)};g.after(m)}
-  [...pg.children].forEach(c=>{if(c!==mv&&c!==g&&c.id!=="tm-status"&&!c.classList.contains("smore"))c.style.display="none"});   // leftovers (emptied layout rows, hidden stock half); the live status line stays
+  ["tm-rec","tm-iv"].forEach(id=>{const e=$(id);if(e)e.style.display="none"});   // same content as the Momentum / Value / Index valuation panels
+  const g=document.createElement("div");g.id="sg-mon";g.className="mon";
+  const low=document.createElement("div");low.id="sg-low";low.className="mon tlow";
+  if(mv){pg.prepend(mv);mv.after(g)}else pg.prepend(g);g.after(low);
+  if(tables)low.appendChild(section("All indices, ETFs and commodities","live prices · 1-month change · 60-day chart",tables));
+  if(ide)low.appendChild(section("Index trade ideas","hedged · tested on data they were never fitted on",ide));
+  if(nx)low.appendChild(section("What's likely next","market type and what usually follows",nx));
+  if(news)low.appendChild(section("News","NSE announcements and how each kind moved prices",news));
+  const pf=$("pf");if(pf){pf.classList.remove("wrap");low.appendChild(section("Portfolio","your holdings, kept in this browser",pf));try{window.pfRender&&window.pfRender()}catch(e){}}   // asked for 23 Nov; was reachable only through a code
+  paintMon();
+  [...pg.children].forEach(c=>{if(c!==mv&&c!==g&&c!==low&&c.id!=="tm-status")c.style.display="none"});   // emptied layout rows, hidden stock half; the live status line stays
 }
 
 function technical(){const pg=$("pg-tech");if(!pg||pg.querySelector("#sg-tech"))return;
   const kids=[...pg.children],rule=kids.find(c=>c.classList.contains("panel")),hd=kids.find(c=>c.classList.contains("head")),pcg=pg.querySelector(".pcg"),
         note=pcg&&pcg.nextElementSibling&&pcg.nextElementSibling.tagName==="P"?pcg.nextElementSibling:null,screens=$("sec-tech");
-  const top=lead("Momentum picks","entry, stop, target and quantity from Rs 5,000 max loss on Rs 5,00,000",M.mom());
+  const top=lead("Momentum picks","short, medium and long term · back-test grade · value",M.mom());
   const g=grid("sg-tech");pg.prepend(g);pg.prepend(top);
   if(pcg){const box=document.createElement("div");if(hd)hd.remove();box.appendChild(pcg);if(note)box.appendChild(note);
     card(g,{k:"cards",title:"Setup cards with Time Machine odds",glance:"10,000 replays per setup, after charges",el:box})}
@@ -96,17 +105,18 @@ function chrome(){                                   // tab bar: only Terminal, 
   const th=$("thbtn"),sb=$("sbar");if(th&&sb&&th.parentNode!==sb){th.classList.remove("tab");th.classList.add("thb");sb.appendChild(th)}}
 
 /* clicks inside cards: names open Analyze, heat-map period buttons, "best way to hold" opens the Value drill-down */
-function wire(){document.addEventListener("click",e=>{const root=e.target.closest(".scard,.slead");if(!root)return;
-  const im=e.target.closest("[data-im]");if(im&&M){M.setIM(im.dataset.im);const d=im.closest(".scard");if(d)paint(d);return}
+function wire(){document.addEventListener("click",e=>{const root=e.target.closest(".scard,.slead,#sg-mon");if(!root)return;
+  const im=e.target.closest("[data-im]");if(im&&M){M.setIM(im.dataset.im);const d=im.closest(".scard");if(d)paint(d);else paintOne("imap");return}
   const g=e.target.closest("[data-ivgo]");if(g){const vb=[...document.querySelectorAll(".tabs .tab")].find(x=>!x.dataset.t&&x.textContent.trim()==="Value");if(vb)vb.click();setTimeout(()=>{if(window.ivOpen)window.ivOpen(g.dataset.ivgo)},150);return}
   const k=e.target.closest("[data-mk]");if(!k||!window.azGo)return;
-  const own=root.classList.contains("slead")||(root._fn&&root.querySelector(".cb").contains(k));   // panels this script renders
+  const own=root.id==="sg-mon"||root.classList.contains("slead")||(root._fn&&root.querySelector(".cb").contains(k));   // panels this script renders
   if(own){e.stopPropagation();window.azGo(k.dataset.mk)}},true)}
 
 /* live ticks: refresh glances and any open card at most every 5 s */
 let last=0;
 function onLive(){const n=Date.now();if(n-last<5000)return;last=n;
   document.querySelectorAll(".scard").forEach(d=>{setGl(d);if(d.open&&d._fn)paint(d)});
+  const pt=$("pg-term");if(pt&&pt.style.display!=="none")["imap","sect","mov","brdt","most","lvi","mom","vdp","ival","perf"].forEach(paintOne);
   document.querySelectorAll("#pg-tech>.slead .sb").forEach(b=>{try{b.innerHTML=M.mom()}catch(e){}})}
 
 let tries=0;const t=setInterval(()=>{M=window.AJM;
