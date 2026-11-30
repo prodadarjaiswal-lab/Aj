@@ -22,7 +22,10 @@ const find=q=>{q=String(q||"").trim();if(!q)return null;if(INS[q])return INS[q];
   const s=u.split(" · ")[0].trim();if(INS[s])return INS[s];return Object.values(INS).find(x=>x.k.toUpperCase()===s||x.name.toUpperCase()===u)||null};
 
 /* ---------- prices ---------- */
-function live(x){const q=window.TLIVE;let a=q&&x.sid!=null&&(q[x.seg]||{})[String(x.sid)];if(a&&a[0]){const R0=((D.rs||{}).stocks||{})[x.k]||{},done=String(window.TLIVE_T||"").slice(0,10)===(D.rs||{}).pcd;return{ltp:a[0],pc:done?(R0.pc||null):(a[4]||null),t:window.TLIVE_T}}
+function live(x){const q=window.TLIVE;let a=q&&x.sid!=null&&(q[x.seg]||{})[String(x.sid)];if(a&&a[0]){const R0=((D.rs||{}).stocks||{})[x.k]||{},done=String(window.TLIVE_T||"").slice(0,10)===(D.rs||{}).pcd;let pc=done?(R0.pc||null):(a[4]||null);
+    /* Dhan's previous close is sometimes wrong (e.g. TECHM 1813.9 on 30 Nov vs our 906.95 close, so -49%): trust our own last close when they differ by over 25% */
+    if(!done&&pc){const ref=(x.mk&&x.mk.last)||((typeof RS!=="undefined"&&RS[x.k])||{}).last||((typeof TODAY!=="undefined"&&TODAY[x.k])||{}).c;if(ref&&Math.abs(pc/ref-1)>0.25)pc=ref}
+    return{ltp:a[0],pc,t:window.TLIVE_T}}
   const e=typeof LIVE!=="undefined"&&LIVE.eq&&LIVE.eq[x.k];return e&&e.ltp?{ltp:e.ltp,pc:e.pc||null,t:LIVE.t}:null}
 function closes(x){
   if(x.mk){const h=x.mk.hist;if(h&&h.c&&h.c.length>20)return{c:h.c.slice(),d:h.d.slice()};return{c:(x.mk.spark||[]).slice(),d:null}}
@@ -425,15 +428,20 @@ function bestSwing(n=5,pool){return (pool||STK).map(swingScore).filter(Boolean).
 function pcard(z,kind){const p=plan(z.s),d=dayChg(z.s),r=RS[z.s]||{};
   return `<button class="pc" data-mk="${E(z.s)}"><div class="pct"><b>${E(z.s)}</b><span class="${d.c>0?"up":d.c<0?"down":""}">${d.c==null?"":P(d.c,1)}</span></div>${spark(z.s)}
    <p class="sm">${E(kind==="v"?z.line:z.why.join(" · "))}</p>${kind==="v"?"":p?`<div class="pl"><span>Buy ~${F(p.last)}</span><span class="down">Stop ${F(p.stop)}</span><span class="up">Target ${F(p.tgt)}</span><span>Qty ${p.qty}</span></div>`:""}</button>`}
-function movers(){const tw=document.querySelector("#term .twrap");if(!tw||$("tm-move"))return;const all=[];
-  Object.entries(MK.groups||{}).forEach(([g,rows])=>rows.forEach(r=>{if(/VIX|Liquid/i.test(r.name))return;const x=INS[r.k],L=x&&live(x);const c=L&&r.prev?L.ltp/r.prev-1:r.chg;if(c!=null)all.push({k:r.k,n:r.name,g,c,m:r.r21})}));
+/* Markets today: rebuilt on every live tick so the bars and the Nifty line show today's move, not the last close's */
+function lchg(r){const x=INS[r.k],L=x&&live(x);if(!L)return{c:r.chg,v:r.last,live:false};const lt=String(L.t||"").slice(0,10),base=r.d===lt?r.prev:(L.pc||r.last);return{c:base?L.ltp/base-1:r.chg,v:L.ltp,live:true}}
+function moversHTML(){const all=[];
+  Object.entries(MK.groups||{}).forEach(([g,rows])=>rows.forEach(r=>{if(/VIX|Liquid/i.test(r.name))return;const c=lchg(r).c;if(c!=null)all.push({k:r.k,n:r.name,g,c,m:r.r21})}));
   all.sort((a,b)=>b.c-a.c);const up=all.filter(x=>x.c>0).slice(0,5),dn=all.filter(x=>x.c<0).slice(-5).reverse(),mx=Math.max(...all.map(x=>Math.abs(x.c)),0.005);
-  const bar=x=>`<button class="dbar" data-mk="${E(x.k)}"><span class="dl">${E(x.n)}</span><span class="dt"><i class="${x.c>0?"gd":"bd"}" style="${x.c>0?"left":"right"}:50%;width:${Math.min(50,Math.abs(x.c)/mx*50)}%"></i></span><span class="dv ${x.c>0?"up":"down"}">${P(x.c,2)}</span></button>`;
-  const vx=(MK.groups.Indices||[]).find(r=>/VIX/.test(r.name)),n50=(MK.groups.Indices||[]).find(r=>r.k==="Nifty 50");
-  const d=document.createElement("div");d.id="tm-move";d.className="pnl tm-idx";
-  d.innerHTML=`<div class="head"><h2>Markets today</h2><span class="sm">${n50?`Nifty ${F(n50.last)} <b class="${n50.chg>0?"up":"down"}">${P(n50.chg,2)}</b>`:""}${vx?` · VIX ${F(vx.last,1)}`:""}</span></div>
+  const bar=x=>`<button class="dbar" data-mk="${E(x.k)}"><span class="dl">${E(x.n)}</span><span class="dt"><i class="${x.c>0?"gd":"bd"}" style="${x.c>0?"left":"right"}:50%;width:${Math.min(50,Math.abs(x.c)/mx*50)}%"></i></span><span class="dv ${x.c>0?"up":"down"}" data-tk="${E(x.k)}">${P(x.c,2)}</span></button>`;
+  const vx=(MK.groups.Indices||[]).find(r=>/VIX/.test(r.name)),n50=(MK.groups.Indices||[]).find(r=>r.k==="Nifty 50"),nq=n50&&lchg(n50),vq=vx&&lchg(vx);
+  return `<div class="head"><h2>Markets today${nq&&nq.live?' <span class="sm" style="color:var(--up)">● live</span>':""}</h2><span class="sm">${nq?`Nifty <b data-tk="n50">${F(nq.v)}</b> <b class="${nq.c>0?"up":"down"}">${P(nq.c,2)}</b>`:""}${vq?` · VIX ${F(vq.v,1)}`:""}</span></div>
    <h4 class="sm">Rose the most</h4><div class="dbars">${up.map(bar).join("")||'<p class="sm">none</p>'}</div><h4 class="sm">Fell the most</h4><div class="dbars">${dn.map(bar).join("")||'<p class="sm">none</p>'}</div>
-   <p class="sm">Indices, ETFs and MCX together; tap any to analyze.</p>`;
+   <p class="sm">Indices, ETFs and MCX together; tap any to analyze.</p>`}
+let MVT=0;document.addEventListener("tlive",()=>{const d=$("tm-move");if(!d||Date.now()-MVT<4000)return;MVT=Date.now();try{d.innerHTML=moversHTML()}catch(e){console.error("movers",e)}});
+function movers(){const tw=document.querySelector("#term .twrap");if(!tw||$("tm-move"))return;
+  const d=document.createElement("div");d.id="tm-move";d.className="pnl tm-idx";
+  d.innerHTML=moversHTML();
   tw.insertBefore(d,tw.firstChild);
   /* the full board and the ticker strip fold away */
   const mk=$("tm-mk"),sec=mk&&mk.closest("section");if(sec){const f=document.createElement("details");f.className="tm-idx tm-tables";f.innerHTML="<summary>All indices, ETFs and MCX</summary>";sec.parentNode.insertBefore(f,sec);f.appendChild(sec)}
