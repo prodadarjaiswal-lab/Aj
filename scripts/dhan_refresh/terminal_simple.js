@@ -109,5 +109,6 @@ let tries=0;const t=setInterval(()=>{M=window.AJM;
   const ready=M&&$("pg-term")&&$("pg-tech")&&$("pg-val")&&$("sbar")&&$("tm-move");
   if(!ready&&++tries<60)return;clearInterval(t);if(!M)return;
   for(const f of [chrome,terminal,technical,value]){try{f()}catch(e){console.error("simple",f.name,e)}}
-  wire();document.addEventListener("tlive",onLive)},150);
+  wire();document.addEventListener("tlive",onLive);
+  setTimeout(()=>{if(scrollY<1200)scrollTo(0,0)},50)},150);   // open at the top: other scripts' scrollIntoView ran on hidden panels
 })();
