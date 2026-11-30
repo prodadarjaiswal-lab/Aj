@@ -100,10 +100,19 @@ function vdp(){const V=(window.DAMV||[]).slice(0,10),N=V.length?[]:(window.DAMN|
   const r=z=>{const d=day(z.s);return `<tr><td>${lnk(z.s)}</td><td class="n">${F(d.ltp)}</td><td class="n ${UD(d.c)}">${P(d.c,2)}</td><td class="mn2" style="white-space:normal">${E(z.line||"")}</td></tr>`};
   return (V.length?tbl([["Stock"],["Last",1],["Day",1],["Why it is a discount"]],V.map(r))
     :`<p class="mn" style="color:var(--warn)">No stock passes all three value tests today (earns above its cost of capital, debt/equity ≤ 1.5, priced 25%+ below value). Closest:</p>`+tbl([["Stock"],["Last",1],["Day",1],["How close"]],N.map(r)))+
-   `<p class="mn">Damodaran-style: return on capital vs cost of equity, two-stage value vs price, low debt; cyclicals left out. Hold 1–3 years; a value call, not a timing signal.</p>`}
+   `<p class="mn">Damodaran-style: return on capital vs cost of equity, two-stage value vs price, low debt; cyclicals left out. Hold 1–3 years; a value call, not a timing signal. <b class="warn">Untested by our back-test:</b> there are no point-in-time fundamentals to test it on, and no price-based value rule passed.</p>`}
+/* Monthly momentum rule from the factor lab (journal/factor-picks.json): leaning, never called proven */
+const FP=()=>{const f=window.FPICK||{},r=(f.rules||{}).mom12_1;return r&&r.picks&&r.picks.length?{f,r}:null};
+const GR=g=>g==="keep"?["Proven","up"]:g==="leaning"?["Leaning, not proven","warn"]:["Not proven","down"];
+const fstat=o=>o?`out of sample ${E(o.from||"")} to ${E(o.to||"")} (${o.months} months): ${P(o.ex,2)}/month vs the average stock (t ${o.t_ex==null?"–":o.t_ex.toFixed(2)}), ${P(o.net,2)}/month net vs Nifty, worst fall ${P(o.maxdd,0)} (Nifty ${P(o.nifty_maxdd,0)})`:"";
+function momMonthly(){const q=FP();if(!q)return`<p class="mn">Monthly momentum rule loads with the nightly journal run.</p>`;const {f,r}=q,g=GR(r.grade),z=f.sizing||{},o=r.out||{};
+  const others=(f.leaning||[]).filter(k=>k!=="mom12_1").map(k=>(f.rules||{})[k]).filter(Boolean);
+  return `<p class="mn"><b>Monthly: ${E(r.name)}</b> · <b class="${g[1]}">${g[0]}</b> · as of ${E(f.asof||"")}</p><p class="mn">${fstat(o)}. Positive before and after the cut-off and net of charges, but not significant after the correction for testing many ideas at once.</p>`+
+   tbl([["Stock"],["Last",1],["Day",1],["12-1 return",1],["Qty",1],["Stop",1],["Vol",1]],r.picks.map(p=>{const d=day(p.sym);return `<tr><td>${lnk(p.sym)}</td><td class="n">${F(d.ltp!=null?d.ltp:p.px)}</td><td class="n ${UD(d.c)}">${P(d.c,2)}</td><td class="n up">${P(p.score,0)}</td><td class="n">${p.qty}</td><td class="n down">${F(p.stop)}</td><td class="n">${p.vol==null?"–":Math.round(p.vol*100)+"%"}</td></tr>`}))+
+   `<p class="mn">Form on the month's first close, hold one month, equal weight: Rs ${F(z.per_name||16667,0)} a name of Rs ${F(z.capital||500000,0)}, ${Math.round((z.stop_pct||0.15)*100)}% stop, so at most Rs ${F(z.max_loss_per_name||2500,0)} lost per name. 12-1 return = the 12 months to a month ago.${others.length?" Also leaning, not proven: "+others.map(x=>`${E(x.name)} (${P((x.out||{}).ex,2)}/month vs average)`).join("; ")+".":""}</p><p class="mn"><b>Short-term setups</b></p>`}
 function mom(){let T=[];try{const seen=new Set();T=X.techPicks(30).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,10)}catch(e){}
   const S=X.SETUPS||{};
-  return (T.length?tbl([["Stock"],["Setup"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Target 1st",1],["Avg R",1]],T.map(z=>`<tr><td>${lnk(z.s)}</td><td class="mn2" style="white-space:normal">${E(S[z.k]||z.k)}</td><td class="n">${F(z.pl.e)}</td><td class="n down">${F(z.pl.st)}</td><td class="n up">${F(z.pl.tg)}</td><td class="n">${z.qty}</td><td class="n">${Math.round(z.m.tf*100)}%</td><td class="n ${UD(z.m.avgR)}">${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}</td></tr>`))
+  return momMonthly()+(T.length?tbl([["Stock"],["Setup"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Target 1st",1],["Avg R",1]],T.map(z=>`<tr><td>${lnk(z.s)}</td><td class="mn2" style="white-space:normal">${E(S[z.k]||z.k)}</td><td class="n">${F(z.pl.e)}</td><td class="n down">${F(z.pl.st)}</td><td class="n up">${F(z.pl.tg)}</td><td class="n">${z.qty}</td><td class="n">${Math.round(z.m.tf*100)}%</td><td class="n ${UD(z.m.avgR)}">${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}</td></tr>`))
     :`<p class="mn">No setup that suits this market fired on the last close.</p>`)+
    `<p class="mn">Setups that suit today's market type, entry at the last close, stop under the setup, target 2× risk, quantity from the Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)}. "Target 1st" = Time Machine odds the target is hit before the stop within 15 sessions.</p>`}
 function ival(){let I=[];try{I=X.ivRows?X.ivRows():[]}catch(e){}if(!I.length)return`<p class="mn">Index P/E history not loaded yet.</p>`;
@@ -122,8 +131,8 @@ function render(){const pg=$("pg-mon");if(!pg)return;const R=rows();
    ${pnl("perf","PERF","Performance matrix","indices · ETFs · MCX",perf())}
    ${pnl("corr","CORR","Correlation matrix","daily returns",corr())}
   </div><div class="mcol">
-   ${pnl("vdp","VDP","Value discount picks","Damodaran tests · 1–3 years",vdp())}
-   ${pnl("mom","MOM","Momentum picks","setups · up to 15 sessions",mom())}
+   ${pnl("vdp","VDP","Value discount picks","Damodaran tests · 1–3 years · untested by back-test",vdp())}
+   ${pnl("mom","MOM","Momentum picks","monthly 12-1 rule · leaning, not proven · plus setups",mom())}
    ${pnl("brdt","BRDT","Market internals","breadth · Nifty 500",brdt(R))}
    ${pnl("most","MOST","Most active","by turnover",most(R))}
    ${pnl("lvi","LVI","Volume surge","vs 20-day average",lvi(R))}
