@@ -166,5 +166,28 @@
   "changes": [
    "now passes in rising markets: MACD crosses above its signal line while above zero"
   ]
+ },
+ {
+  "asof": "2026-12-01",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "don55",
+   "rsnew",
+   "qdrop10",
+   "qdrop",
+   "flag"
+  ],
+  "weak": [
+   "gap",
+   "qdrop",
+   "os14"
+  ],
+  "changes": [
+   "no longer passes in rising markets: Volume breakout above the 20-day high (existing setup)",
+   "no longer passes in rising markets: MACD crosses above its signal line while above zero",
+   "now passes in weak markets: Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days",
+   "now passes in weak markets: Oversold: RSI(14) under 30 (trader-scanner)"
+  ]
  }
 ]
