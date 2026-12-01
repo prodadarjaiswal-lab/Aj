@@ -50,7 +50,8 @@ document.addEventListener("tlive",()=>{const t=window.TLIVE_T,q=window.TLIVE;
 function paint(){mount();const txt=$("tk-txt");if(!txt)return;const t=window.TLIVE_T,today=ist().toISOString().slice(0,10);
   const note=(($("livenote")||{}).textContent||"").replace(/^\s*[●•]\s*/,"").trim();
   if(window.TLIVE&&t&&String(t).slice(0,10)===today){const age=Math.max(0,Math.round((Date.now()-lastAt)/1000));
-    const stale=open()&&age>60;pill.className=stale?"off":"on";
+    if(!open()){pill.className="";txt.textContent=`Market closed · last tick ${String(t).slice(11,19)} IST`;return}
+    const stale=age>60;pill.className=stale?"off":"on";
     txt.textContent=stale?`LIVE STALLED · last tick ${String(t).slice(11,19)} IST (${age}s ago) · retrying`
       :`LIVE ${String(t).slice(11,19)} IST · ${age}s ago${moved?` · ${moved} prices moved`:""}`}
   else{pill.className=open()?"off":"";txt.textContent=note||(open()?"Live: connecting…":"Market closed")}}
