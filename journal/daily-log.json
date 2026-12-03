@@ -202,5 +202,50 @@
    "ema20_50",
    "obv_x20"
   ]
+ },
+ {
+  "asof": "2026-12-03",
+  "run_ist": "03 Dec 2026 16:56",
+  "stocks": 498,
+  "rising": [
+   "hi52v",
+   "nr7",
+   "volbreak",
+   "don55",
+   "rsnew",
+   "qdrop10",
+   "qdrop",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "plans": 53,
+  "called": 0,
+  "lab_keep": [],
+  "changes": [
+   "Relative strength line crosses above its 50-day average removed from avoid",
+   "now favoured: Factor: top 10% by 12-month return skipping the last month (momentum)",
+   "now favoured: Factor: top 10% by 6-month return skipping the last month"
+  ],
+  "summary": "Nifty 50 closed at 25,648.5 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 8 for rising markets, 1 for weak markets. Trade plans printed: 53, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 969 (116 closed, 853 open).",
+  "market": "rising",
+  "play_use": [
+   "hi52_vol",
+   "xs_mom6",
+   "xs_mom12",
+   "rs_hi",
+   "roc10_10",
+   "rs3m_10",
+   "vol2_up"
+  ],
+  "play_avoid": [
+   "xs_mom12_low",
+   "bb_reenter",
+   "xd_sma200",
+   "x_sma200",
+   "ema20_50",
+   "obv_x20"
+  ]
  }
 ]
