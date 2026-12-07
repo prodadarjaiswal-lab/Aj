@@ -290,5 +290,48 @@
    "ema20_50",
    "obv_x20"
   ]
+ },
+ {
+  "asof": "2026-12-07",
+  "run_ist": "07 Dec 2026 16:44",
+  "stocks": 497,
+  "rising": [
+   "hi52v",
+   "nr7",
+   "volbreak",
+   "don55",
+   "macd0",
+   "rsnew",
+   "qdrop10",
+   "qdrop",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "plans": 88,
+  "called": 0,
+  "lab_keep": [],
+  "changes": [
+   "no longer favoured: Up day on 2x the 50-day average volume",
+   "now a warning: Close above a rising 200-day average, first day",
+   "no longer a warning: 20-day EMA crosses above the 50-day EMA"
+  ],
+  "summary": "Nifty 50 closed at 25,921.2 (above its 200-day average, so the desk used its rising-market rules). 497 stocks loaded from Dhan. Desk signals passing its own back-test: 9 for rising markets, 1 for weak markets. Trade plans printed: 88, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 1102 (163 closed, 939 open).",
+  "market": "rising",
+  "play_use": [
+   "hi52_vol",
+   "rs_hi",
+   "roc10_10",
+   "rs3m_10"
+  ],
+  "play_avoid": [
+   "bb_reenter",
+   "xs_mom12_low",
+   "xd_sma200",
+   "above200_rising",
+   "x_sma200",
+   "obv_x20"
+  ]
  }
 ]
