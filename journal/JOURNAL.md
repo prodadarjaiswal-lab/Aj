@@ -1,10 +1,10 @@
 # Evidence Desk journal
 
-Last updated by the daily run: **04 Dec 2026 16:56 IST**, market data as of the close of **2026-12-04**. This file is rebuilt automatically every run. Research software, not advice.
+Last updated by the daily run: **07 Dec 2026 09:22 IST**, market data as of the close of **2026-12-04**. This file is rebuilt automatically every run. Research software, not advice.
 
 ## Today in one paragraph
 
-Nifty 50 closed at 25,698.9 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 1 for weak markets. Trade plans printed: 39, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 1008 (145 closed, 863 open).
+Nifty 50 closed at 25,698.9 (above its 200-day average, so the desk used its rising-market rules). 497 stocks loaded from Dhan. Desk signals passing its own back-test: 9 for rising markets, 1 for weak markets. Trade plans printed: 45, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 1014 (145 closed, 869 open).
 
 ## Today's playbook (feeds the Trading Terminal)
 
@@ -17,7 +17,6 @@ Grades: **proven** passed every check including the many-ideas correction; **lea
 | Indicator | grade | vs average stock after | t | vs Nifty after charges | cases | before cut-off | fired today |
 |---|---|---|---|---|---|---|---|
 | New 52-week closing high on 1.5x average volume | leaning | +1.6% | 2.81 | +2.2% | 4291 | +0.9% (t 1.65) | ANURAS, FLUOROCHEM, INOXINDIA, PETRONET |
-| Factor: top 10% by closeness to the 52-week high | leaning | +1.2% | 2.13 | +2.1% | 677 | +0.7% (t 1.63) | ABCAPITAL, ACUTAAS, ADANIPORTS, ANANDRATHI, ANGELONE, ANTHEM, ANURAS, APOLLOHOSP, AUROPHARMA, AXISBANK, BEML, BOSCHLTD +37 |
 | Relative strength line vs Nifty at a 1-year high | leaning | +1.2% | 2.37 | +1.8% | 2868 | +1.0% (t 1.93) | CUPID, ICICIBANK, KOTAKBANK, PETRONET |
 | Up 10%+ in 10 days | leaning | +0.9% | 2.94 | +1.4% | 3942 | +0.5% (t 2.36) | LAURUSLABS |
 | Beats the Nifty by 10%+ over 3 months, first day | leaning | +0.8% | 2.15 | +1.6% | 3049 | +0.6% (t 1.71) | BANKBARODA, CYIENT, PETRONET, ZENSARTECH |
@@ -28,6 +27,7 @@ Grades: **proven** passed every check including the many-ideas correction; **lea
 | Indicator | grade | vs average stock after | t | vs Nifty after charges | cases | before cut-off | fired today |
 |---|---|---|---|---|---|---|---|
 | Close back inside the lower Bollinger band | avoid | -1.3% | -2.02 | +0.1% | 2481 | -0.4% (t -0.84) | BPCL, CGCL, CONCOR, FIVESTAR, IDBI, IOB, NAM-INDIA, NTPCGREEN, OLAELEC, SUNDARMFIN |
+| Factor: bottom 10% by 12-1 month return (losers) | avoid | -1.3% | -1.53 | -0.6% | 528 | -0.7% (t -1.22) | ABREL, ACC, AFCONS, AMBUJACEM, AWL, BATAINDIA, BLS, EIDPARRY, ESCORTS, FIRSTCRY, FIVESTAR, GODFRYPHLP +37 |
 | Close crosses below the 200-day average | avoid | -1.0% | -2.41 | +0.1% | 1692 | -0.5% (t -1.33) | ADANIPOWER, CARBORUNIV, EXIDEIND, GVT&D, IIFL, INDUSINDBK, JKCEMENT, SHREECEM, SOBHA |
 | Close crosses above the 200-day average | avoid | -0.8% | -1.79 | +0.1% | 1780 | -0.4% (t -1.42) | CAMS, CANBK, CENTRALBK, ELGIEQUIP, HINDPETRO, INFY, IOC, TATACHEM |
 | 20-day EMA crosses above the 50-day EMA | avoid | -0.6% | -1.55 | -0.0% | 1193 | -0.3% (t -0.97) | AEGISLOG, CIEINDIA, FORTIS, GILLETTE, SYRMA |
@@ -39,9 +39,9 @@ Grades: **proven** passed every check including the many-ideas correction; **lea
 
 ## Which indicators work (back-test)
 
-Tested **78 indicators** on 474 Nifty 500 stocks, Dhan daily data 2015-11-09 to 2026-12-04. In-sample: before 2023-12-05. Out-of-sample: 2023-12-05 onwards. Outcome: the next 21 trading days, bought at the signal day's close, after 0.25% round-trip charges.
+Tested **78 indicators** on 474 Nifty 500 stocks, Dhan daily data 2015-11-10 to 2026-12-04. In-sample: before 2023-12-05. Out-of-sample: 2023-12-05 onwards. Outcome: the next 21 trading days, bought at the signal day's close, after 0.25% round-trip charges.
 
-Yardstick: the average stock in this universe did +0.58% vs the Nifty per 21 days after charges out-of-sample. An indicator has to beat the average stock, not just the Nifty.
+Yardstick: the average stock in this universe did +0.73% vs the Nifty per 21 days after charges out-of-sample. An indicator has to beat the average stock, not just the Nifty.
 
 **Kept: 0.** None passed every check, so the desk adds no new buy rule from this test.
 
@@ -53,84 +53,84 @@ Yardstick: the average stock in this universe did +0.58% vs the Nifty per 21 day
 
 | Indicator | cases before | vs average stock before | cases after | vs average stock after | vs Nifty after charges | share beating Nifty | p-value | verdict |
 |---|---|---|---|---|---|---|---|---|
-| Factor: top 10% by 12-month return skipping the last month (momentum) | 3077 | +1.8% (t 4.61) | 1533 | +1.2% (t 2.3) | +1.6% | 0.515 | 0.010724 | **near** |
-| Gap up 3%+ that holds into the close | 3130 | +0.1% (t 0.33) | 1584 | +0.8% (t 2.0) | +1.7% | 0.603 | 0.02275 | **near** |
-| Relative strength line vs Nifty at a 1-year high | 10825 | +0.5% (t 2.08) | 6600 | +0.7% (t 1.89) | +1.0% | 0.52 | 0.029379 | **near** |
-| Narrowest range in 7 days | 82109 | +0.1% (t 1.44) | 40925 | +0.1% (t 1.73) | +0.5% | 0.476 | 0.041815 | **near** |
-| Close 15%+ below the 50-day average (stretched down) | 3781 | +0.0% (t 0.0) | 1801 | +1.3% (t 1.5) | +2.3% | 0.553 | 0.066807 | **drop** |
-| New 52-week closing high | 15435 | -0.0% (t -0.09) | 8008 | +0.5% (t 1.43) | +0.8% | 0.52 | 0.076359 | **drop** |
-| Factor: top 10% by 6-month return skipping the last month | 3076 | +1.5% (t 4.03) | 1533 | +0.6% (t 1.31) | +1.0% | 0.485 | 0.095098 | **drop** |
-| Within 3% of the 52-week high, first day | 14350 | +0.2% (t 0.58) | 7690 | +0.5% (t 1.24) | +0.8% | 0.526 | 0.107488 | **drop** |
-| Beats the Nifty by 10%+ over 3 months, first day | 14360 | -0.2% (t -1.34) | 6869 | +0.2% (t 1.11) | +0.6% | 0.487 | 0.1335 | **drop** |
-| Up day on 2x the 50-day average volume | 41158 | +0.2% (t 1.21) | 18406 | +0.2% (t 1.09) | +0.6% | 0.476 | 0.137857 | **drop** |
-| Down day on 3x the 50-day average volume | 7990 | -0.1% (t -0.4) | 3723 | +0.2% (t 1.05) | +0.8% | 0.477 | 0.146859 | **drop** |
+| Factor: top 10% by 12-month return skipping the last month (momentum) | 3079 | +1.8% (t 4.77) | 1533 | +1.3% (t 2.22) | +1.8% | 0.515 | 0.013209 | **near** |
+| Gap up 3%+ that holds into the close | 3129 | +0.1% (t 0.32) | 1584 | +0.8% (t 2.0) | +1.7% | 0.603 | 0.02275 | **near** |
+| Relative strength line vs Nifty at a 1-year high | 10816 | +0.5% (t 2.09) | 6600 | +0.7% (t 1.89) | +1.0% | 0.52 | 0.029379 | **near** |
+| Narrowest range in 7 days | 82003 | +0.1% (t 1.45) | 40925 | +0.1% (t 1.73) | +0.5% | 0.476 | 0.041815 | **near** |
+| Close 15%+ below the 50-day average (stretched down) | 3780 | +0.0% (t 0.0) | 1801 | +1.3% (t 1.5) | +2.3% | 0.553 | 0.066807 | **drop** |
+| New 52-week closing high | 15432 | -0.0% (t -0.15) | 8008 | +0.5% (t 1.43) | +0.8% | 0.52 | 0.076359 | **drop** |
+| Within 3% of the 52-week high, first day | 14348 | +0.1% (t 0.57) | 7690 | +0.5% (t 1.24) | +0.8% | 0.526 | 0.107488 | **drop** |
+| Factor: top 10% by 6-month return skipping the last month | 3078 | +1.5% (t 4.37) | 1533 | +0.7% (t 1.24) | +1.2% | 0.489 | 0.107488 | **drop** |
+| Beats the Nifty by 10%+ over 3 months, first day | 14350 | -0.2% (t -1.31) | 6869 | +0.2% (t 1.11) | +0.6% | 0.487 | 0.1335 | **drop** |
+| Up day on 2x the 50-day average volume | 41144 | +0.2% (t 1.21) | 18406 | +0.2% (t 1.09) | +0.6% | 0.476 | 0.137857 | **drop** |
+| Down day on 3x the 50-day average volume | 7985 | -0.1% (t -0.4) | 3723 | +0.2% (t 1.05) | +0.8% | 0.477 | 0.146859 | **drop** |
 | Close 40%+ above the 200-day average (overextended) | 3659 | +0.4% (t 0.52) | 1780 | +0.7% (t 1.01) | +1.2% | 0.54 | 0.156248 | **drop** |
-| New 52-week closing high on 1.5x average volume | 14693 | +0.3% (t 1.07) | 6685 | +0.5% (t 1.01) | +0.8% | 0.531 | 0.156248 | **drop** |
-| Factor: bottom 10% by last month's return (short-term reversal) | 3077 | +0.4% (t 1.32) | 1533 | +0.4% (t 0.99) | +0.8% | 0.473 | 0.161087 | **drop** |
-| Down 10%+ in 5 days | 7371 | +0.4% (t 1.18) | 3311 | +0.5% (t 0.97) | +1.5% | 0.537 | 0.166023 | **drop** |
-| Up 10%+ in 10 days | 17063 | +0.1% (t 0.56) | 8094 | +0.2% (t 0.88) | +0.5% | 0.497 | 0.18943 | **drop** |
-| Close above the prior 100-day high | 12257 | +0.1% (t 0.3) | 6201 | +0.3% (t 0.75) | +0.5% | 0.508 | 0.226627 | **drop** |
-| MACD crosses below its signal line | 24304 | +0.0% (t 0.22) | 13275 | +0.1% (t 0.71) | +0.7% | 0.475 | 0.238852 | **drop** |
+| New 52-week closing high on 1.5x average volume | 14691 | +0.3% (t 1.01) | 6685 | +0.5% (t 1.01) | +0.8% | 0.531 | 0.156248 | **drop** |
+| Down 10%+ in 5 days | 7335 | +0.4% (t 1.15) | 3311 | +0.5% (t 0.97) | +1.5% | 0.537 | 0.166023 | **drop** |
+| Up 10%+ in 10 days | 17059 | +0.1% (t 0.59) | 8094 | +0.2% (t 0.88) | +0.5% | 0.497 | 0.18943 | **drop** |
+| Factor: highest 10% 60-day volatility | 3079 | +1.0% (t 2.18) | 1533 | +0.6% (t 0.83) | +1.1% | 0.462 | 0.203269 | **drop** |
+| Close above the prior 100-day high | 12255 | +0.1% (t 0.31) | 6201 | +0.3% (t 0.75) | +0.5% | 0.508 | 0.226627 | **drop** |
+| MACD crosses below its signal line | 24303 | +0.0% (t 0.13) | 13275 | +0.1% (t 0.71) | +0.7% | 0.475 | 0.238852 | **drop** |
 | ATR(14) under 60% of ATR(100), above the 50-day average | 302 | -1.3% (t -0.77) | 52 | +1.9% (t 0.65) | +1.4% | 0.327 | 0.257846 | **drop** |
-| 20 > 50 > 200-day averages all lined up, first day | 5033 | -0.1% (t -0.29) | 2322 | +0.2% (t 0.62) | +0.4% | 0.487 | 0.267629 | **drop** |
-| Closes in the bottom 20% of the day's range above the 200-day average | 61145 | +0.3% (t 2.36) | 31768 | +0.1% (t 0.6) | +0.5% | 0.477 | 0.274253 | **drop** |
-| Factor: highest 10% 60-day volatility | 3078 | +1.0% (t 2.14) | 1533 | +0.4% (t 0.6) | +0.8% | 0.459 | 0.274253 | **drop** |
+| 20 > 50 > 200-day averages all lined up, first day | 5032 | -0.1% (t -0.32) | 2322 | +0.2% (t 0.62) | +0.4% | 0.487 | 0.267629 | **drop** |
+| Closes in the bottom 20% of the day's range above the 200-day average | 61123 | +0.3% (t 2.36) | 31768 | +0.1% (t 0.6) | +0.5% | 0.477 | 0.274253 | **drop** |
 | ADX(14) crosses above 20 with +DI above -DI | 6744 | +0.0% (t 0.07) | 3227 | +0.2% (t 0.58) | +0.2% | 0.47 | 0.280957 | **drop** |
-| Bollinger width in its lowest 20% of 6 months, then close above the upper band | 8960 | +0.3% (t 1.75) | 3895 | +0.1% (t 0.55) | +0.4% | 0.466 | 0.29116 | **drop** |
-| New 52-week closing low | 6008 | -0.2% (t -0.28) | 2996 | +0.3% (t 0.53) | +1.2% | 0.516 | 0.298056 | **drop** |
-| Aroon up crosses above 70 with Aroon down under 30 | 8493 | +0.3% (t 1.08) | 3619 | +0.1% (t 0.53) | +0.4% | 0.48 | 0.298056 | **drop** |
-| Close above the prior 55-day high | 15577 | -0.1% (t -0.28) | 7760 | +0.1% (t 0.34) | +0.3% | 0.502 | 0.366928 | **drop** |
+| Bollinger width in its lowest 20% of 6 months, then close above the upper band | 8959 | +0.3% (t 1.75) | 3895 | +0.1% (t 0.55) | +0.4% | 0.466 | 0.29116 | **drop** |
+| New 52-week closing low | 6006 | -0.2% (t -0.28) | 2996 | +0.3% (t 0.53) | +1.2% | 0.516 | 0.298056 | **drop** |
+| Aroon up crosses above 70 with Aroon down under 30 | 8492 | +0.3% (t 1.16) | 3619 | +0.1% (t 0.53) | +0.4% | 0.48 | 0.298056 | **drop** |
+| Factor: bottom 10% by last month's return (short-term reversal) | 3079 | +0.3% (t 0.84) | 1533 | +0.2% (t 0.48) | +0.7% | 0.479 | 0.315614 | **drop** |
+| Close above the prior 55-day high | 15575 | -0.1% (t -0.27) | 7760 | +0.1% (t 0.34) | +0.3% | 0.502 | 0.366928 | **drop** |
 | 50-day average crosses above the 200-day average (golden cross) | 1766 | -0.5% (t -1.06) | 847 | +0.2% (t 0.29) | +0.7% | 0.498 | 0.385908 | **drop** |
-| MACD(12,26,9) crosses above its signal line | 24549 | +0.1% (t 1.2) | 13287 | +0.0% (t 0.26) | +0.7% | 0.48 | 0.397432 | **drop** |
-| CCI(20) crosses above +100 | 32189 | +0.1% (t 0.83) | 15555 | +0.0% (t 0.25) | +0.4% | 0.485 | 0.401294 | **drop** |
-| Up 10%+ over 10 days, then 5 days inside a 5% range | 13561 | +0.2% (t 0.89) | 6429 | +0.1% (t 0.22) | +0.3% | 0.492 | 0.412936 | **drop** |
+| MACD(12,26,9) crosses above its signal line | 24540 | +0.1% (t 1.17) | 13287 | +0.0% (t 0.26) | +0.7% | 0.48 | 0.397432 | **drop** |
+| CCI(20) crosses above +100 | 32185 | +0.1% (t 0.83) | 15555 | +0.0% (t 0.25) | +0.4% | 0.485 | 0.401294 | **drop** |
+| Up 10%+ over 10 days, then 5 days inside a 5% range | 13559 | +0.2% (t 0.89) | 6429 | +0.1% (t 0.22) | +0.3% | 0.492 | 0.412936 | **drop** |
 | Close above the upper Keltner channel (EMA 20 + 2 ATR) | 15814 | -0.0% (t -0.18) | 7465 | +0.0% (t 0.14) | +0.2% | 0.489 | 0.44433 | **drop** |
-| Close above the upper Bollinger band (20, 2) | 22435 | +0.0% (t 0.21) | 10211 | +0.0% (t 0.09) | +0.3% | 0.488 | 0.464144 | **drop** |
-| Factor: top 10% by closeness to the 52-week high | 3172 | +0.4% (t 1.18) | 1639 | +0.0% (t 0.08) | +0.5% | 0.494 | 0.468119 | **drop** |
-| Close above the prior 20-day high | 24729 | -0.2% (t -1.13) | 12291 | +0.0% (t 0.06) | +0.2% | 0.49 | 0.476078 | **drop** |
-| Stochastic(14,3) %K crosses below %D above 80 | 19068 | -0.1% (t -0.55) | 10154 | -0.0% (t -0.1) | +0.0% | 0.488 | 0.539828 | **drop** |
-| 20-day rate of change turns positive | 30691 | +0.1% (t 1.23) | 15956 | -0.0% (t -0.15) | +0.6% | 0.476 | 0.559618 | **drop** |
-| RSI(14) crosses back above 30 | 7189 | -0.3% (t -1.07) | 4254 | -0.1% (t -0.15) | +0.9% | 0.468 | 0.559618 | **drop** |
-| Money Flow Index(14) under 20 | 6206 | -0.4% (t -1.38) | 3267 | -0.1% (t -0.19) | +0.6% | 0.48 | 0.575345 | **drop** |
-| Stochastic(14,3) %K crosses above %D below 20 | 19631 | -0.2% (t -1.13) | 11060 | -0.1% (t -0.2) | +0.9% | 0.467 | 0.57926 | **drop** |
-| MACD crosses above zero | 10461 | +0.0% (t 0.07) | 5356 | -0.1% (t -0.3) | +0.3% | 0.469 | 0.617911 | **drop** |
-| Three down closes in a row above the 200-day average | 21491 | +0.6% (t 3.28) | 11019 | -0.1% (t -0.35) | +0.4% | 0.475 | 0.636831 | **drop** |
-| Chaikin Money Flow(20) crosses above +0.10 | 18726 | +0.0% (t 0.26) | 11133 | -0.0% (t -0.4) | +0.4% | 0.485 | 0.655422 | **drop** |
+| Close above the upper Bollinger band (20, 2) | 22432 | +0.0% (t 0.16) | 10211 | +0.0% (t 0.09) | +0.3% | 0.488 | 0.464144 | **drop** |
+| Close above the prior 20-day high | 24726 | -0.2% (t -1.12) | 12291 | +0.0% (t 0.06) | +0.2% | 0.49 | 0.476078 | **drop** |
+| Stochastic(14,3) %K crosses below %D above 80 | 19067 | -0.1% (t -0.54) | 10154 | -0.0% (t -0.1) | +0.0% | 0.488 | 0.539828 | **drop** |
+| Factor: top 10% by closeness to the 52-week high | 3222 | +0.1% (t 0.38) | 1619 | -0.1% (t -0.11) | +0.4% | 0.487 | 0.543795 | **drop** |
+| 20-day rate of change turns positive | 30681 | +0.1% (t 1.25) | 15956 | -0.0% (t -0.15) | +0.6% | 0.476 | 0.559618 | **drop** |
+| RSI(14) crosses back above 30 | 7169 | -0.3% (t -1.07) | 4254 | -0.1% (t -0.15) | +0.9% | 0.468 | 0.559618 | **drop** |
+| Money Flow Index(14) under 20 | 6196 | -0.4% (t -1.39) | 3267 | -0.1% (t -0.19) | +0.6% | 0.48 | 0.575345 | **drop** |
+| Stochastic(14,3) %K crosses above %D below 20 | 19615 | -0.2% (t -1.1) | 11060 | -0.1% (t -0.2) | +0.9% | 0.467 | 0.57926 | **drop** |
+| MACD crosses above zero | 10459 | +0.0% (t 0.06) | 5356 | -0.1% (t -0.3) | +0.3% | 0.469 | 0.617911 | **drop** |
+| Three down closes in a row above the 200-day average | 21490 | +0.6% (t 3.28) | 11019 | -0.1% (t -0.35) | +0.4% | 0.475 | 0.636831 | **drop** |
+| Chaikin Money Flow(20) crosses above +0.10 | 18719 | +0.0% (t 0.22) | 11133 | -0.0% (t -0.4) | +0.4% | 0.485 | 0.655422 | **drop** |
 | +DI crosses above -DI with ADX above 25 | 4641 | -0.1% (t -0.62) | 2232 | -0.1% (t -0.42) | +0.5% | 0.466 | 0.662757 | **drop** |
-| TRIX(15) turns positive | 7461 | +0.0% (t 0.05) | 3627 | -0.1% (t -0.49) | +0.0% | 0.468 | 0.687933 | **drop** |
-| Narrowest range in 4 days and an inside bar | 67516 | +0.1% (t 1.74) | 29127 | -0.0% (t -0.51) | +0.4% | 0.467 | 0.694974 | **drop** |
-| RSI(14) falls back below 70 | 13310 | +0.2% (t 0.69) | 5696 | -0.2% (t -0.63) | +0.0% | 0.498 | 0.735653 | **drop** |
-| Williams %R(14) crosses back above -80 | 38812 | -0.0% (t -0.56) | 22148 | -0.1% (t -0.72) | +0.8% | 0.475 | 0.764238 | **drop** |
-| 9-day EMA crosses above the 21-day EMA | 13525 | -0.0% (t -0.3) | 7038 | -0.1% (t -0.75) | +0.3% | 0.47 | 0.773373 | **drop** |
-| RSI(14) crosses above 70 (momentum) | 13424 | +0.1% (t 0.54) | 5587 | -0.3% (t -0.8) | -0.1% | 0.498 | 0.788145 | **drop** |
-| 50-day average crosses below the 200-day average (death cross) | 1701 | -0.5% (t -1.43) | 1045 | -0.3% (t -0.81) | +0.3% | 0.443 | 0.79103 | **drop** |
+| TRIX(15) turns positive | 7459 | +0.0% (t 0.05) | 3627 | -0.1% (t -0.49) | +0.0% | 0.468 | 0.687933 | **drop** |
+| Narrowest range in 4 days and an inside bar | 67446 | +0.1% (t 1.73) | 29127 | -0.0% (t -0.51) | +0.4% | 0.467 | 0.694974 | **drop** |
+| RSI(14) falls back below 70 | 13309 | +0.2% (t 0.82) | 5696 | -0.2% (t -0.63) | +0.0% | 0.498 | 0.735653 | **drop** |
+| Williams %R(14) crosses back above -80 | 38788 | -0.0% (t -0.55) | 22148 | -0.1% (t -0.72) | +0.8% | 0.475 | 0.764238 | **drop** |
+| 9-day EMA crosses above the 21-day EMA | 13522 | -0.0% (t -0.31) | 7038 | -0.1% (t -0.75) | +0.3% | 0.47 | 0.773373 | **drop** |
+| RSI(14) crosses above 70 (momentum) | 13423 | +0.1% (t 0.4) | 5587 | -0.3% (t -0.8) | -0.1% | 0.498 | 0.788145 | **drop** |
+| 50-day average crosses below the 200-day average (death cross) | 1700 | -0.5% (t -1.42) | 1045 | -0.3% (t -0.81) | +0.3% | 0.443 | 0.79103 | **drop** |
 | Ichimoku Tenkan crosses above Kijun | 15656 | +0.1% (t 0.43) | 7707 | -0.1% (t -0.81) | +0.2% | 0.466 | 0.79103 | **drop** |
-| Factor: lowest 10% 60-day volatility | 3078 | -0.7% (t -2.04) | 1533 | -0.4% (t -0.83) | +0.0% | 0.464 | 0.796731 | **drop** |
 | 20-day EMA crosses above the 50-day EMA | 5842 | -0.5% (t -2.44) | 2885 | -0.3% (t -0.86) | -0.1% | 0.475 | 0.805105 | **drop** |
-| RSI(2) under 5 | 23057 | +0.3% (t 2.18) | 12530 | -0.2% (t -1.0) | +0.6% | 0.468 | 0.841345 | **drop** |
-| Close crosses above the 20-day average | 36227 | +0.0% (t 0.19) | 19084 | -0.1% (t -1.24) | +0.6% | 0.477 | 0.892512 | **drop** |
-| MACD crosses above its signal line below zero | 13652 | +0.0% (t 0.19) | 7910 | -0.3% (t -1.25) | +0.4% | 0.46 | 0.89435 | **drop** |
-| Money Flow Index(14) crosses above 80 | 15336 | -0.1% (t -0.47) | 7156 | -0.3% (t -1.28) | -0.1% | 0.472 | 0.899727 | **drop** |
-| RSI(2) under 10 while above the 200-day average | 19833 | +0.4% (t 2.43) | 10559 | -0.3% (t -1.29) | +0.3% | 0.473 | 0.901475 | **drop** |
-| Close above the Ichimoku cloud, first day | 16057 | -0.2% (t -1.41) | 8155 | -0.2% (t -1.35) | +0.3% | 0.469 | 0.911492 | **drop** |
-| Close below the lower Bollinger band (20, 2) | 15754 | -0.2% (t -0.79) | 9339 | -0.4% (t -1.36) | +0.6% | 0.482 | 0.913085 | **drop** |
-| OBV at a 50-day high while price is not | 21899 | +0.1% (t 0.53) | 10911 | -0.2% (t -1.45) | +0.2% | 0.461 | 0.926471 | **drop** |
-| Close back inside the lower Bollinger band | 15839 | -0.1% (t -0.59) | 9345 | -0.3% (t -1.49) | +0.7% | 0.471 | 0.931888 | **drop** |
-| Gap down 3%+ | 8145 | -0.6% (t -1.37) | 2902 | -0.8% (t -1.49) | -0.1% | 0.511 | 0.931888 | **drop** |
-| Bullish engulfing candle after a down day | 22264 | -0.0% (t -0.27) | 12475 | -0.2% (t -1.53) | +0.4% | 0.466 | 0.936992 | **drop** |
-| Close crosses below the 200-day average | 9532 | -0.4% (t -2.03) | 5392 | -0.4% (t -1.62) | +0.2% | 0.443 | 0.947384 | **drop** |
-| Factor: bottom 10% by 12-1 month return (losers) | 3077 | -0.9% (t -2.21) | 1533 | -0.7% (t -1.7) | -0.2% | 0.429 | 0.955435 | **drop** |
-| Close crosses above the 50-day average | 21306 | -0.2% (t -1.67) | 11380 | -0.2% (t -1.76) | +0.4% | 0.466 | 0.960796 | **drop** |
-| CCI(20) crosses back above -100 | 27087 | -0.1% (t -1.23) | 16126 | -0.3% (t -1.79) | +0.5% | 0.471 | 0.963273 | **drop** |
-| OBV crosses above its 20-day EMA | 35823 | -0.2% (t -2.56) | 18534 | -0.2% (t -1.96) | +0.4% | 0.471 | 0.975002 | **drop** |
-| Relative strength line crosses above its 50-day average | 23761 | -0.3% (t -2.66) | 11709 | -0.3% (t -2.09) | +0.2% | 0.466 | 0.981691 | **drop** |
-| Parabolic SAR flips below price | 26770 | -0.1% (t -1.26) | 14534 | -0.2% (t -2.12) | +0.4% | 0.474 | 0.982997 | **drop** |
-| Close crosses above the 200-day average | 9691 | -0.5% (t -2.85) | 5163 | -0.5% (t -2.16) | +0.1% | 0.46 | 0.984614 | **drop** |
-| Close above a rising 200-day average, first day | 6418 | +0.0% (t 0.06) | 3522 | -0.6% (t -2.3) | +0.0% | 0.46 | 0.989276 | **drop** |
-| Up-day volume 1.5x down-day volume over 50 days, above the 50-day average | 17005 | -0.0% (t -0.07) | 8348 | -0.3% (t -2.32) | +0.2% | 0.465 | 0.98983 | **drop** |
-| Hammer after a 5-day decline | 9436 | -0.1% (t -0.37) | 6065 | -0.3% (t -2.39) | +0.6% | 0.481 | 0.991576 | **drop** |
-| Supertrend(10, 3) turns up | 7606 | -0.5% (t -2.25) | 4223 | -0.5% (t -2.66) | -0.1% | 0.459 | 0.996093 | **drop** |
-| RSI(14) crosses above 50 | 34165 | -0.1% (t -0.81) | 17936 | -0.2% (t -2.7) | +0.4% | 0.47 | 0.996533 | **drop** |
+| Factor: lowest 10% 60-day volatility | 3079 | -0.7% (t -1.9) | 1533 | -0.5% (t -0.87) | +0.0% | 0.468 | 0.80785 | **drop** |
+| RSI(2) under 5 | 23047 | +0.3% (t 2.17) | 12530 | -0.2% (t -1.0) | +0.6% | 0.468 | 0.841345 | **drop** |
+| Close crosses above the 20-day average | 36212 | +0.0% (t 0.18) | 19084 | -0.1% (t -1.24) | +0.6% | 0.477 | 0.892512 | **drop** |
+| MACD crosses above its signal line below zero | 13646 | +0.0% (t 0.18) | 7910 | -0.3% (t -1.25) | +0.4% | 0.46 | 0.89435 | **drop** |
+| Money Flow Index(14) crosses above 80 | 15335 | -0.1% (t -0.46) | 7156 | -0.3% (t -1.28) | -0.1% | 0.472 | 0.899727 | **drop** |
+| RSI(2) under 10 while above the 200-day average | 19824 | +0.4% (t 2.41) | 10559 | -0.3% (t -1.29) | +0.3% | 0.473 | 0.901475 | **drop** |
+| Close above the Ichimoku cloud, first day | 16048 | -0.2% (t -1.41) | 8155 | -0.2% (t -1.35) | +0.3% | 0.469 | 0.911492 | **drop** |
+| Close below the lower Bollinger band (20, 2) | 15746 | -0.2% (t -0.81) | 9339 | -0.4% (t -1.36) | +0.6% | 0.482 | 0.913085 | **drop** |
+| OBV at a 50-day high while price is not | 21895 | +0.1% (t 0.54) | 10911 | -0.2% (t -1.45) | +0.2% | 0.461 | 0.926471 | **drop** |
+| Close back inside the lower Bollinger band | 15786 | -0.1% (t -0.59) | 9345 | -0.3% (t -1.49) | +0.7% | 0.471 | 0.931888 | **drop** |
+| Gap down 3%+ | 8144 | -0.6% (t -1.39) | 2902 | -0.8% (t -1.49) | -0.1% | 0.511 | 0.931888 | **drop** |
+| Bullish engulfing candle after a down day | 22253 | -0.0% (t -0.24) | 12475 | -0.2% (t -1.53) | +0.4% | 0.466 | 0.936992 | **drop** |
+| Close crosses below the 200-day average | 9526 | -0.4% (t -2.03) | 5392 | -0.4% (t -1.62) | +0.2% | 0.443 | 0.947384 | **drop** |
+| Close crosses above the 50-day average | 21294 | -0.2% (t -1.66) | 11380 | -0.2% (t -1.76) | +0.4% | 0.466 | 0.960796 | **drop** |
+| CCI(20) crosses back above -100 | 27054 | -0.1% (t -1.22) | 16126 | -0.3% (t -1.79) | +0.5% | 0.471 | 0.963273 | **drop** |
+| OBV crosses above its 20-day EMA | 35799 | -0.2% (t -2.6) | 18534 | -0.2% (t -1.96) | +0.4% | 0.471 | 0.975002 | **drop** |
+| Factor: bottom 10% by 12-1 month return (losers) | 3079 | -0.7% (t -1.61) | 1533 | -0.8% (t -2.01) | -0.3% | 0.434 | 0.977784 | **drop** |
+| Relative strength line crosses above its 50-day average | 23748 | -0.3% (t -2.67) | 11709 | -0.3% (t -2.09) | +0.2% | 0.466 | 0.981691 | **drop** |
+| Parabolic SAR flips below price | 26763 | -0.1% (t -1.26) | 14534 | -0.2% (t -2.12) | +0.4% | 0.474 | 0.982997 | **drop** |
+| Close crosses above the 200-day average | 9688 | -0.5% (t -2.85) | 5163 | -0.5% (t -2.16) | +0.1% | 0.46 | 0.984614 | **drop** |
+| Close above a rising 200-day average, first day | 6416 | +0.0% (t 0.05) | 3522 | -0.6% (t -2.3) | +0.0% | 0.46 | 0.989276 | **drop** |
+| Up-day volume 1.5x down-day volume over 50 days, above the 50-day average | 17001 | -0.0% (t -0.05) | 8348 | -0.3% (t -2.32) | +0.2% | 0.465 | 0.98983 | **drop** |
+| Hammer after a 5-day decline | 9421 | -0.1% (t -0.42) | 6065 | -0.3% (t -2.39) | +0.6% | 0.481 | 0.991576 | **drop** |
+| Supertrend(10, 3) turns up | 7604 | -0.5% (t -2.28) | 4223 | -0.5% (t -2.66) | -0.1% | 0.459 | 0.996093 | **drop** |
+| RSI(14) crosses above 50 | 34153 | -0.1% (t -0.81) | 17936 | -0.2% (t -2.7) | +0.4% | 0.47 | 0.996533 | **drop** |
 
 How to read: *vs average stock* is the extra 21-day return over the average Nifty 500 stock on the same days, with a t-statistic clustered by month (2 or more is the usual bar for one idea; with 78 ideas the bar is higher, which is what the p-value column and Holm's correction handle). Rules, fixed before the results:
 
@@ -160,9 +160,9 @@ How to read: *vs average stock* is the extra 21-day return over the average Nift
 
 ## Every recommendation and what happened
 
-The desk printed **1008 trade plans** since 2026-11-13. **0** passed every check (a real call); the rest failed at least one check, most often the many-signals test, and were shown as plans only. Each plan is scored on Dhan daily bars: stop first if the stop and target are touched the same day, otherwise target, otherwise sold at the 21st close. Rupee results use the plan's own share count and 0.25% charges.
+The desk printed **1014 trade plans** since 2026-11-13. **0** passed every check (a real call); the rest failed at least one check, most often the many-signals test, and were shown as plans only. Each plan is scored on Dhan daily bars: stop first if the stop and target are touched the same day, otherwise target, otherwise sold at the 21st close. Rupee results use the plan's own share count and 0.25% charges.
 
-- Closed so far: 145 (target 51, stop 94, time exit 0); open: 863.
+- Closed so far: 145 (target 51, stop 94, time exit 0); open: 869.
 - All plans, including open ones marked to the last close: average +0.0%, -0.3% vs the Nifty, 0.452 beat the Nifty, Rs -104,906 if every plan had been taken.
 - Closed plans only: average -0.8%, Rs -46,886.
 - Real calls (all checks passed): 0.
@@ -174,10 +174,10 @@ The desk printed **1008 trade plans** since 2026-11-13. **0** passed every check
 | nr7 | 155 | 23 | 8 / 15 / 0 | +0.4% | +0.6% | -12,247 |
 | hi52v | 83 | 6 | 0 / 6 / 0 | -0.2% | +0.4% | -18,907 |
 | qdrop10 | 62 | 3 | 2 / 1 / 0 | -1.1% | -1.2% | -19,899 |
-| volbreak | 42 | 8 | 1 / 7 / 0 | -1.5% | -1.4% | -11,188 |
+| volbreak | 45 | 8 | 1 / 7 / 0 | -1.5% | -1.4% | -11,188 |
 | downtrend | 24 | 4 | 3 / 1 / 0 | +0.9% | -0.7% | 709 |
 | qdrop | 23 | 1 | 0 / 1 / 0 | +1.6% | +1.6% | 1,459 |
-| macd0 | 10 | 0 | 0 / 0 / 0 | -0.9% | +0.8% | -5,885 |
+| macd0 | 13 | 0 | 0 / 0 / 0 | -0.9% | +0.8% | -5,885 |
 
 ### The live track record (picks logged before the outcome)
 
@@ -200,6 +200,7 @@ Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip
 | 2026-12-04 | UNITDSPR | nr7 | 1468 | 1394 | 1580 | 34 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | STARHEALTH | don55 | 589 | 555 | 640 | 84 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | SONACOMS | nr7 | 958 | 899 | 1047 | 52 | no | open | 0 | n/a | n/a | 0 |
+| 2026-12-04 | RBLBANK | volbreak | 409.0 | 373.5 | 462.5 | 122 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | POLICYBZR | flag | 1206 | 1108 | 1354 | 41 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | PETRONET | hi52v | 345.0 | 320.5 | 382.0 | 144 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | PERSISTENT | nr7 | 6160 | 5730 | 6810 | 8 | no | open | 0 | n/a | n/a | 0 |
@@ -207,6 +208,7 @@ Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip
 | 2026-12-04 | MCX | don55 | 4110 | 3750 | 4650 | 12 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | LTM | nr7 | 4260 | 3990 | 4665 | 11 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | KOTAKBANK | don55 | 530 | 503 | 571 | 94 | no | open | 0 | n/a | n/a | 0 |
+| 2026-12-04 | KFINTECH | macd0 | 982 | 897 | 1110 | 50 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | JSWINFRA | nr7 | 353.0 | 327.0 | 392.0 | 141 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | JKTYRE | don55 | 379.0 | 348.5 | 425.0 | 131 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | J&KBANK | qdrop10 | 148.75 | 134.75 | 169.75 | 336 | no | open | 0 | n/a | n/a | 0 |
@@ -214,6 +216,7 @@ Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip
 | 2026-12-04 | IIFL | qdrop | 541 | 492 | 615 | 92 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | ICICIGI | nr7 | 1686 | 1600 | 1816 | 29 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | HINDUNILVR | don55 | 2205 | 2075 | 2400 | 22 | no | open | 0 | n/a | n/a | 0 |
+| 2026-12-04 | HCLTECH | macd0 | 1438 | 1336 | 1592 | 34 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | GROWW | hi52v | 241.0 | 214.5 | 280.75 | 188 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | GLENMARK | don55 | 3015 | 2820 | 3310 | 16 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | FLUOROCHEM | hi52v | 5180 | 4780 | 5780 | 9 | no | open | 0 | n/a | n/a | 0 |
@@ -226,9 +229,12 @@ Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip
 | 2026-12-04 | CGCL | qdrop10 | 215.25 | 202.75 | 234.0 | 232 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | CEMPRO | qdrop10 | 1282 | 1154 | 1474 | 39 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | BRIGADE | flag | 602 | 557 | 670 | 83 | no | open | 0 | n/a | n/a | 0 |
+| 2026-12-04 | BLS | volbreak | 233.25 | 213.25 | 263.25 | 214 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | BEML | flag | 2355 | 2115 | 2715 | 20 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | BELRISE | flag | 242.75 | 223.0 | 272.5 | 205 | no | open | 0 | n/a | n/a | 0 |
+| 2026-12-04 | BALRAMCHIN | volbreak | 697 | 638 | 786 | 71 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | AUROPHARMA | don55 | 1902 | 1790 | 2070 | 26 | no | open | 0 | n/a | n/a | 0 |
+| 2026-12-04 | ASTERDM | macd0 | 772 | 713 | 861 | 64 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | ASHOKLEY | qdrop10 | 148.5 | 136.5 | 166.5 | 336 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | ANURAS | hi52v | 1386 | 1300 | 1516 | 36 | no | open | 0 | n/a | n/a | 0 |
 | 2026-12-04 | ANGELONE | flag | 389.5 | 353.5 | 443.5 | 128 | no | open | 0 | n/a | n/a | 0 |
@@ -270,72 +276,66 @@ Kinds: *rising* = tested breakout signals on leading stocks, *dips* = tested dip
 | 2026-12-03 | COHANCE | don55 | 520 | 470 | 595 | 96 | no | open | 1 | -0.8% | -1.0% | -547 |
 | 2026-12-03 | CIEINDIA | don55 | 401.5 | 373.0 | 444.5 | 124 | no | open | 1 | -1.7% | -1.9% | -974 |
 | 2026-12-03 | CHENNPETRO | qdrop10 | 1280 | 1144 | 1484 | 36 | no | open | 1 | +0.2% | -0.0% | -29 |
-| 2026-12-03 | CGCL | qdrop10 | 215.5 | 202.5 | 235.0 | 232 | no | open | 1 | -0.1% | -0.3% | -199 |
-| 2026-12-03 | CEMPRO | qdrop10 | 1288 | 1154 | 1490 | 37 | no | open | 1 | -0.5% | -0.7% | -356 |
-| 2026-12-03 | CAMS | nr7 | 722 | 672 | 797 | 69 | no | open | 1 | +1.7% | +1.5% | 745 |
-| 2026-12-03 | BRIGADE | flag | 612 | 566 | 681 | 81 | no | open | 1 | -1.6% | -1.8% | -914 |
-| 2026-12-03 | BIOCON | volbreak | 379.0 | 351.5 | 420.5 | 131 | no | open | 1 | -0.5% | -0.7% | -386 |
-| 2026-12-03 | BELRISE | flag | 241.25 | 221.5 | 271.0 | 207 | no | open | 1 | +0.6% | +0.4% | 163 |
 
-Full ledger: `journal/recommendations.json` (1008 plans).
+Full ledger: `journal/recommendations.json` (1014 plans).
 
 ## The desk's own signal back-test
 
-The 30 signals behind the desk's buy lists, re-tested every run on Dhan daily data from 2015-11-09 (out-of-sample from 2024-12-04, 498 stocks). 7 pass the desk's single-signal test in rising markets; 0 of 30 survive the joint many-signals test (risk lab), which is why the desk makes no real calls. Moved here from the Trading Terminal so the terminal stays a clean screen.
+The 30 signals behind the desk's buy lists, re-tested every run on Dhan daily data from 2015-11-10 (out-of-sample from 2024-12-04, 497 stocks). 9 pass the desk's single-signal test in rising markets; 0 of 30 survive the joint many-signals test (risk lab), which is why the desk makes no real calls. Moved here from the Trading Terminal so the terminal stays a clean screen.
 
 | Signal | passes (rising) | passes (weak) | cases after | 10-day vs Nifty after | lift vs average stock | many-signals p | survives |
 |---|---|---|---|---|---|---|---|
-| Gap up of 3% or more that holds into the close on 2x volume | no | yes | 229 | +1.66% | +1.42% | 0.434 | no |
-| New 52-week closing high on 1.5x average volume | yes | no | 1017 | +1.49% | +1.25% | 0.434 | no |
-| Relative strength line at a 1-year high before the price is | yes | no | 255 | +1.40% | +1.16% | 0.434 | no |
-| Proven stock 25% below its 52-week high, first close back above its 20-day average | no | no | 808 | +1.22% | +0.98% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days | yes | no | 157 | +1.16% | +0.92% | 0.434 | no |
-| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | yes | no | 2050 | +1.09% | +0.85% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | yes | no | 727 | +0.93% | +0.69% | 0.434 | no |
-| Donchian breakout: close above the 55-day high (turtle rule) | yes | no | 2497 | +0.78% | +0.54% | 0.434 | no |
-| Oversold bounce: RSI(14) under 30 yesterday, closes up today (trader-scanner) | no | no | 1471 | +0.72% | +0.48% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 25%+ within 20 days | no | no | 39 | +0.68% | +0.44% | 0.434 | no |
-| Tightest range in 7 days, inside the prior bar, in an uptrend | yes | no | 3159 | +0.65% | +0.40% | 0.434 | no |
-| Volume breakout above the 20-day high (existing setup) | no | no | 2435 | +0.52% | +0.28% | 0.434 | no |
-| MACD crosses above its signal line while above zero | no | no | 1706 | +0.47% | +0.23% | 0.434 | no |
-| Overextended: RSI(14) over 80 and 25% above the 50-day average (warning) | no | no | 118 | +0.41% | +0.17% | 0.434 | no |
-| Strong trend starting: ADX(14) crosses above 25 with buyers in control | no | no | 1074 | +0.38% | +0.14% | 0.434 | no |
-| 20-day closing-high breakout with turnover of Rs 10 crore or more (nse-day-trader / trader-scanner) | no | no | 6393 | +0.37% | +0.13% | 0.434 | no |
-| Trend template: price above rising 50, 150 and 200-day averages, near its 52-week high | no | no | 1323 | +0.32% | +0.08% | 0.434 | no |
-| Downtrend: below a falling 200-day average and 50-day below 200-day (warning) | no | no | 844 | +0.31% | +0.07% | 0.434 | no |
-| Accumulation: up-day volume 1.5x down-day volume over 50 days, above the 50-day average | no | no | 2816 | +0.24% | -0.00% | 0.434 | no |
-| Pullback in an uptrend (existing setup) | no | no | 1927 | +0.23% | -0.01% | 0.434 | no |
-| Three down closes in a row while above the 200-day average | no | no | 3237 | +0.18% | -0.06% | 0.434 | no |
-| Closes back above the 200-day average after 20+ days below | no | no | 502 | +0.13% | -0.11% | 0.434 | no |
-| Closes in the bottom 20% of its day's range while above the 200-day average | no | no | 9147 | +0.12% | -0.11% | 0.434 | no |
-| Supertrend(10, 3) turns up | no | no | 1336 | +0.11% | -0.13% | 0.434 | no |
-| Short dip in an uptrend: RSI(2) under 10 while above the 200-day average | no | no | 3020 | +0.09% | -0.15% | 0.434 | no |
-| Bollinger squeeze breakout: band width in its lowest 20% of 6 months, close above the upper band | no | no | 1491 | +0.06% | -0.18% | 0.434 | no |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls to 25% below its 52-week high | no | no | 877 | +0.05% | -0.19% | 0.434 | no |
-| Closes back above the 20-day average after 5+ days below, in an uptrend (trader-scanner) | no | no | 1399 | +0.02% | -0.22% | 0.434 | no |
-| Oversold: RSI(14) under 30 (trader-scanner) | no | no | 1065 | -0.05% | -0.29% | 0.434 | no |
+| Gap up of 3% or more that holds into the close on 2x volume | no | yes | 229 | +1.66% | +1.52% | 0.434 | no |
+| New 52-week closing high on 1.5x average volume | yes | no | 1017 | +1.49% | +1.35% | 0.434 | no |
+| Relative strength line at a 1-year high before the price is | yes | no | 255 | +1.40% | +1.25% | 0.434 | no |
+| Proven stock 25% below its 52-week high, first close back above its 20-day average | no | no | 808 | +1.22% | +1.08% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days | yes | no | 157 | +1.16% | +1.01% | 0.434 | no |
+| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | yes | no | 2050 | +1.09% | +0.95% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | yes | no | 727 | +0.93% | +0.78% | 0.434 | no |
+| Donchian breakout: close above the 55-day high (turtle rule) | yes | no | 2497 | +0.78% | +0.64% | 0.434 | no |
+| Oversold bounce: RSI(14) under 30 yesterday, closes up today (trader-scanner) | no | no | 1471 | +0.72% | +0.58% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 25%+ within 20 days | no | no | 39 | +0.68% | +0.54% | 0.434 | no |
+| Tightest range in 7 days, inside the prior bar, in an uptrend | yes | no | 3159 | +0.65% | +0.50% | 0.434 | no |
+| Volume breakout above the 20-day high (existing setup) | yes | no | 2435 | +0.52% | +0.38% | 0.434 | no |
+| MACD crosses above its signal line while above zero | yes | no | 1706 | +0.47% | +0.33% | 0.434 | no |
+| Overextended: RSI(14) over 80 and 25% above the 50-day average (warning) | no | no | 118 | +0.41% | +0.27% | 0.434 | no |
+| Strong trend starting: ADX(14) crosses above 25 with buyers in control | no | no | 1074 | +0.38% | +0.23% | 0.434 | no |
+| 20-day closing-high breakout with turnover of Rs 10 crore or more (nse-day-trader / trader-scanner) | no | no | 6393 | +0.37% | +0.23% | 0.434 | no |
+| Trend template: price above rising 50, 150 and 200-day averages, near its 52-week high | no | no | 1323 | +0.32% | +0.17% | 0.434 | no |
+| Downtrend: below a falling 200-day average and 50-day below 200-day (warning) | no | no | 844 | +0.31% | +0.16% | 0.434 | no |
+| Accumulation: up-day volume 1.5x down-day volume over 50 days, above the 50-day average | no | no | 2816 | +0.24% | +0.10% | 0.434 | no |
+| Pullback in an uptrend (existing setup) | no | no | 1927 | +0.23% | +0.09% | 0.434 | no |
+| Three down closes in a row while above the 200-day average | no | no | 3237 | +0.18% | +0.03% | 0.434 | no |
+| Closes back above the 200-day average after 20+ days below | no | no | 502 | +0.13% | -0.01% | 0.434 | no |
+| Closes in the bottom 20% of its day's range while above the 200-day average | no | no | 9147 | +0.12% | -0.02% | 0.434 | no |
+| Supertrend(10, 3) turns up | no | no | 1336 | +0.11% | -0.03% | 0.434 | no |
+| Short dip in an uptrend: RSI(2) under 10 while above the 200-day average | no | no | 3020 | +0.09% | -0.06% | 0.434 | no |
+| Bollinger squeeze breakout: band width in its lowest 20% of 6 months, close above the upper band | no | no | 1491 | +0.06% | -0.09% | 0.434 | no |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls to 25% below its 52-week high | no | no | 877 | +0.05% | -0.10% | 0.434 | no |
+| Closes back above the 20-day average after 5+ days below, in an uptrend (trader-scanner) | no | no | 1399 | +0.02% | -0.12% | 0.434 | no |
+| Oversold: RSI(14) under 30 (trader-scanner) | no | no | 1065 | -0.05% | -0.19% | 0.434 | no |
 | Volatility contraction near the high: 10-day range under 60% of the 50-day range | no | no | 1 | n/a | n/a | None | no |
 
 ## The terminal's intraday back-test (last month)
 
-Desk picks bought at 09:30, 12:30 or 15:00 on each of the last 22 sessions (2026-11-02 to 2026-12-03), 489 stocks, 5-minute Dhan bars, held to the plan's exit. Rules passing: 0.
+Desk picks bought at 09:30, 12:30 or 15:00 on each of the last 22 sessions (2026-11-03 to 2026-12-04), 489 stocks, 5-minute Dhan bars, held to the plan's exit. Rules passing: 0.
 
 | Buy time | trades | average vs Nifty | share up | t | passes | Rs over the month |
 |---|---|---|---|---|---|---|
-| 09:30 | 1641 | -0.23% | 41% | -6.25 | no | -52522 |
-| 12:30 | 1641 | -0.08% | 43% | -3.34 | no | 33644 |
-| 15:00 | 1641 | -0.10% | 43% | -8.48 | no | -36267 |
+| 09:30 | 1529 | -0.23% | 41% | -6.14 | no | -54433 |
+| 12:30 | 1529 | -0.07% | 43% | -3.08 | no | 68762 |
+| 15:00 | 1529 | -0.10% | 43% | -8.28 | no | -9466 |
 
 ## Rule changes
 
-- 2026-12-04: now favoured: Factor: top 10% by closeness to the 52-week high; no longer favoured: Factor: top 10% by 12-month return skipping the last month (momentum); no longer favoured: Factor: top 10% by 6-month return skipping the last month; no longer a warning: Factor: bottom 10% by 12-1 month return (losers)
+- 2026-12-04: no longer favoured: Factor: top 10% by 12-month return skipping the last month (momentum); no longer favoured: Factor: top 10% by 6-month return skipping the last month
 - 2026-12-03: Relative strength line crosses above its 50-day average removed from avoid; now favoured: Factor: top 10% by 12-month return skipping the last month (momentum); now favoured: Factor: top 10% by 6-month return skipping the last month
 - 2026-12-01: no longer a warning: Close above a rising 200-day average, first day; no longer a warning: Factor: bottom 10% by last month's return (short-term reversal)
 - 2026-11-30: Relative strength line crosses above its 50-day average added to avoid; now favoured: Beats the Nifty by 10%+ over 3 months, first day; now a warning: 20-day EMA crosses above the 50-day EMA; now a warning: OBV crosses above its 20-day EMA; now a warning: Close crosses above the 200-day average; now a warning: Close crosses below the 200-day average
 
 ## Daily log, newest first
 
-- **2026-12-04** (run 04 Dec 2026 16:56 IST): Nifty 50 closed at 25,698.9 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 1 for weak markets. Trade plans printed: 39, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 1008 (145 closed, 863 open).
+- **2026-12-04** (run 07 Dec 2026 09:22 IST): Nifty 50 closed at 25,698.9 (above its 200-day average, so the desk used its rising-market rules). 497 stocks loaded from Dhan. Desk signals passing its own back-test: 9 for rising markets, 1 for weak markets. Trade plans printed: 45, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 1014 (145 closed, 869 open).
 - **2026-12-03** (run 03 Dec 2026 16:56 IST): Nifty 50 closed at 25,648.5 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 8 for rising markets, 1 for weak markets. Trade plans printed: 53, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 969 (116 closed, 853 open).
 - **2026-12-02** (run 02 Dec 2026 16:57 IST): Nifty 50 closed at 25,670.0 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 3 for weak markets. Trade plans printed: 55, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 916 (92 closed, 824 open).
 - **2026-12-01** (run 01 Dec 2026 16:56 IST): Nifty 50 closed at 25,893.2 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 3 for weak markets. Trade plans printed: 67, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 861 (67 closed, 794 open).
@@ -377,7 +377,7 @@ Journal: `journal/` in the repo, copied to the project's files as `journal/JOURN
 
 ## Stock-pick factors (monthly portfolios of 30, net of charges)
 
-Back-test 2015-11-09 to 2026-12-04 on 486 stocks; out of sample from 2023-12-05. Charges 0.35% per name replaced. Kept: none. Leaning (watch, not proven): mom12_1, mom_nse, resid_mom, mom_trend.
+Back-test 2015-11-10 to 2026-12-04 on 486 stocks; out of sample from 2023-12-05. Charges 0.35% per name replaced. Kept: none. Leaning (watch, not proven): mom12_1, mom_nse, resid_mom, mom_trend.
 
 | Rule | Verdict | In-sample vs avg stock /month (t) | Out-of-sample vs avg stock (t) | OOS net vs Nifty /month | OOS a year | Nifty a year | OOS worst fall | Turnover |
 |---|---|---|---|---|---|---|---|---|

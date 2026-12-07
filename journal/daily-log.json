@@ -250,12 +250,14 @@
  },
  {
   "asof": "2026-12-04",
-  "run_ist": "04 Dec 2026 16:56",
-  "stocks": 498,
+  "run_ist": "07 Dec 2026 09:22",
+  "stocks": 497,
   "rising": [
    "hi52v",
    "nr7",
+   "volbreak",
    "don55",
+   "macd0",
    "rsnew",
    "qdrop10",
    "qdrop",
@@ -264,20 +266,17 @@
   "weak": [
    "gap"
   ],
-  "plans": 39,
+  "plans": 45,
   "called": 0,
   "lab_keep": [],
   "changes": [
-   "now favoured: Factor: top 10% by closeness to the 52-week high",
    "no longer favoured: Factor: top 10% by 12-month return skipping the last month (momentum)",
-   "no longer favoured: Factor: top 10% by 6-month return skipping the last month",
-   "no longer a warning: Factor: bottom 10% by 12-1 month return (losers)"
+   "no longer favoured: Factor: top 10% by 6-month return skipping the last month"
   ],
-  "summary": "Nifty 50 closed at 25,698.9 (above its 200-day average, so the desk used its rising-market rules). 498 stocks loaded from Dhan. Desk signals passing its own back-test: 7 for rising markets, 1 for weak markets. Trade plans printed: 39, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 1008 (145 closed, 863 open).",
+  "summary": "Nifty 50 closed at 25,698.9 (above its 200-day average, so the desk used its rising-market rules). 497 stocks loaded from Dhan. Desk signals passing its own back-test: 9 for rising markets, 1 for weak markets. Trade plans printed: 45, real calls (every check passed): 0. Indicator lab: 0 kept of 78. All plans so far: 1014 (145 closed, 869 open).",
   "market": "rising",
   "play_use": [
    "hi52_vol",
-   "xs_hi52",
    "rs_hi",
    "roc10_10",
    "rs3m_10",
@@ -285,6 +284,7 @@
   ],
   "play_avoid": [
    "bb_reenter",
+   "xs_mom12_low",
    "xd_sma200",
    "x_sma200",
    "ema20_50",

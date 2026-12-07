@@ -1,61 +1,61 @@
 {
- "asof": "2026-12-04 16:22",
+ "asof": "2026-12-04 23:59",
  "source": "Dhan",
  "futures": {
   "GOLD": {
    "name": "Gold (MCX, Rs/10 g)",
-   "contract": "GOLD-04DEC2026-FUT",
-   "expiry": "2026-12-04",
-   "ltp": 124560.0,
-   "prev": 127773.0,
-   "chg": -0.02515,
-   "oi": 133,
-   "high": 124983,
-   "low": 124506
+   "contract": "GOLD-05FEB2027-FUT",
+   "expiry": "2027-02-05",
+   "ltp": 130447.0,
+   "prev": 130242.0,
+   "chg": 0.00157,
+   "oi": 12480,
+   "high": 130679,
+   "low": 130400
   },
   "SILVER": {
    "name": "Silver (MCX, Rs/kg)",
-   "contract": "SILVER-04DEC2026-FUT",
-   "expiry": "2026-12-04",
-   "ltp": 150270.0,
-   "prev": 159007.0,
-   "chg": -0.05495,
-   "oi": 148,
-   "high": 153379,
-   "low": 149474
+   "contract": "SILVER-05MAR2027-FUT",
+   "expiry": "2027-03-05",
+   "ltp": 161658.0,
+   "prev": 162379.0,
+   "chg": -0.00444,
+   "oi": 16516,
+   "high": 162400,
+   "low": 161658
   },
   "CRUDEOIL": {
    "name": "Crude oil (MCX, Rs/bbl)",
    "contract": "CRUDEOIL-18DEC2026-FUT",
    "expiry": "2026-12-18",
-   "ltp": 7709.0,
-   "prev": 7926.0,
-   "chg": -0.02738,
-   "oi": 6567,
-   "high": 7850,
-   "low": 7684
+   "ltp": 7859.0,
+   "prev": 7718.0,
+   "chg": 0.01827,
+   "oi": 6916,
+   "high": 7861,
+   "low": 7825
   },
   "NATURALGAS": {
    "name": "Natural gas (MCX, Rs/mmBtu)",
    "contract": "NATURALGAS-28DEC2026-FUT",
    "expiry": "2026-12-28",
-   "ltp": 341.8,
-   "prev": 340.8,
-   "chg": 0.00293,
-   "oi": 23248,
-   "high": 346.2,
-   "low": 340.1
+   "ltp": 329.3,
+   "prev": 333.1,
+   "chg": -0.01141,
+   "oi": 21179,
+   "high": 329.4,
+   "low": 328.6
   },
   "COPPER": {
    "name": "Copper (MCX, Rs/kg)",
    "contract": "COPPER-31DEC2026-FUT",
    "expiry": "2026-12-31",
-   "ltp": 1163.65,
-   "prev": 1187.4,
-   "chg": -0.02,
-   "oi": 6605,
-   "high": 1175.05,
-   "low": 1148.55
+   "ltp": 1167.05,
+   "prev": 1179.35,
+   "chg": -0.01043,
+   "oi": 6340,
+   "high": 1169.95,
+   "low": 1166.15
   }
  },
  "news": {},

@@ -237,7 +237,9 @@
   "rising": [
    "hi52v",
    "nr7",
+   "volbreak",
    "don55",
+   "macd0",
    "rsnew",
    "qdrop10",
    "qdrop",
@@ -247,7 +249,8 @@
    "gap"
   ],
   "changes": [
-   "no longer passes in rising markets: Volume breakout above the 20-day high (existing setup)"
+   "now passes in rising markets: Volume breakout above the 20-day high (existing setup)",
+   "now passes in rising markets: MACD crosses above its signal line while above zero"
   ]
  }
 ]
