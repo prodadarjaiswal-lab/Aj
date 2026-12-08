@@ -1,3933 +1,3933 @@
-# Auction and order-flow desk · session 2026-12-07
+# Auction and order-flow desk · session 2026-12-08
 
 Built from Dhan 1-minute bars. **Exact:** VWAP, Initial Balance, TPO profile, single prints, tails. **Derived:** volume profile (bar volume spread across its range). **Estimate:** delta and absorption (from where each bar closed; Dhan has no bid/ask trade tape). These levels are context only: none has passed the back-test yet, so they do not change a verdict.
 
-## 360ONE · close 1227.0
-- Volume profile (derived): POC 1225.0, value 1216 to 1230; high-volume -, low-volume -
-- VWAP 1221.37 (bands 1216.64 to 1226.11); price is 1.19 sd from VWAP, state: above for 56 min
-- Delta (estimate): cumulative -144832, buy share 0.365
-- Yesterday's value 1204 to 1226, POC 1221.0. Open was above value: acceptance above yesterday's value
+## 360ONE · close 1236.9
+- Volume profile (derived): POC 1237.0, value 1232 to 1250; high-volume [1249.0], low-volume -
+- VWAP 1240.83 (bands 1234.4 to 1247.27); price is -0.61 sd from VWAP, state: below for 217 min
+- Delta (estimate): cumulative 30837, buy share 0.525
+- Yesterday's value 1216 to 1230, POC 1225.0. Open was inside value: breakout above yesterday's value
 - 5-day composite: POC 1215.0, value 1202 to 1228
-- TPO: POC 1223.0, value 1214 to 1228; Initial Balance 1212.9 to 1235.0, extension down; single prints -; excess high, poor low
+- TPO: POC 1237.0, value 1232 to 1246; Initial Balance 1221.1 to 1243.4, extension up; single prints -; poor high, excess low
 
-## AADHARHFC · close 418.5
-- Volume profile (derived): POC 417.75, value 415.5 to 419.0; high-volume -, low-volume [416.25]
-- VWAP 416.86 (bands 415.43 to 418.29); price is 1.15 sd from VWAP, state: above for 162 min
-- Delta (estimate): cumulative -20432, buy share 0.434
-- Yesterday's value 419.0 to 420.5, POC 420.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 430.25, value 420.0 to 431.5
-- TPO: POC 417.25, value 415.0 to 418.5; Initial Balance 416.25 to 420.3, extension down; single prints -; excess high, excess low
+## AADHARHFC · close 423.8
+- Volume profile (derived): POC 419.25, value 417.0 to 423.5; high-volume [423.75], low-volume [418.25, 422.25]
+- VWAP 421.19 (bands 418.68 to 423.7); price is 1.04 sd from VWAP, state: above for 318 min
+- Delta (estimate): cumulative 15923, buy share 0.55
+- Yesterday's value 415.5 to 419.0, POC 417.75. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 419.25, value 417.0 to 425.5
+- TPO: POC 419.25, value 417.0 to 421.5; Initial Balance 416.35 to 421.65, extension up; single prints [[422.0, 423.0]]; excess high, poor low
 
-## AARTIIND · close 447.8
-- Volume profile (derived): POC 447.75, value 443.5 to 448.0; high-volume [444.25], low-volume -
-- VWAP 446.3 (bands 444.62 to 447.99); price is 0.89 sd from VWAP, state: above for 61 min
-- Delta (estimate): cumulative -69610, buy share 0.406
-- Yesterday's value 448.5 to 451.0, POC 450.75. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 444.75, value 439.5 to 457.0
-- TPO: POC 447.25, value 444.0 to 448.5; Initial Balance 446.5 to 451.65, extension down; single prints -; excess high, poor low
+## AARTIIND · close 453.9
+- Volume profile (derived): POC 448.25, value 447.0 to 456.5; high-volume [454.25, 458.25], low-volume [447.25, 449.75, 452.75]
+- VWAP 452.7 (bands 448.82 to 456.59); price is 0.31 sd from VWAP, state: above for 257 min
+- Delta (estimate): cumulative 186699, buy share 0.614
+- Yesterday's value 443.5 to 448.0, POC 447.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 447.75, value 443.5 to 459.0
+- TPO: POC 453.75, value 448.5 to 457.0; Initial Balance 447.05 to 453.65, extension both; single prints -; poor high, excess low
 
-## AAVAS · close 1066.3
-- Volume profile (derived): POC 1067.0, value 1062 to 1072; high-volume -, low-volume -
-- VWAP 1068.06 (bands 1064.87 to 1071.25); price is -0.55 sd from VWAP, state: lost for 10 min
-- Delta (estimate): cumulative -6016, buy share 0.461
-- Yesterday's value 1062 to 1072, POC 1067.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1075.0, value 1062 to 1096
-- TPO: POC 1067.0, value 1062 to 1072; Initial Balance 1063.1 to 1079.0, extension down; single prints -; excess high, poor low
+## AAVAS · close 1048.5
+- Volume profile (derived): POC 1063.0, value 1058 to 1068; high-volume -, low-volume -
+- VWAP 1059.59 (bands 1053.92 to 1065.26); price is -1.96 sd from VWAP, state: below for 68 min
+- Delta (estimate): cumulative -93201, buy share 0.276
+- Yesterday's value 1062 to 1072, POC 1067.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1063.0, value 1058 to 1080
+- TPO: POC 1063.0, value 1058 to 1068; Initial Balance 1060.3 to 1072.7, extension down; single prints [[1050, 1060]]; excess high, poor low
 
-## ABB · close 7405.0
-- Volume profile (derived): POC 7395.0, value 7370 to 7420; high-volume -, low-volume -
-- VWAP 7390.11 (bands 7377.32 to 7402.91); price is 1.16 sd from VWAP, state: reclaimed for 26 min
-- Delta (estimate): cumulative 31454, buy share 0.616
-- Yesterday's value 7380 to 7470, POC 7445.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 7425.0, value 7340 to 7490
-- TPO: POC 7385.0, value 7360 to 7410; Initial Balance 7362.0 to 7438.0, extension down; single prints -; excess high, poor low
+## ABB · close 7495.0
+- Volume profile (derived): POC 7475.0, value 7450 to 7500; high-volume -, low-volume -
+- VWAP 7476.61 (bands 7451.63 to 7501.6); price is 0.74 sd from VWAP, state: reclaimed for 16 min
+- Delta (estimate): cumulative 11286, buy share 0.537
+- Yesterday's value 7370 to 7420, POC 7395.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 7425.0, value 7380 to 7490
+- TPO: POC 7475.0, value 7430 to 7500; Initial Balance 7416.5 to 7473.0, extension up; single prints -; excess high, poor low
 
-## ABBOTINDIA · close 27580.0
-- Volume profile (derived): POC 27575.0, value 27550 to 27800; high-volume -, low-volume -
-- VWAP 27683.36 (bands 27568.55 to 27798.17); price is -0.9 sd from VWAP, state: below for 345 min
-- Delta (estimate): cumulative -818, buy share 0.394
-- Yesterday's value 27650 to 28100, POC 27775.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 27675.0, value 27450 to 28200
-- TPO: POC 27625.0, value 27500 to 27750; Initial Balance 27720.0 to 27990.0, extension down; single prints -; excess high, poor low
+## ABBOTINDIA · close 27650.0
+- Volume profile (derived): POC 27925.0, value 27600 to 27950; high-volume [27575.0], low-volume -
+- VWAP 27727.09 (bands 27600.75 to 27853.42); price is -0.61 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -222, buy share 0.477
+- Yesterday's value 27550 to 27800, POC 27575.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 27675.0, value 27550 to 28200
+- TPO: POC 27625.0, value 27500 to 27750; Initial Balance 27515.0 to 27790.0, extension both; single prints -; poor high, poor low
 
-## ABCAPITAL · close 412.4
-- Volume profile (derived): POC 409.75, value 408.5 to 415.0; high-volume [411.75, 414.25], low-volume [412.75]
-- VWAP 411.97 (bands 409.55 to 414.39); price is 0.18 sd from VWAP, state: reclaimed for 8 min
-- Delta (estimate): cumulative -288244, buy share 0.448
-- Yesterday's value 411.5 to 422.0, POC 419.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 414.25, value 411.0 to 420.5
-- TPO: POC 410.25, value 408.0 to 414.5; Initial Balance 412.1 to 420.0, extension down; single prints -; excess high, poor low
+## ABCAPITAL · close 414.0
+- Volume profile (derived): POC 416.75, value 414.5 to 419.0; high-volume -, low-volume [414.75]
+- VWAP 416.16 (bands 414.36 to 417.97); price is -1.2 sd from VWAP, state: below for 263 min
+- Delta (estimate): cumulative -230744, buy share 0.435
+- Yesterday's value 408.5 to 415.0, POC 409.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 414.25, value 411.0 to 419.5
+- TPO: POC 416.25, value 413.0 to 417.5; Initial Balance 412.5 to 419.75, extension down; single prints -; excess high, poor low
 
-## ABDL · close 855.1
-- Volume profile (derived): POC 861.5, value 857 to 872; high-volume [868.5], low-volume -
-- VWAP 867.21 (bands 861.04 to 873.38); price is -1.96 sd from VWAP, state: below for 307 min
-- Delta (estimate): cumulative -53478, buy share 0.427
-- Yesterday's value 876 to 915, POC 896.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 872.5, value 852 to 889
-- TPO: POC 870.5, value 858 to 873; Initial Balance 865.0 to 885.85, extension down; single prints -; excess high, excess low
+## ABDL · close 864.0
+- Volume profile (derived): POC 876.5, value 864 to 879; high-volume [863.5], low-volume -
+- VWAP 871.2 (bands 865.56 to 876.83); price is -1.28 sd from VWAP, state: below for 251 min
+- Delta (estimate): cumulative -35260, buy share 0.433; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 857 to 872, POC 861.5. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 895.5, value 871 to 910
+- TPO: POC 872.5, value 864 to 877; Initial Balance 855.2 to 879.75, extension up; single prints -; excess high, excess low
 
-## ABREL · close 1251.2
-- Volume profile (derived): POC 1261.0, value 1252 to 1270; high-volume -, low-volume -
-- VWAP 1267.43 (bands 1258.04 to 1276.81); price is -1.73 sd from VWAP, state: below for 334 min
-- Delta (estimate): cumulative 531, buy share 0.502; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 1286 to 1320, POC 1299.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1299.0, value 1286 to 1328
-- TPO: POC 1263.0, value 1254 to 1272; Initial Balance 1262.6 to 1290.4, extension down; single prints -; poor high, excess low
+## ABREL · close 1257.0
+- Volume profile (derived): POC 1259.0, value 1250 to 1284; high-volume [1277.0, 1287.0], low-volume [1265.0, 1267.0]
+- VWAP 1270.94 (bands 1257.83 to 1284.06); price is -1.06 sd from VWAP, state: below for 268 min
+- Delta (estimate): cumulative -31632, buy share 0.378
+- Yesterday's value 1252 to 1270, POC 1261.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1259.0, value 1254 to 1308
+- TPO: POC 1259.0, value 1250 to 1280; Initial Balance 1253.6 to 1295.7, extension down; single prints -; excess high, poor low
 
-## ABSLAMC · close 895.3
-- Volume profile (derived): POC 898.5, value 896 to 903; high-volume [901.5], low-volume -
-- VWAP 901.01 (bands 896.87 to 905.15); price is -1.38 sd from VWAP, state: below for 369 min
-- Delta (estimate): cumulative -12418, buy share 0.396
-- Yesterday's value 895 to 908, POC 905.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 905.5, value 897 to 926
-- TPO: POC 901.5, value 897 to 908; Initial Balance 901.05 to 918.95, extension down; single prints -; excess high, poor low
+## ABSLAMC · close 877.0
+- Volume profile (derived): POC 876.5, value 875 to 889; high-volume [884.5, 895.5], low-volume [882.5, 888.5]
+- VWAP 884.15 (bands 875.8 to 892.49); price is -0.86 sd from VWAP, state: below for 358 min
+- Delta (estimate): cumulative -5137, buy share 0.477; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 896 to 903, POC 898.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 905.5, value 895 to 922
+- TPO: POC 895.5, value 881 to 904; Initial Balance 893.6 to 904.55, extension down; single prints [[886, 890]]; excess high, poor low
 
-## ACC · close 1188.0
-- Volume profile (derived): POC 1185.0, value 1184 to 1190; high-volume -, low-volume -
-- VWAP 1187.05 (bands 1184.79 to 1189.3); price is 0.42 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 8565, buy share 0.552
-- Yesterday's value 1182 to 1196, POC 1191.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1187.0, value 1182 to 1236
-- TPO: POC 1187.0, value 1182 to 1192; Initial Balance 1186.1 to 1197.2, extension down; single prints -; excess high, poor low
+## ACC · close 1200.0
+- Volume profile (derived): POC 1201.0, value 1196 to 1206; high-volume -, low-volume -
+- VWAP 1201.77 (bands 1199.19 to 1204.36); price is -0.69 sd from VWAP, state: below for 165 min
+- Delta (estimate): cumulative 12157, buy share 0.548
+- Yesterday's value 1184 to 1190, POC 1185.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1201.0, value 1184 to 1210
+- TPO: POC 1201.0, value 1196 to 1206; Initial Balance 1190.0 to 1206.9, extension up; single prints -; poor high, excess low
 
-## ACE · close 1340.0
-- Volume profile (derived): POC 1355.0, value 1342 to 1360; high-volume [1347.0], low-volume -
-- VWAP 1348.97 (bands 1342.22 to 1355.73); price is -1.33 sd from VWAP, state: below for 53 min
-- Delta (estimate): cumulative -6898, buy share 0.488
-- Yesterday's value 1314 to 1324, POC 1319.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1357.0, value 1328 to 1362
-- TPO: POC 1345.0, value 1336 to 1354; Initial Balance 1327.3 to 1361.0, extension none; single prints -; poor high, excess low
+## ACE · close 1331.0
+- Volume profile (derived): POC 1333.0, value 1324 to 1334; high-volume -, low-volume -
+- VWAP 1329.92 (bands 1325.89 to 1333.95); price is 0.27 sd from VWAP, state: above for 54 min
+- Delta (estimate): cumulative -9682, buy share 0.471
+- Yesterday's value 1342 to 1360, POC 1355.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1321.0, value 1320 to 1350
+- TPO: POC 1331.0, value 1322 to 1336; Initial Balance 1328.1 to 1344.5, extension down; single prints -; excess high, poor low
 
-## ACMESOLAR · close 402.0
-- Volume profile (derived): POC 402.25, value 400.0 to 402.5; high-volume -, low-volume -
-- VWAP 401.83 (bands 400.39 to 403.27); price is 0.12 sd from VWAP, state: above for 61 min
-- Delta (estimate): cumulative -28137, buy share 0.471
-- Yesterday's value 403.0 to 406.5, POC 404.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 404.25, value 399.0 to 425.5
-- TPO: POC 402.25, value 400.0 to 403.5; Initial Balance 400.0 to 407.3, extension down; single prints -; excess high, poor low
+## ACMESOLAR · close 403.0
+- Volume profile (derived): POC 403.25, value 402.0 to 404.5; high-volume -, low-volume -
+- VWAP 403.2 (bands 402.37 to 404.02); price is -0.24 sd from VWAP, state: below for 40 min
+- Delta (estimate): cumulative 9259, buy share 0.513
+- Yesterday's value 400.0 to 402.5, POC 402.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 402.25, value 400.0 to 413.5
+- TPO: POC 403.25, value 402.0 to 404.5; Initial Balance 402.0 to 407.7, extension down; single prints -; excess high, poor low
 
-## ACUTAAS · close 4324.0
-- Volume profile (derived): POC 4327.5, value 4245 to 4360; high-volume [4232.5], low-volume [4297.5]
-- VWAP 4284.35 (bands 4241.67 to 4327.04); price is 0.93 sd from VWAP, state: above for 198 min
-- Delta (estimate): cumulative -13322, buy share 0.492
-- Yesterday's value 4155 to 4230, POC 4167.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 4187.5, value 4135 to 4330
-- TPO: POC 4247.5, value 4215 to 4330; Initial Balance 4208.5 to 4293.4, extension up; single prints -; poor high, poor low
+## ACUTAAS · close 4303.0
+- Volume profile (derived): POC 4292.5, value 4280 to 4335; high-volume [4322.5, 4337.5], low-volume -
+- VWAP 4311.94 (bands 4288.04 to 4335.84); price is -0.37 sd from VWAP, state: below for 248 min
+- Delta (estimate): cumulative -21271, buy share 0.466
+- Yesterday's value 4245 to 4360, POC 4327.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 4187.5, value 4165 to 4330
+- TPO: POC 4292.5, value 4280 to 4335; Initial Balance 4292.8 to 4359.0, extension both; single prints -; excess high, poor low
 
-## ADANIENSOL · close 1337.6
-- Volume profile (derived): POC 1339.0, value 1330 to 1352; high-volume -, low-volume [1347.0]
-- VWAP 1342.56 (bands 1333.62 to 1351.51); price is -0.55 sd from VWAP, state: below for 209 min
-- Delta (estimate): cumulative 3917, buy share 0.502
-- Yesterday's value 1346 to 1356, POC 1351.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1351.0, value 1306 to 1364
-- TPO: POC 1345.0, value 1336 to 1358; Initial Balance 1338.6 to 1364.8, extension down; single prints -; excess high, poor low
+## ADANIENSOL · close 1337.3
+- Volume profile (derived): POC 1339.0, value 1330 to 1348; high-volume -, low-volume -
+- VWAP 1339.92 (bands 1332.18 to 1347.66); price is -0.34 sd from VWAP, state: lost for 29 min
+- Delta (estimate): cumulative -17023, buy share 0.494
+- Yesterday's value 1330 to 1352, POC 1339.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1351.0, value 1338 to 1360
+- TPO: POC 1337.0, value 1332 to 1350; Initial Balance 1335.0 to 1359.8, extension down; single prints -; excess high, excess low
 
-## ADANIENT · close 2613.9
-- Volume profile (derived): POC 2612.5, value 2600 to 2625; high-volume -, low-volume -
-- VWAP 2609.16 (bands 2601.33 to 2616.99); price is 0.61 sd from VWAP, state: reclaimed for 24 min
-- Delta (estimate): cumulative 61684, buy share 0.538
-- Yesterday's value 2610 to 2645, POC 2622.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2627.5, value 2595 to 2640
-- TPO: POC 2612.5, value 2600 to 2625; Initial Balance 2593.7 to 2626.0, extension down; single prints -; poor high, poor low
+## ADANIENT · close 2558.0
+- Volume profile (derived): POC 2562.5, value 2560 to 2595; high-volume [2587.5], low-volume -
+- VWAP 2575.81 (bands 2560.12 to 2591.51); price is -1.13 sd from VWAP, state: below for 301 min
+- Delta (estimate): cumulative -134502, buy share 0.47
+- Yesterday's value 2600 to 2625, POC 2612.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 2612.5, value 2570 to 2625
+- TPO: POC 2567.5, value 2545 to 2580; Initial Balance 2578.9 to 2630.4, extension down; single prints -; excess high, poor low
 
-## ADANIGREEN · close 1206.8
-- Volume profile (derived): POC 1203.0, value 1194 to 1212; high-volume -, low-volume -
-- VWAP 1202.19 (bands 1195.93 to 1208.44); price is 0.74 sd from VWAP, state: reclaimed for 8 min
-- Delta (estimate): cumulative 83333, buy share 0.519
-- Yesterday's value 1194 to 1216, POC 1199.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1209.0, value 1200 to 1226
-- TPO: POC 1203.0, value 1194 to 1212; Initial Balance 1195.9 to 1218.3, extension down; single prints -; excess high, poor low
+## ADANIGREEN · close 1210.0
+- Volume profile (derived): POC 1205.0, value 1200 to 1214; high-volume -, low-volume -
+- VWAP 1205.89 (bands 1199.79 to 1211.98); price is 0.67 sd from VWAP, state: reclaimed for 5 min
+- Delta (estimate): cumulative 51717, buy share 0.515
+- Yesterday's value 1194 to 1212, POC 1203.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1221.0, value 1200 to 1230
+- TPO: POC 1205.0, value 1200 to 1214; Initial Balance 1202.6 to 1218.4, extension down; single prints -; excess high, excess low
 
-## ADANIPORTS · close 1909.0
-- Volume profile (derived): POC 1911.0, value 1906 to 1920; high-volume -, low-volume -
-- VWAP 1914.05 (bands 1908.38 to 1919.72); price is -0.89 sd from VWAP, state: below for 284 min
-- Delta (estimate): cumulative 134940, buy share 0.548
-- Yesterday's value 1908 to 1918, POC 1909.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1911.0, value 1870 to 1932
-- TPO: POC 1911.0, value 1906 to 1920; Initial Balance 1911.0 to 1934.6, extension down; single prints -; excess high, poor low
+## ADANIPORTS · close 1901.0
+- Volume profile (derived): POC 1899.0, value 1894 to 1916; high-volume [1919.0], low-volume [1909.0]
+- VWAP 1907.42 (bands 1896.7 to 1918.15); price is -0.6 sd from VWAP, state: below for 293 min
+- Delta (estimate): cumulative -224223, buy share 0.438
+- Yesterday's value 1906 to 1920, POC 1911.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1911.0, value 1898 to 1916
+- TPO: POC 1899.0, value 1894 to 1920; Initial Balance 1912.6 to 1940.0, extension down; single prints -; excess high, poor low
 
-## ADANIPOWER · close 196.8
-- Volume profile (derived): POC 197.12, value 196.0 to 197.75; high-volume -, low-volume -
-- VWAP 197.24 (bands 196.51 to 197.96); price is -0.6 sd from VWAP, state: lost for 15 min
-- Delta (estimate): cumulative 1139520, buy share 0.568
-- Yesterday's value 196.25 to 199.5, POC 196.38. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 200.38, value 196.25 to 201.5
-- TPO: POC 197.12, value 196.0 to 198.25; Initial Balance 196.03 to 197.99, extension up; single prints -; poor high, poor low
+## ADANIPOWER · close 186.6
+- Volume profile (derived): POC 185.12, value 182.5 to 187.75; high-volume [183.12], low-volume -
+- VWAP 185.61 (bands 183.47 to 187.74); price is 0.46 sd from VWAP, state: reclaimed for 5 min
+- Delta (estimate): cumulative 229584469, buy share 0.638
+- Yesterday's value 196.0 to 197.75, POC 197.12. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 185.12, value 181.5 to 187.75
+- TPO: POC 185.12, value 182.5 to 188.25; Initial Balance 180.2 to 193.9, extension none; single prints -; excess high, excess low
 
-## AEGISLOG · close 1407.3
-- Volume profile (derived): POC 1411.0, value 1406 to 1420; high-volume -, low-volume -
-- VWAP 1415.36 (bands 1408.87 to 1421.85); price is -1.24 sd from VWAP, state: below for 256 min
-- Delta (estimate): cumulative 55208, buy share 0.546; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 1394 to 1404, POC 1399.0. Open was above value: acceptance above yesterday's value
+## AEGISLOG · close 1406.0
+- Volume profile (derived): POC 1405.0, value 1400 to 1414; high-volume -, low-volume -
+- VWAP 1408.74 (bands 1404.17 to 1413.31); price is -0.6 sd from VWAP, state: below for 363 min
+- Delta (estimate): cumulative 33318, buy share 0.543; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1406 to 1420, POC 1411.0. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 1351.0, value 1326 to 1400
-- TPO: POC 1413.0, value 1404 to 1422; Initial Balance 1397.0 to 1435.4, extension none; single prints -; excess high, excess low
+- TPO: POC 1407.0, value 1402 to 1416; Initial Balance 1410.0 to 1428.0, extension down; single prints -; excess high, excess low
 
-## AEGISVOPAK · close 306.7
-- Volume profile (derived): POC 307.25, value 305.0 to 313.5; high-volume [309.25, 313.25], low-volume -
-- VWAP 309.85 (bands 306.33 to 313.38); price is -0.89 sd from VWAP, state: below for 356 min
-- Delta (estimate): cumulative 93491, buy share 0.532
-- Yesterday's value 296.0 to 302.5, POC 300.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 303.25, value 298.0 to 308.5
-- TPO: POC 306.75, value 304.5 to 310.0; Initial Balance 301.3 to 317.9, extension none; single prints -; excess high, excess low
+## AEGISVOPAK · close 307.5
+- Volume profile (derived): POC 305.25, value 304.0 to 311.5; high-volume [307.75, 311.75], low-volume [310.25]
+- VWAP 308.0 (bands 305.07 to 310.92); price is -0.17 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 85111, buy share 0.566; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 305.0 to 313.5, POC 307.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 303.25, value 300.0 to 309.5
+- TPO: POC 305.75, value 303.5 to 310.0; Initial Balance 307.5 to 315.5, extension down; single prints -; excess high, poor low
 
-## AETHER · close 1875.0
-- Volume profile (derived): POC 1875.0, value 1854 to 1888; high-volume [1865.0], low-volume -
-- VWAP 1880.15 (bands 1860.51 to 1899.79); price is -0.26 sd from VWAP, state: lost for 13 min
-- Delta (estimate): cumulative -126611, buy share 0.405
-- Yesterday's value 1864 to 1930, POC 1877.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1919.0, value 1874 to 1944
-- TPO: POC 1869.0, value 1852 to 1882; Initial Balance 1848.0 to 1942.5, extension none; single prints -; excess high, poor low
+## AETHER · close 1973.0
+- Volume profile (derived): POC 1973.0, value 1956 to 1982; high-volume [1949.0], low-volume -
+- VWAP 1955.46 (bands 1928.18 to 1982.74); price is 0.64 sd from VWAP, state: above for 373 min
+- Delta (estimate): cumulative 83058, buy share 0.565
+- Yesterday's value 1854 to 1888, POC 1875.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1919.0, value 1870 to 1944
+- TPO: POC 1969.0, value 1928 to 1986; Initial Balance 1860.1 to 1938.0, extension up; single prints [[1896, 1922], [1940, 1954]]; excess high, excess low
 
-## AFCONS · close 218.48
-- Volume profile (derived): POC 220.62, value 218.0 to 222.25; high-volume [217.88], low-volume [219.38]
-- VWAP 219.7 (bands 218.25 to 221.15); price is -0.84 sd from VWAP, state: below for 360 min
-- Delta (estimate): cumulative 21154, buy share 0.514
-- Yesterday's value 218.5 to 223.25, POC 221.12. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 244.62, value 233.0 to 249.75
-- TPO: POC 220.12, value 218.5 to 221.25; Initial Balance 219.5 to 222.64, extension down; single prints -; excess high, poor low
+## AFCONS · close 227.29
+- Volume profile (derived): POC 231.12, value 229.0 to 234.75; high-volume [229.12, 230.12, 233.12, 234.38], low-volume -
+- VWAP 232.19 (bands 229.89 to 234.48); price is -2.13 sd from VWAP, state: below for 110 min
+- Delta (estimate): cumulative 353373, buy share 0.514; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 218.0 to 222.25, POC 220.62. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 234.62, value 229.0 to 236.75
+- TPO: POC 230.12, value 228.5 to 234.75; Initial Balance 222.0 to 237.23, extension none; single prints -; excess high, excess low
 
-## AFFLE · close 1630.4
-- Volume profile (derived): POC 1627.0, value 1622 to 1648; high-volume [1633.0, 1645.0], low-volume -
-- VWAP 1630.39 (bands 1621.22 to 1639.55); price is 0.0 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 1058, buy share 0.506
-- Yesterday's value 1590 to 1620, POC 1615.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1615.0, value 1610 to 1644
-- TPO: POC 1627.0, value 1614 to 1636; Initial Balance 1607.0 to 1637.0, extension up; single prints -; poor high, excess low
+## AFFLE · close 1596.0
+- Volume profile (derived): POC 1611.0, value 1602 to 1616; high-volume -, low-volume -
+- VWAP 1608.84 (bands 1603.41 to 1614.28); price is -2.36 sd from VWAP, state: below for 31 min
+- Delta (estimate): cumulative -16718, buy share 0.43
+- Yesterday's value 1622 to 1648, POC 1627.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1615.0, value 1598 to 1632
+- TPO: POC 1613.0, value 1604 to 1618; Initial Balance 1600.3 to 1632.3, extension down; single prints -; excess high, excess low
 
-## AIAENG · close 3159.0
-- Volume profile (derived): POC 3172.5, value 3160 to 3175; high-volume -, low-volume -
-- VWAP 3171.09 (bands 3168.1 to 3174.07); price is -4.05 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative -17857, buy share 0.468
-- Yesterday's value 3195 to 3220, POC 3197.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 3172.5, value 3160 to 3265
-- TPO: POC 3172.5, value 3160 to 3185; Initial Balance 3160.3 to 3199.0, extension down; single prints -; poor high, poor low
+## AIAENG · close 3200.0
+- Volume profile (derived): POC 3217.5, value 3195 to 3230; high-volume -, low-volume -
+- VWAP 3215.84 (bands 3205.09 to 3226.59); price is -1.47 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -13965, buy share 0.403
+- Yesterday's value 3160 to 3175, POC 3172.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 3172.5, value 3160 to 3225
+- TPO: POC 3232.5, value 3200 to 3235; Initial Balance 3162.0 to 3227.8, extension up; single prints -; poor high, excess low
 
-## AIIL · close 565.8
-- Volume profile (derived): POC 564.5, value 560 to 569; high-volume -, low-volume -
-- VWAP 564.05 (bands 560.6 to 567.49); price is 0.51 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 3478, buy share 0.518
-- Yesterday's value 549 to 560, POC 557.5. Open was inside value: breakout above yesterday's value
+## AIIL · close 558.75
+- Volume profile (derived): POC 559.5, value 557 to 562; high-volume -, low-volume -
+- VWAP 560.11 (bands 558.51 to 561.72); price is -0.85 sd from VWAP, state: below for 84 min
+- Delta (estimate): cumulative 2, buy share 0.5
+- Yesterday's value 560 to 569, POC 564.5. Open was inside value: breakdown below yesterday's value
 - 5-day composite: POC 545.5, value 545 to 562
-- TPO: POC 563.5, value 559 to 568; Initial Balance 550.0 to 566.2, extension up; single prints -; excess high, excess low
+- TPO: POC 560.5, value 558 to 563; Initial Balance 558.55 to 565.95, extension down; single prints -; excess high, poor low
 
-## AJANTPHARM · close 3288.0
-- Volume profile (derived): POC 3292.5, value 3290 to 3305; high-volume -, low-volume -
-- VWAP 3295.82 (bands 3290.57 to 3301.07); price is -1.49 sd from VWAP, state: below for 58 min
-- Delta (estimate): cumulative -8951, buy share 0.413
-- Yesterday's value 3290 to 3355, POC 3312.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 3347.5, value 3295 to 3360
-- TPO: POC 3297.5, value 3285 to 3310; Initial Balance 3290.0 to 3325.0, extension down; single prints -; excess high, poor low
+## AJANTPHARM · close 3264.5
+- Volume profile (derived): POC 3262.5, value 3250 to 3265; high-volume -, low-volume -
+- VWAP 3259.21 (bands 3252.2 to 3266.22); price is 0.75 sd from VWAP, state: reclaimed for 30 min
+- Delta (estimate): cumulative 768, buy share 0.502
+- Yesterday's value 3290 to 3305, POC 3292.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 3262.5, value 3240 to 3325
+- TPO: POC 3262.5, value 3250 to 3275; Initial Balance 3258.2 to 3307.0, extension down; single prints -; excess high, poor low
 
-## ALKEM · close 5080.0
-- Volume profile (derived): POC 5095.0, value 5080 to 5100; high-volume -, low-volume -
-- VWAP 5097.08 (bands 5084.68 to 5109.49); price is -1.38 sd from VWAP, state: below for 358 min
-- Delta (estimate): cumulative -12678, buy share 0.428
-- Yesterday's value 5110 to 5160, POC 5135.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 5145.0, value 5080 to 5190
-- TPO: POC 5095.0, value 5080 to 5120; Initial Balance 5100.0 to 5152.0, extension down; single prints -; excess high, poor low
+## ALKEM · close 5135.0
+- Volume profile (derived): POC 5135.0, value 5130 to 5180; high-volume -, low-volume -
+- VWAP 5143.5 (bands 5124.53 to 5162.46); price is -0.45 sd from VWAP, state: below for 58 min
+- Delta (estimate): cumulative 9118, buy share 0.557
+- Yesterday's value 5080 to 5100, POC 5095.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 5145.0, value 5080 to 5150
+- TPO: POC 5145.0, value 5120 to 5170; Initial Balance 5080.5 to 5185.0, extension none; single prints -; poor high, excess low
 
-## AMBER · close 6842.0
-- Volume profile (derived): POC 6845.0, value 6800 to 6890; high-volume [6725.0], low-volume -
-- VWAP 6807.75 (bands 6757.98 to 6857.53); price is 0.69 sd from VWAP, state: above for 306 min
-- Delta (estimate): cumulative 9026, buy share 0.525
-- Yesterday's value 6700 to 6770, POC 6725.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 6725.0, value 6720 to 6850
-- TPO: POC 6825.0, value 6760 to 6890; Initial Balance 6690.0 to 6779.5, extension up; single prints -; poor high, poor low
+## AMBER · close 7110.0
+- Volume profile (derived): POC 7115.0, value 6990 to 7160; high-volume [7005.0], low-volume [7035.0, 7065.0]
+- VWAP 7051.16 (bands 6956.28 to 7146.03); price is 0.62 sd from VWAP, state: above for 251 min
+- Delta (estimate): cumulative 42686, buy share 0.553
+- Yesterday's value 6800 to 6890, POC 6845.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 6725.0, value 6680 to 6970
+- TPO: POC 7115.0, value 6890 to 7160; Initial Balance 6820.0 to 6919.0, extension both; single prints [[6940, 6980]]; poor high, poor low
 
-## AMBUJACEM · close 365.0
-- Volume profile (derived): POC 366.25, value 365.0 to 366.5; high-volume -, low-volume -
-- VWAP 365.94 (bands 365.45 to 366.42); price is -1.94 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 77678, buy share 0.529; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 365.0 to 371.0, POC 366.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 366.25, value 365.0 to 378.5
-- TPO: POC 365.75, value 364.5 to 367.0; Initial Balance 364.1 to 367.9, extension none; single prints -; poor high, poor low
+## AMBUJACEM · close 371.55
+- Volume profile (derived): POC 373.25, value 370.0 to 374.5; high-volume [370.75], low-volume -
+- VWAP 371.78 (bands 370.05 to 373.51); price is -0.13 sd from VWAP, state: lost for 21 min
+- Delta (estimate): cumulative 193824, buy share 0.539
+- Yesterday's value 365.0 to 366.5, POC 366.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 373.25, value 365.0 to 374.5
+- TPO: POC 371.25, value 370.0 to 373.5; Initial Balance 366.0 to 374.35, extension up; single prints -; excess high, excess low
 
-## ANANDRATHI · close 2424.1
-- Volume profile (derived): POC 2427.5, value 2425 to 2440; high-volume -, low-volume -
-- VWAP 2430.6 (bands 2427.51 to 2433.69); price is -2.1 sd from VWAP, state: lost for 28 min
-- Delta (estimate): cumulative -9929, buy share 0.479
-- Yesterday's value 2425 to 2440, POC 2427.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 2427.5, value 2415 to 2450
-- TPO: POC 2432.5, value 2420 to 2435; Initial Balance 2425.0 to 2440.0, extension down; single prints -; poor high, poor low
+## ANANDRATHI · close 2449.0
+- Volume profile (derived): POC 2442.5, value 2440 to 2445; high-volume -, low-volume -
+- VWAP 2443.31 (bands 2440.28 to 2446.33); price is 1.88 sd from VWAP, state: above for 188 min
+- Delta (estimate): cumulative 60157, buy share 0.629
+- Yesterday's value 2425 to 2440, POC 2427.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 2427.5, value 2415 to 2440
+- TPO: POC 2442.5, value 2440 to 2455; Initial Balance 2430.8 to 2443.4, extension up; single prints -; poor high, poor low
 
-## ANANTRAJ · close 456.0
-- Volume profile (derived): POC 455.75, value 452.5 to 465.0; high-volume [446.75, 453.75, 461.25, 463.25], low-volume -
-- VWAP 455.66 (bands 449.84 to 461.47); price is 0.06 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 124837, buy share 0.541
-- Yesterday's value 443.0 to 446.5, POC 445.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 452.25, value 446.0 to 457.5
-- TPO: POC 446.25, value 445.0 to 457.5; Initial Balance 445.1 to 449.55, extension both; single prints [[450.0, 452.0]]; excess high, poor low
+## ANANTRAJ · close 451.5
+- Volume profile (derived): POC 452.25, value 451.0 to 457.5; high-volume [454.25], low-volume -
+- VWAP 455.03 (bands 451.54 to 458.53); price is -1.01 sd from VWAP, state: below for 367 min
+- Delta (estimate): cumulative 14855, buy share 0.506
+- Yesterday's value 452.5 to 465.0, POC 455.75. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 452.25, value 445.0 to 456.5
+- TPO: POC 452.25, value 451.0 to 456.5; Initial Balance 454.6 to 463.2, extension down; single prints -; excess high, poor low
 
-## ANGELONE · close 384.5
-- Volume profile (derived): POC 383.25, value 378.0 to 384.5; high-volume [378.25, 379.75], low-volume -
-- VWAP 382.08 (bands 378.21 to 385.96); price is 0.62 sd from VWAP, state: above for 72 min
-- Delta (estimate): cumulative 207096, buy share 0.512
-- Yesterday's value 387.0 to 391.5, POC 390.25. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 385.25, value 382.0 to 390.5
-- TPO: POC 379.75, value 376.5 to 385.0; Initial Balance 379.1 to 396.3, extension down; single prints -; excess high, excess low
+## ANGELONE · close 389.0
+- Volume profile (derived): POC 387.25, value 384.0 to 388.5; high-volume [385.25], low-volume -
+- VWAP 386.45 (bands 384.37 to 388.53); price is 1.23 sd from VWAP, state: above for 171 min
+- Delta (estimate): cumulative 12914, buy share 0.501
+- Yesterday's value 378.0 to 384.5, POC 383.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 390.25, value 381.0 to 390.5
+- TPO: POC 387.25, value 383.0 to 388.5; Initial Balance 381.55 to 386.2, extension up; single prints -; excess high, poor low
 
-## ANTHEM · close 1103.7
-- Volume profile (derived): POC 1091.0, value 1086 to 1108; high-volume [1101.0], low-volume -
-- VWAP 1089.06 (bands 1075.85 to 1102.27); price is 1.11 sd from VWAP, state: above for 148 min
-- Delta (estimate): cumulative 63330, buy share 0.523
-- Yesterday's value 1034 to 1048, POC 1043.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1039.0, value 998 to 1084
-- TPO: POC 1089.0, value 1076 to 1110; Initial Balance 1035.7 to 1084.0, extension up; single prints [[1072, 1076]]; poor high, excess low
+## ANTHEM · close 1017.0
+- Volume profile (derived): POC 1019.0, value 1006 to 1036; high-volume [1011.0, 1039.0], low-volume -
+- VWAP 1025.6 (bands 1015.37 to 1035.82); price is -0.84 sd from VWAP, state: below for 109 min
+- Delta (estimate): cumulative -402857, buy share 0.476
+- Yesterday's value 1086 to 1108, POC 1091.0. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 1021.0, value 1008 to 1042
+- TPO: POC 1039.0, value 1014 to 1044; Initial Balance 1006.1 to 1085.0, extension down; single prints -; excess high, excess low
 
-## ANURAS · close 1392.0
-- Volume profile (derived): POC 1391.0, value 1386 to 1396; high-volume -, low-volume -
-- VWAP 1392.5 (bands 1389.41 to 1395.59); price is -0.16 sd from VWAP, state: lost for 2 min
-- Delta (estimate): cumulative 13283, buy share 0.514
-- Yesterday's value 1368 to 1386, POC 1373.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1373.0, value 1360 to 1398
-- TPO: POC 1391.0, value 1386 to 1396; Initial Balance 1380.7 to 1397.0, extension up; single prints -; excess high, poor low
+## ANURAS · close 1415.0
+- Volume profile (derived): POC 1413.0, value 1408 to 1422; high-volume -, low-volume -
+- VWAP 1411.93 (bands 1406.47 to 1417.39); price is 0.56 sd from VWAP, state: reclaimed for 18 min
+- Delta (estimate): cumulative 136181, buy share 0.595; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 1386 to 1396, POC 1391.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1373.0, value 1356 to 1402
+- TPO: POC 1411.0, value 1406 to 1420; Initial Balance 1391.2 to 1402.5, extension up; single prints -; poor high, excess low
 
-## APARINDS · close 15381.0
-- Volume profile (derived): POC 15512.5, value 15350 to 15525; high-volume [15387.5], low-volume -
-- VWAP 15476.06 (bands 15386.57 to 15565.55); price is -1.06 sd from VWAP, state: below for 193 min
-- Delta (estimate): cumulative 7361, buy share 0.521
-- Yesterday's value 15325 to 15650, POC 15537.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 15512.5, value 14900 to 15675
-- TPO: POC 15437.5, value 15325 to 15550; Initial Balance 15330.0 to 15754.0, extension down; single prints -; excess high, poor low
+## APARINDS · close 15644.0
+- Volume profile (derived): POC 15937.5, value 15575 to 16000; high-volume [15787.5], low-volume -
+- VWAP 15740.1 (bands 15555.98 to 15924.23); price is -0.52 sd from VWAP, state: lost for 29 min
+- Delta (estimate): cumulative 618, buy share 0.502
+- Yesterday's value 15350 to 15525, POC 15512.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 15512.5, value 15000 to 15725
+- TPO: POC 15812.5, value 15550 to 15975; Initial Balance 15350.0 to 15524.0, extension up; single prints -; excess high, poor low
 
-## APLAPOLLO · close 1556.1
-- Volume profile (derived): POC 1557.0, value 1550 to 1578; high-volume [1567.0], low-volume [1571.0]
-- VWAP 1567.79 (bands 1555.22 to 1580.36); price is -0.93 sd from VWAP, state: below for 341 min
-- Delta (estimate): cumulative 60432, buy share 0.514
-- Yesterday's value 1586 to 1608, POC 1599.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1605.0, value 1584 to 1638
-- TPO: POC 1579.0, value 1554 to 1584; Initial Balance 1577.0 to 1596.4, extension down; single prints -; excess high, poor low
+## APLAPOLLO · close 1566.8
+- Volume profile (derived): POC 1561.0, value 1556 to 1570; high-volume -, low-volume -
+- VWAP 1563.18 (bands 1558.35 to 1568.01); price is 0.75 sd from VWAP, state: reclaimed for 5 min
+- Delta (estimate): cumulative 139343, buy share 0.522
+- Yesterday's value 1550 to 1578, POC 1557.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1605.0, value 1588 to 1638
+- TPO: POC 1565.0, value 1556 to 1570; Initial Balance 1554.8 to 1576.0, extension both; single prints -; poor high, poor low
 
-## APOLLOHOSP · close 9321.0
-- Volume profile (derived): POC 9275.0, value 9250 to 9300; high-volume -, low-volume -
-- VWAP 9274.11 (bands 9250.17 to 9298.05); price is 1.96 sd from VWAP, state: above for 66 min
-- Delta (estimate): cumulative 3261, buy share 0.51
-- Yesterday's value 9260 to 9350, POC 9285.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 9045.0, value 8980 to 9270
-- TPO: POC 9275.0, value 9250 to 9300; Initial Balance 9224.5 to 9288.0, extension up; single prints -; poor high, poor low
+## APOLLOHOSP · close 9345.0
+- Volume profile (derived): POC 9355.0, value 9310 to 9380; high-volume -, low-volume -
+- VWAP 9343.57 (bands 9316.12 to 9371.02); price is 0.05 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -21957, buy share 0.452
+- Yesterday's value 9250 to 9300, POC 9275.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 9045.0, value 8980 to 9310
+- TPO: POC 9355.0, value 9310 to 9380; Initial Balance 9255.0 to 9370.0, extension up; single prints -; excess high, excess low
 
-## APOLLOTYRE · close 415.8
-- Volume profile (derived): POC 415.75, value 414.5 to 417.0; high-volume -, low-volume -
-- VWAP 414.94 (bands 413.61 to 416.27); price is 0.64 sd from VWAP, state: above for 199 min
-- Delta (estimate): cumulative 87791, buy share 0.629
-- Yesterday's value 411.0 to 414.5, POC 411.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 413.75, value 410.5 to 417.0
-- TPO: POC 415.25, value 413.0 to 416.5; Initial Balance 410.0 to 416.7, extension up; single prints -; poor high, poor low
+## APOLLOTYRE · close 417.0
+- Volume profile (derived): POC 417.75, value 416.5 to 419.0; high-volume -, low-volume -
+- VWAP 417.41 (bands 416.43 to 418.39); price is -0.42 sd from VWAP, state: lost for 30 min
+- Delta (estimate): cumulative 42039, buy share 0.533
+- Yesterday's value 414.5 to 417.0, POC 415.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 413.75, value 411.5 to 418.0
+- TPO: POC 417.25, value 416.0 to 419.5; Initial Balance 415.15 to 418.8, extension both; single prints -; poor high, poor low
 
-## APTUS · close 175.9
-- Volume profile (derived): POC 176.88, value 176.25 to 178.0; high-volume [177.88], low-volume -
-- VWAP 177.0 (bands 176.1 to 177.9); price is -1.23 sd from VWAP, state: below for 95 min
-- Delta (estimate): cumulative 1442443, buy share 0.677
-- Yesterday's value 178.5 to 180.75, POC 180.12. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 176.88, value 175.75 to 182.5
-- TPO: POC 177.62, value 176.0 to 178.75; Initial Balance 177.25 to 180.5, extension down; single prints -; excess high, poor low
+## APTUS · close 177.3
+- Volume profile (derived): POC 176.62, value 176.0 to 177.25; high-volume -, low-volume -
+- VWAP 176.52 (bands 176.05 to 176.99); price is 1.65 sd from VWAP, state: above for 109 min
+- Delta (estimate): cumulative 11905, buy share 0.503
+- Yesterday's value 176.25 to 178.0, POC 176.88. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 176.88, value 175.25 to 180.5
+- TPO: POC 176.12, value 175.5 to 177.25; Initial Balance 175.6 to 177.47, extension both; single prints -; excess high, poor low
 
-## ARE&M · close 717.0
-- Volume profile (derived): POC 715.5, value 714 to 720; high-volume -, low-volume -
-- VWAP 717.44 (bands 714.84 to 720.03); price is -0.17 sd from VWAP, state: below for 272 min
-- Delta (estimate): cumulative 27938, buy share 0.561
-- Yesterday's value 715 to 722, POC 717.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 717.5, value 713 to 732
-- TPO: POC 715.5, value 715 to 722; Initial Balance 717.0 to 723.25, extension down; single prints -; poor high, poor low
+## ARE&M · close 713.6
+- Volume profile (derived): POC 714.5, value 714 to 717; high-volume -, low-volume [716.5]
+- VWAP 716.26 (bands 713.8 to 718.73); price is -1.08 sd from VWAP, state: below for 241 min
+- Delta (estimate): cumulative -6842, buy share 0.49; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 714 to 720, POC 715.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 714.5, value 714 to 727
+- TPO: POC 715.5, value 713 to 720; Initial Balance 714.15 to 724.5, extension down; single prints -; excess high, poor low
 
-## ASAHIINDIA · close 1179.0
-- Volume profile (derived): POC 1181.0, value 1172 to 1190; high-volume -, low-volume [1187.0]
-- VWAP 1178.7 (bands 1170.48 to 1186.92); price is 0.04 sd from VWAP, state: above for 302 min
-- Delta (estimate): cumulative 19644, buy share 0.604
-- Yesterday's value 1160 to 1170, POC 1165.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 1193.0, value 1172 to 1198
-- TPO: POC 1181.0, value 1172 to 1194; Initial Balance 1156.0 to 1169.0, extension up; single prints -; poor high, poor low
+## ASAHIINDIA · close 1249.0
+- Volume profile (derived): POC 1225.0, value 1208 to 1250; high-volume [1207.0, 1233.0, 1241.0], low-volume [1213.0, 1219.0]
+- VWAP 1222.71 (bands 1207.71 to 1237.7); price is 1.75 sd from VWAP, state: above for 146 min
+- Delta (estimate): cumulative 55075, buy share 0.59
+- Yesterday's value 1172 to 1190, POC 1181.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1225.0, value 1180 to 1250
+- TPO: POC 1207.0, value 1186 to 1228; Initial Balance 1185.4 to 1210.0, extension up; single prints [[1216, 1220]]; excess high, excess low
 
-## ASHOKLEY · close 150.31
-- Volume profile (derived): POC 150.12, value 148.0 to 150.75; high-volume [147.88, 148.88], low-volume -
-- VWAP 148.91 (bands 147.78 to 150.04); price is 1.24 sd from VWAP, state: above for 292 min
-- Delta (estimate): cumulative 1278696, buy share 0.523
-- Yesterday's value 146.75 to 148.5, POC 147.88. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 149.12, value 148.0 to 151.75
-- TPO: POC 148.88, value 147.75 to 150.5; Initial Balance 146.82 to 149.3, extension up; single prints -; excess high, poor low
+## ASHOKLEY · close 151.11
+- Volume profile (derived): POC 151.62, value 151.0 to 152.25; high-volume -, low-volume -
+- VWAP 151.59 (bands 151.24 to 151.94); price is -1.38 sd from VWAP, state: below for 38 min
+- Delta (estimate): cumulative -163942, buy share 0.494
+- Yesterday's value 148.0 to 150.75, POC 150.12. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 150.12, value 148.5 to 152.25
+- TPO: POC 151.38, value 150.75 to 152.0; Initial Balance 150.9 to 152.4, extension both; single prints -; poor high, poor low
 
-## ASIANPAINT · close 2549.2
-- Volume profile (derived): POC 2552.5, value 2540 to 2555; high-volume -, low-volume -
-- VWAP 2552.94 (bands 2545.2 to 2560.67); price is -0.48 sd from VWAP, state: below for 366 min
-- Delta (estimate): cumulative 80712, buy share 0.646
-- Yesterday's value 2575 to 2600, POC 2587.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 2567.5, value 2545 to 2590
-- TPO: POC 2552.5, value 2540 to 2565; Initial Balance 2552.7 to 2582.1, extension down; single prints -; excess high, poor low
+## ASIANPAINT · close 2586.2
+- Volume profile (derived): POC 2602.5, value 2590 to 2635; high-volume [2627.5], low-volume -
+- VWAP 2610.81 (bands 2594.5 to 2627.12); price is -1.51 sd from VWAP, state: below for 226 min
+- Delta (estimate): cumulative 17600, buy share 0.508; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 2540 to 2555, POC 2552.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 2567.5, value 2545 to 2610
+- TPO: POC 2602.5, value 2590 to 2635; Initial Balance 2570.9 to 2623.0, extension up; single prints -; poor high, excess low
 
-## ASTERDM · close 764.55
-- Volume profile (derived): POC 763.5, value 761 to 768; high-volume -, low-volume -
-- VWAP 763.17 (bands 760.14 to 766.21); price is 0.45 sd from VWAP, state: above for 185 min
-- Delta (estimate): cumulative 58801, buy share 0.552
-- Yesterday's value 762 to 773, POC 766.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 763.5, value 741 to 776
-- TPO: POC 763.5, value 759 to 768; Initial Balance 760.55 to 775.0, extension down; single prints -; excess high, excess low
+## ASTERDM · close 776.8
+- Volume profile (derived): POC 773.5, value 769 to 784; high-volume [778.5, 783.5], low-volume [781.5]
+- VWAP 777.76 (bands 772.59 to 782.93); price is -0.19 sd from VWAP, state: below for 82 min
+- Delta (estimate): cumulative 62297, buy share 0.536
+- Yesterday's value 761 to 768, POC 763.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 763.5, value 749 to 786
+- TPO: POC 775.5, value 769 to 780; Initial Balance 764.0 to 775.1, extension up; single prints -; excess high, excess low
 
-## ASTRAL · close 1221.9
-- Volume profile (derived): POC 1221.0, value 1216 to 1222; high-volume -, low-volume -
-- VWAP 1220.81 (bands 1219.1 to 1222.51); price is 0.64 sd from VWAP, state: reclaimed for 8 min
-- Delta (estimate): cumulative -850, buy share 0.498
-- Yesterday's value 1222 to 1240, POC 1227.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1261.0, value 1232 to 1278
-- TPO: POC 1221.0, value 1216 to 1226; Initial Balance 1215.8 to 1227.9, extension none; single prints -; poor high, poor low
+## ASTRAL · close 1238.4
+- Volume profile (derived): POC 1241.0, value 1236 to 1246; high-volume -, low-volume -
+- VWAP 1239.81 (bands 1236.33 to 1243.3); price is -0.41 sd from VWAP, state: below for 168 min
+- Delta (estimate): cumulative -53640, buy share 0.429
+- Yesterday's value 1216 to 1222, POC 1221.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1251.0, value 1226 to 1264
+- TPO: POC 1239.0, value 1234 to 1244; Initial Balance 1225.8 to 1248.0, extension none; single prints -; poor high, excess low
 
-## ATGL · close 547.0
-- Volume profile (derived): POC 546.5, value 544 to 549; high-volume -, low-volume -
-- VWAP 546.99 (bands 545.77 to 548.21); price is 0.01 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 41427, buy share 0.604
-- Yesterday's value 544 to 547, POC 546.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 546.5, value 544 to 551
-- TPO: POC 546.5, value 544 to 549; Initial Balance 545.45 to 551.3, extension down; single prints -; excess high, poor low
+## ATGL · close 544.0
+- Volume profile (derived): POC 545.5, value 545 to 552; high-volume -, low-volume -
+- VWAP 547.91 (bands 545.33 to 550.49); price is -1.51 sd from VWAP, state: below for 354 min
+- Delta (estimate): cumulative 33455, buy share 0.546; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 544 to 549, POC 546.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 546.5, value 544 to 549
+- TPO: POC 548.5, value 544 to 551; Initial Balance 547.0 to 555.0, extension down; single prints -; excess high, excess low
 
-## ATHERENERG · close 1931.0
-- Volume profile (derived): POC 1927.0, value 1918 to 1936; high-volume [1937.0], low-volume -
-- VWAP 1929.44 (bands 1922.22 to 1936.67); price is 0.22 sd from VWAP, state: above for 53 min
-- Delta (estimate): cumulative 100893, buy share 0.565
-- Yesterday's value 1928 to 1946, POC 1929.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1929.0, value 1920 to 1970
-- TPO: POC 1925.0, value 1920 to 1934; Initial Balance 1918.9 to 1949.5, extension down; single prints -; excess high, poor low
+## ATHERENERG · close 2029.0
+- Volume profile (derived): POC 2027.5, value 2005 to 2040; high-volume -, low-volume -
+- VWAP 2013.46 (bands 1994.88 to 2032.03); price is 0.84 sd from VWAP, state: above for 69 min
+- Delta (estimate): cumulative 474547, buy share 0.583
+- Yesterday's value 1920 to 1945, POC 1922.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1927.5, value 1915 to 2010
+- TPO: POC 2017.5, value 1995 to 2040; Initial Balance 1932.6 to 2019.7, extension up; single prints -; poor high, excess low
 
-## ATUL · close 5016.0
-- Volume profile (derived): POC 5025.0, value 5000 to 5030; high-volume -, low-volume -
-- VWAP 5020.65 (bands 5011.99 to 5029.32); price is -0.54 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 1688, buy share 0.588
-- Yesterday's value 4980 to 5030, POC 5005.0. Open was inside value: balance: opened and stayed in yesterday's value
+## ATUL · close 5091.0
+- Volume profile (derived): POC 5105.0, value 5080 to 5130; high-volume -, low-volume -
+- VWAP 5092.47 (bands 5062.45 to 5122.49); price is -0.05 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 2362, buy share 0.556
+- Yesterday's value 5000 to 5030, POC 5025.0. Open was above value: acceptance above yesterday's value
 - 5-day composite: POC 5025.0, value 4980 to 5050
-- TPO: POC 5025.0, value 5000 to 5030; Initial Balance 4985.5 to 5023.5, extension up; single prints -; poor high, excess low
+- TPO: POC 5105.0, value 5040 to 5130; Initial Balance 4971.0 to 5059.0, extension up; single prints -; excess high, excess low
 
-## AUBANK · close 969.1
-- Volume profile (derived): POC 971.5, value 965 to 976; high-volume [965.5], low-volume -
-- VWAP 970.04 (bands 965.77 to 974.31); price is -0.22 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative -73543, buy share 0.482
-- Yesterday's value 950 to 963, POC 960.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 965.5, value 951 to 978
-- TPO: POC 971.5, value 963 to 974; Initial Balance 960.3 to 973.6, extension both; single prints -; excess high, excess low
+## AUBANK · close 968.5
+- Volume profile (derived): POC 965.5, value 961 to 966; high-volume -, low-volume -
+- VWAP 964.97 (bands 962.81 to 967.14); price is 1.63 sd from VWAP, state: above for 35 min
+- Delta (estimate): cumulative -54395, buy share 0.484
+- Yesterday's value 965 to 976, POC 971.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 965.5, value 955 to 972
+- TPO: POC 965.5, value 961 to 968; Initial Balance 961.0 to 972.0, extension down; single prints -; poor high, poor low
 
-## AUROPHARMA · close 1899.8
-- Volume profile (derived): POC 1895.0, value 1882 to 1900; high-volume [1885.0], low-volume -
-- VWAP 1892.28 (bands 1885.55 to 1899.01); price is 1.12 sd from VWAP, state: reclaimed for 14 min
-- Delta (estimate): cumulative 31765, buy share 0.523
-- Yesterday's value 1880 to 1894, POC 1885.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1847.0, value 1822 to 1880
-- TPO: POC 1893.0, value 1884 to 1902; Initial Balance 1888.2 to 1910.0, extension down; single prints -; excess high, poor low
+## AUROPHARMA · close 1896.3
+- Volume profile (derived): POC 1911.0, value 1898 to 1920; high-volume -, low-volume -
+- VWAP 1913.16 (bands 1903.11 to 1923.21); price is -1.68 sd from VWAP, state: below for 135 min
+- Delta (estimate): cumulative -309813, buy share 0.361
+- Yesterday's value 1882 to 1900, POC 1895.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1885.0, value 1844 to 1922
+- TPO: POC 1911.0, value 1898 to 1920; Initial Balance 1896.9 to 1912.0, extension both; single prints -; excess high, excess low
 
-## AVANTIFEED · close 720.35
-- Volume profile (derived): POC 720.5, value 714 to 733; high-volume -, low-volume -
-- VWAP 716.55 (bands 706.49 to 726.62); price is 0.38 sd from VWAP, state: above for 39 min
-- Delta (estimate): cumulative 60746, buy share 0.532
-- Yesterday's value 691 to 696, POC 693.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 720.5, value 702 to 725
-- TPO: POC 695.5, value 691 to 718; Initial Balance 694.0 to 701.95, extension both; single prints [[709, 715]]; excess high, poor low
-
-## AWL · close 165.5
-- Volume profile (derived): POC 165.12, value 164.5 to 165.75; high-volume -, low-volume -
-- VWAP 165.26 (bands 164.79 to 165.74); price is 0.5 sd from VWAP, state: reclaimed for 7 min
-- Delta (estimate): cumulative 16519, buy share 0.511
-- Yesterday's value 164.25 to 165.5, POC 165.38. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 165.38, value 163.75 to 166.5
-- TPO: POC 165.38, value 164.75 to 166.0; Initial Balance 164.5 to 165.78, extension up; single prints -; poor high, poor low
-
-## AXISBANK · close 1442.3
-- Volume profile (derived): POC 1435.0, value 1434 to 1444; high-volume -, low-volume -
-- VWAP 1437.33 (bands 1433.55 to 1441.11); price is 1.31 sd from VWAP, state: above for 117 min
-- Delta (estimate): cumulative 275658, buy share 0.537
-- Yesterday's value 1442 to 1460, POC 1455.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1411.0, value 1394 to 1444
-- TPO: POC 1437.0, value 1432 to 1442; Initial Balance 1433.9 to 1446.6, extension down; single prints -; poor high, poor low
-
-## AZAD · close 2602.0
-- Volume profile (derived): POC 2602.5, value 2570 to 2605; high-volume -, low-volume -
-- VWAP 2594.99 (bands 2582.54 to 2607.44); price is 0.56 sd from VWAP, state: above for 115 min
-- Delta (estimate): cumulative 34997, buy share 0.539
-- Yesterday's value 2575 to 2630, POC 2597.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2602.5, value 2540 to 2625
-- TPO: POC 2602.5, value 2580 to 2615; Initial Balance 2565.0 to 2611.9, extension up; single prints -; excess high, poor low
-
-## BAJAJ-AUTO · close 10200.0
-- Volume profile (derived): POC 10212.5, value 10150 to 10275; high-volume -, low-volume -
-- VWAP 10200.23 (bands 10152.68 to 10247.79); price is -0.0 sd from VWAP, state: lost for 20 min
-- Delta (estimate): cumulative 14643, buy share 0.513
-- Yesterday's value 9950 to 10075, POC 10012.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 10212.5, value 10100 to 10325
-- TPO: POC 10212.5, value 10150 to 10275; Initial Balance 9986.0 to 10217.0, extension up; single prints -; poor high, excess low
-
-## BAJAJFINSV · close 1781.4
-- Volume profile (derived): POC 1779.0, value 1762 to 1788; high-volume -, low-volume -
-- VWAP 1771.33 (bands 1760.04 to 1782.61); price is 0.89 sd from VWAP, state: above for 180 min
-- Delta (estimate): cumulative 216058, buy share 0.6
-- Yesterday's value 1774 to 1792, POC 1783.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1811.0, value 1774 to 1824
-- TPO: POC 1781.0, value 1760 to 1786; Initial Balance 1763.6 to 1783.0, extension both; single prints -; poor high, poor low
-
-## BAJAJHFL · close 79.31
-- Volume profile (derived): POC 79.35, value 79.1 to 80.0; high-volume [79.95], low-volume -
-- VWAP 79.66 (bands 79.36 to 79.97); price is -1.15 sd from VWAP, state: below for 131 min
-- Delta (estimate): cumulative 43693, buy share 0.509
-- Yesterday's value 79.3 to 79.8, POC 79.55. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 79.55, value 79.3 to 80.2
-- TPO: POC 79.35, value 79.1 to 80.0; Initial Balance 79.25 to 79.75, extension both; single prints -; poor high, poor low
-
-## BAJAJHLDNG · close 11593.0
-- Volume profile (derived): POC 11612.5, value 11550 to 11725; high-volume -, low-volume -
-- VWAP 11656.2 (bands 11589.09 to 11723.32); price is -0.94 sd from VWAP, state: below for 166 min
-- Delta (estimate): cumulative -10881, buy share 0.442
-- Yesterday's value 11925 to 12450, POC 12137.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 12137.5, value 11975 to 12650
-- TPO: POC 11612.5, value 11550 to 11775; Initial Balance 11650.0 to 12015.0, extension down; single prints -; excess high, poor low
-
-## BAJFINANCE · close 1081.0
-- Volume profile (derived): POC 1071.0, value 1054 to 1084; high-volume [1057.0], low-volume [1063.0]
-- VWAP 1066.26 (bands 1056.61 to 1075.92); price is 1.53 sd from VWAP, state: above for 187 min
-- Delta (estimate): cumulative 887059, buy share 0.568
-- Yesterday's value 1060 to 1078, POC 1065.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1081.0, value 1068 to 1090
-- TPO: POC 1071.0, value 1054 to 1080; Initial Balance 1053.2 to 1073.7, extension both; single prints -; excess high, poor low
-
-## BALKRISIND · close 2320.1
-- Volume profile (derived): POC 2352.5, value 2330 to 2355; high-volume -, low-volume [2332.5]
-- VWAP 2335.91 (bands 2325.47 to 2346.34); price is -1.51 sd from VWAP, state: below for 216 min
-- Delta (estimate): cumulative -49389, buy share 0.258
-- Yesterday's value 2330 to 2365, POC 2342.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 2312.5, value 2290 to 2385
-- TPO: POC 2337.5, value 2315 to 2350; Initial Balance 2330.0 to 2353.0, extension down; single prints -; poor high, poor low
-
-## BALRAMCHIN · close 692.4
-- Volume profile (derived): POC 694.5, value 690 to 699; high-volume -, low-volume -
-- VWAP 695.97 (bands 692.06 to 699.89); price is -0.91 sd from VWAP, state: below for 331 min
-- Delta (estimate): cumulative 117833, buy share 0.559; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 702 to 731, POC 722.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 697.5, value 685 to 722
-- TPO: POC 693.5, value 691 to 698; Initial Balance 687.3 to 705.6, extension none; single prints -; excess high, poor low
-
-## BANDHANBNK · close 158.02
-- Volume profile (derived): POC 158.38, value 156.75 to 158.5; high-volume -, low-volume -
-- VWAP 157.84 (bands 157.07 to 158.6); price is 0.24 sd from VWAP, state: above for 44 min
-- Delta (estimate): cumulative -1212930, buy share 0.417
-- Yesterday's value 155.0 to 158.25, POC 157.62. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 157.62, value 155.0 to 162.25
-- TPO: POC 157.88, value 157.25 to 159.0; Initial Balance 156.0 to 158.47, extension both; single prints -; poor high, poor low
-
-## BANKBARODA · close 291.3
-- Volume profile (derived): POC 289.75, value 288.5 to 292.0; high-volume -, low-volume -
-- VWAP 289.6 (bands 288.4 to 290.81); price is 1.41 sd from VWAP, state: above for 192 min
-- Delta (estimate): cumulative 132133, buy share 0.509
-- Yesterday's value 278.0 to 288.5, POC 284.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 275.75, value 273.5 to 285.0
-- TPO: POC 289.75, value 287.5 to 291.0; Initial Balance 286.45 to 290.4, extension up; single prints -; poor high, poor low
-
-## BANKINDIA · close 175.09
-- Volume profile (derived): POC 174.12, value 172.5 to 175.25; high-volume [173.12], low-volume -
-- VWAP 173.23 (bands 171.58 to 174.87); price is 1.13 sd from VWAP, state: above for 369 min
-- Delta (estimate): cumulative 3419030, buy share 0.575
-- Yesterday's value 166.75 to 170.0, POC 167.88. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 174.12, value 165.0 to 175.25
-- TPO: POC 174.12, value 172.0 to 175.25; Initial Balance 167.8 to 172.8, extension up; single prints -; poor high, excess low
-
-## BATAINDIA · close 606.25
-- Volume profile (derived): POC 600.5, value 600 to 607; high-volume -, low-volume -
-- VWAP 602.59 (bands 600.36 to 604.82); price is 1.64 sd from VWAP, state: reclaimed for 30 min
-- Delta (estimate): cumulative -23410, buy share 0.42; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 595 to 606, POC 599.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 623.5, value 601 to 628
-- TPO: POC 601.5, value 599 to 604; Initial Balance 598.0 to 606.4, extension up; single prints -; poor high, poor low
-
-## BBOX · close 1040.0
-- Volume profile (derived): POC 1047.0, value 1014 to 1060; high-volume [951.0], low-volume -
-- VWAP 1020.87 (bands 985.48 to 1056.26); price is 0.54 sd from VWAP, state: above for 295 min
-- Delta (estimate): cumulative 1046627, buy share 0.545
-- Yesterday's value 900 to 930, POC 905.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1047.0, value 950 to 1064
-- TPO: POC 1037.0, value 964 to 1066; Initial Balance 911.0 to 955.5, extension up; single prints [[974, 980], [984, 1014], [1020, 1024]]; poor high, excess low
-
-## BDL · close 1127.5
-- Volume profile (derived): POC 1123.0, value 1118 to 1128; high-volume -, low-volume -
-- VWAP 1125.91 (bands 1121.2 to 1130.62); price is 0.34 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative -6586, buy share 0.494
-- Yesterday's value 1124 to 1138, POC 1133.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1133.0, value 1124 to 1142
-- TPO: POC 1125.0, value 1120 to 1130; Initial Balance 1120.7 to 1139.5, extension down; single prints -; excess high, poor low
-
-## BEL · close 418.5
-- Volume profile (derived): POC 419.75, value 417.5 to 421.0; high-volume [418.25], low-volume -
-- VWAP 419.23 (bands 418.08 to 420.38); price is -0.64 sd from VWAP, state: lost for 5 min
-- Delta (estimate): cumulative 665165, buy share 0.56
-- Yesterday's value 419.0 to 421.5, POC 420.25. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 420.25, value 414.0 to 423.5
-- TPO: POC 419.25, value 418.0 to 420.5; Initial Balance 418.0 to 423.75, extension down; single prints -; excess high, poor low
-
-## BELRISE · close 239.51
-- Volume profile (derived): POC 239.62, value 237.5 to 240.25; high-volume [238.62], low-volume -
-- VWAP 238.48 (bands 237.29 to 239.67); price is 0.87 sd from VWAP, state: above for 220 min
-- Delta (estimate): cumulative 158109, buy share 0.54
-- Yesterday's value 241.5 to 243.25, POC 242.62. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 242.88, value 239.25 to 246.0
-- TPO: POC 239.62, value 236.5 to 240.25; Initial Balance 236.3 to 241.37, extension down; single prints -; excess high, excess low
-
-## BEML · close 2437.0
-- Volume profile (derived): POC 2432.5, value 2400 to 2435; high-volume -, low-volume -
-- VWAP 2418.21 (bands 2402.08 to 2434.33); price is 1.17 sd from VWAP, state: above for 87 min
-- Delta (estimate): cumulative 140148, buy share 0.562
-- Yesterday's value 2345 to 2400, POC 2367.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 2387.5, value 2365 to 2420
-- TPO: POC 2417.5, value 2395 to 2440; Initial Balance 2350.0 to 2449.9, extension none; single prints -; poor high, excess low
-
-## BERGEPAINT · close 464.85
-- Volume profile (derived): POC 465.25, value 464.0 to 466.5; high-volume -, low-volume -
-- VWAP 465.83 (bands 464.5 to 467.16); price is -0.74 sd from VWAP, state: below for 334 min
-- Delta (estimate): cumulative -118219, buy share 0.278
-- Yesterday's value 477.0 to 479.5, POC 478.25. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 478.25, value 473.0 to 480.5
-- TPO: POC 465.25, value 464.0 to 467.5; Initial Balance 464.8 to 475.0, extension down; single prints -; excess high, poor low
-
-## BHARATFORG · close 1839.0
-- Volume profile (derived): POC 1831.0, value 1814 to 1832; high-volume [1817.0], low-volume [1821.0]
-- VWAP 1821.11 (bands 1813.36 to 1828.86); price is 2.31 sd from VWAP, state: above for 132 min
-- Delta (estimate): cumulative 380183, buy share 0.666
-- Yesterday's value 1810 to 1824, POC 1815.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 1815.0, value 1806 to 1836
-- TPO: POC 1817.0, value 1808 to 1826; Initial Balance 1806.4 to 1822.0, extension both; single prints -; excess high, poor low
-
-## BHARTIARTL · close 2036.3
-- Volume profile (derived): POC 2027.5, value 2025 to 2040; high-volume -, low-volume -
-- VWAP 2030.19 (bands 2024.84 to 2035.55); price is 1.14 sd from VWAP, state: above for 42 min
-- Delta (estimate): cumulative 434437, buy share 0.562
-- Yesterday's value 2045 to 2060, POC 2047.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 2027.5, value 2015 to 2070
-- TPO: POC 2027.5, value 2025 to 2040; Initial Balance 2025.1 to 2054.3, extension down; single prints -; excess high, poor low
-
-## BHARTIHEXA · close 1548.0
-- Volume profile (derived): POC 1543.0, value 1538 to 1560; high-volume [1557.0], low-volume -
-- VWAP 1543.97 (bands 1531.43 to 1556.52); price is 0.32 sd from VWAP, state: reclaimed for 25 min
-- Delta (estimate): cumulative 14482, buy share 0.601
-- Yesterday's value 1502 to 1516, POC 1515.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1515.0, value 1502 to 1544
-- TPO: POC 1541.0, value 1532 to 1562; Initial Balance 1511.0 to 1520.0, extension up; single prints [[1522, 1534]]; excess high, poor low
-
-## BHEL · close 434.35
-- Volume profile (derived): POC 438.75, value 434.5 to 440.0; high-volume [433.75], low-volume -
-- VWAP 436.75 (bands 434.61 to 438.9); price is -1.12 sd from VWAP, state: below for 164 min
-- Delta (estimate): cumulative 389183, buy share 0.536; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 434.5 to 439.0, POC 436.75. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 444.75, value 436.5 to 449.0
-- TPO: POC 438.25, value 436.0 to 440.5; Initial Balance 432.35 to 440.6, extension up; single prints -; poor high, poor low
-
-## BIOCON · close 380.25
-- Volume profile (derived): POC 379.75, value 377.5 to 382.0; high-volume [381.75], low-volume -
-- VWAP 380.1 (bands 378.39 to 381.8); price is 0.09 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 206098, buy share 0.532
-- Yesterday's value 375.5 to 380.0, POC 376.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 378.25, value 369.0 to 381.5
-- TPO: POC 379.25, value 378.0 to 382.5; Initial Balance 374.9 to 384.0, extension up; single prints -; poor high, excess low
-
-## BLS · close 232.0
-- Volume profile (derived): POC 229.62, value 229.0 to 231.75; high-volume [231.12], low-volume -
-- VWAP 230.33 (bands 229.24 to 231.42); price is 1.53 sd from VWAP, state: above for 110 min
-- Delta (estimate): cumulative 72696, buy share 0.568
-- Yesterday's value 232.0 to 240.25, POC 234.12. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 234.12, value 231.0 to 242.75
-- TPO: POC 229.88, value 228.75 to 232.0; Initial Balance 228.7 to 233.5, extension down; single prints -; excess high, excess low
-
-## BLUESTARCO · close 1770.0
-- Volume profile (derived): POC 1767.0, value 1746 to 1776; high-volume [1741.0, 1749.0], low-volume -
-- VWAP 1754.97 (bands 1741.58 to 1768.36); price is 1.12 sd from VWAP, state: above for 296 min
-- Delta (estimate): cumulative 1107, buy share 0.503
-- Yesterday's value 1752 to 1770, POC 1765.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1753.0, value 1736 to 1778
-- TPO: POC 1765.0, value 1744 to 1774; Initial Balance 1728.1 to 1768.0, extension both; single prints -; poor high, poor low
-
-## BOSCHLTD · close 56200.0
-- Volume profile (derived): POC 56150.0, value 55900 to 56800; high-volume [54650.0], low-volume -
-- VWAP 55883.2 (bands 55196.83 to 56569.56); price is 0.46 sd from VWAP, state: above for 339 min
-- Delta (estimate): cumulative 19082, buy share 0.592
-- Yesterday's value 53600 to 53900, POC 53850.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 53850.0, value 52600 to 55100
-- TPO: POC 56250.0, value 55000 to 56700; Initial Balance 53850.0 to 55050.0, extension up; single prints [[55100, 55900]]; poor high, excess low
-
-## BPCL · close 292.1
-- Volume profile (derived): POC 290.75, value 289.5 to 292.0; high-volume -, low-volume -
-- VWAP 290.99 (bands 290.32 to 291.66); price is 1.66 sd from VWAP, state: above for 110 min
-- Delta (estimate): cumulative 670102, buy share 0.668
-- Yesterday's value 292.0 to 294.5, POC 293.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 290.75, value 289.5 to 295.0
-- TPO: POC 290.75, value 289.5 to 292.0; Initial Balance 289.5 to 292.0, extension up; single prints -; poor high, poor low
-
-## BRIGADE · close 608.15
-- Volume profile (derived): POC 600.5, value 594 to 605; high-volume [605.5], low-volume [598.5, 603.5]
-- VWAP 601.19 (bands 597.84 to 604.54); price is 2.08 sd from VWAP, state: above for 330 min
-- Delta (estimate): cumulative 17763, buy share 0.578
-- Yesterday's value 598 to 605, POC 602.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 615.5, value 609 to 630
-- TPO: POC 600.5, value 598 to 605; Initial Balance 594.1 to 602.25, extension up; single prints -; excess high, poor low
-
-## BRITANNIA · close 4917.0
-- Volume profile (derived): POC 4922.5, value 4900 to 4925; high-volume -, low-volume -
-- VWAP 4916.59 (bands 4904.6 to 4928.57); price is 0.03 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative -38658, buy share 0.45
-- Yesterday's value 4870 to 4915, POC 4902.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 4902.5, value 4820 to 4935
-- TPO: POC 4907.5, value 4895 to 4930; Initial Balance 4870.8 to 4955.0, extension none; single prints -; excess high, excess low
-
-## BSE · close 4069.9
-- Volume profile (derived): POC 4067.5, value 4055 to 4100; high-volume -, low-volume -
-- VWAP 4077.67 (bands 4057.66 to 4097.68); price is -0.39 sd from VWAP, state: below for 327 min
-- Delta (estimate): cumulative 153453, buy share 0.533
-- Yesterday's value 4055 to 4130, POC 4117.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 4062.5, value 4020 to 4125
-- TPO: POC 4072.5, value 4050 to 4095; Initial Balance 4068.0 to 4139.0, extension down; single prints -; excess high, poor low
-
-## BSOFT · close 301.0
-- Volume profile (derived): POC 301.75, value 298.5 to 305.0; high-volume -, low-volume [298.75]
-- VWAP 300.11 (bands 296.83 to 303.39); price is 0.27 sd from VWAP, state: above for 330 min
-- Delta (estimate): cumulative 74106, buy share 0.506
-- Yesterday's value 284.5 to 293.0, POC 286.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 301.75, value 293.5 to 304.0
-- TPO: POC 301.25, value 298.0 to 304.5; Initial Balance 289.3 to 305.6, extension none; single prints -; excess high, excess low
-
-## CAMS · close 725.0
-- Volume profile (derived): POC 726.5, value 724 to 729; high-volume -, low-volume -
-- VWAP 727.3 (bands 725.01 to 729.59); price is -1.0 sd from VWAP, state: lost for 22 min
-- Delta (estimate): cumulative -21383, buy share 0.476
+## AVANTIFEED · close 725.8
+- Volume profile (derived): POC 725.5, value 715 to 726; high-volume [716.5, 722.5], low-volume -
+- VWAP 719.62 (bands 714.6 to 724.63); price is 1.23 sd from VWAP, state: above for 185 min
+- Delta (estimate): cumulative 22113, buy share 0.529
 - Yesterday's value 714 to 733, POC 720.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 724.5, value 720 to 733
-- TPO: POC 726.5, value 724 to 729; Initial Balance 724.15 to 735.8, extension down; single prints -; excess high, excess low
+- 5-day composite: POC 720.5, value 704 to 729
+- TPO: POC 721.5, value 715 to 726; Initial Balance 714.8 to 728.5, extension down; single prints -; excess high, excess low
 
-## CANBK · close 133.25
-- Volume profile (derived): POC 133.38, value 131.25 to 133.5; high-volume [131.38], low-volume -
-- VWAP 132.29 (bands 131.45 to 133.14); price is 1.13 sd from VWAP, state: above for 258 min
-- Delta (estimate): cumulative 1651933, buy share 0.536; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 128.5 to 130.75, POC 129.12. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 130.12, value 127.5 to 131.75
-- TPO: POC 132.12, value 131.5 to 133.75; Initial Balance 130.68 to 132.28, extension up; single prints -; poor high, poor low
+## AWL · close 163.45
+- Volume profile (derived): POC 164.12, value 163.5 to 165.75; high-volume [165.38], low-volume [163.62]
+- VWAP 164.43 (bands 163.62 to 165.23); price is -1.21 sd from VWAP, state: below for 368 min
+- Delta (estimate): cumulative -12379, buy share 0.493
+- Yesterday's value 164.5 to 165.75, POC 165.12. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 165.38, value 163.75 to 166.0
+- TPO: POC 164.62, value 164.0 to 165.75; Initial Balance 165.21 to 166.5, extension down; single prints [[163.5, 164.0]]; excess high, poor low
 
-## CANFINHOME · close 784.0
-- Volume profile (derived): POC 782.5, value 778 to 785; high-volume [777.5], low-volume -
-- VWAP 780.98 (bands 778.06 to 783.89); price is 1.04 sd from VWAP, state: above for 202 min
-- Delta (estimate): cumulative 6101, buy share 0.535
-- Yesterday's value 773 to 782, POC 775.5. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 783.5, value 775 to 786
-- TPO: POC 782.5, value 776 to 785; Initial Balance 770.1 to 781.8, extension up; single prints -; poor high, excess low
+## AXISBANK · close 1430.3
+- Volume profile (derived): POC 1431.0, value 1430 to 1440; high-volume -, low-volume -
+- VWAP 1436.42 (bands 1428.67 to 1444.17); price is -0.79 sd from VWAP, state: below for 262 min
+- Delta (estimate): cumulative 210587, buy share 0.516; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1434 to 1444, POC 1435.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1431.0, value 1410 to 1464
+- TPO: POC 1433.0, value 1428 to 1450; Initial Balance 1442.2 to 1453.9, extension both; single prints [[1438, 1442]]; poor high, poor low
 
-## CANHLIFE · close 131.02
-- Volume profile (derived): POC 130.88, value 130.25 to 132.0; high-volume [132.12], low-volume -
-- VWAP 131.29 (bands 130.53 to 132.05); price is -0.35 sd from VWAP, state: lost for 17 min
-- Delta (estimate): cumulative -29015, buy share 0.462
-- Yesterday's value 132.5 to 138.25, POC 133.62. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 133.62, value 130.5 to 137.75
-- TPO: POC 130.88, value 130.25 to 132.0; Initial Balance 131.0 to 133.64, extension down; single prints -; excess high, poor low
+## AZAD · close 2609.0
+- Volume profile (derived): POC 2602.5, value 2600 to 2625; high-volume -, low-volume -
+- VWAP 2606.89 (bands 2599.83 to 2613.95); price is 0.3 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -11124, buy share 0.481
+- Yesterday's value 2570 to 2605, POC 2602.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 2602.5, value 2570 to 2625
+- TPO: POC 2607.5, value 2595 to 2620; Initial Balance 2575.0 to 2628.4, extension none; single prints -; poor high, excess low
 
-## CAPLIPOINT · close 2072.0
-- Volume profile (derived): POC 2047.5, value 2045 to 2070; high-volume -, low-volume -
-- VWAP 2054.0 (bands 2045.51 to 2062.5); price is 2.12 sd from VWAP, state: above for 81 min
-- Delta (estimate): cumulative 12032, buy share 0.604
-- Yesterday's value 2025 to 2060, POC 2047.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 2032.5, value 2020 to 2085
-- TPO: POC 2047.5, value 2035 to 2060; Initial Balance 2034.0 to 2064.0, extension up; single prints -; poor high, poor low
+## BAJAJ-AUTO · close 10290.0
+- Volume profile (derived): POC 10312.5, value 10250 to 10325; high-volume -, low-volume -
+- VWAP 10297.45 (bands 10264.94 to 10329.96); price is -0.23 sd from VWAP, state: below for 41 min
+- Delta (estimate): cumulative -7216, buy share 0.492
+- Yesterday's value 10150 to 10275, POC 10212.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 10312.5, value 10150 to 10325
+- TPO: POC 10312.5, value 10250 to 10375; Initial Balance 10183.0 to 10326.0, extension up; single prints -; poor high, poor low
 
-## CARBORUNIV · close 1021.0
-- Volume profile (derived): POC 1017.0, value 1012 to 1018; high-volume -, low-volume -
-- VWAP 1016.97 (bands 1013.92 to 1020.02); price is 1.32 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative -25186, buy share 0.47
-- Yesterday's value 1018 to 1036, POC 1023.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1079.0, value 1042 to 1124
-- TPO: POC 1017.0, value 1012 to 1030; Initial Balance 1016.0 to 1037.9, extension down; single prints -; excess high, poor low
+## BAJAJFINSV · close 1831.0
+- Volume profile (derived): POC 1841.0, value 1812 to 1846; high-volume [1827.0, 1835.0], low-volume [1819.0, 1821.0]
+- VWAP 1828.08 (bands 1812.79 to 1843.36); price is 0.19 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 145305, buy share 0.534
+- Yesterday's value 1762 to 1788, POC 1779.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1811.0, value 1794 to 1844
+- TPO: POC 1837.0, value 1804 to 1850; Initial Balance 1789.4 to 1811.3, extension up; single prints [[1818, 1822]]; excess high, excess low
 
-## CARTRADE · close 2542.0
-- Volume profile (derived): POC 2542.5, value 2530 to 2555; high-volume -, low-volume -
-- VWAP 2553.83 (bands 2534.92 to 2572.73); price is -0.63 sd from VWAP, state: below for 358 min
-- Delta (estimate): cumulative 443, buy share 0.501
-- Yesterday's value 2480 to 2575, POC 2492.5. Open was inside value: balance: opened and stayed in yesterday's value
+## BAJAJHFL · close 77.9
+- Volume profile (derived): POC 78.15, value 77.7 to 78.8; high-volume -, low-volume -
+- VWAP 78.5 (bands 77.93 to 79.06); price is -1.06 sd from VWAP, state: below for 76 min
+- Delta (estimate): cumulative -189092, buy share 0.483
+- Yesterday's value 79.1 to 80.0, POC 79.35. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 79.55, value 78.5 to 80.2
+- TPO: POC 78.25, value 77.8 to 79.5; Initial Balance 79.2 to 79.98, extension down; single prints -; excess high, poor low
+
+## BAJAJHLDNG · close 11493.0
+- Volume profile (derived): POC 11587.5, value 11525 to 11650; high-volume -, low-volume -
+- VWAP 11561.51 (bands 11521.56 to 11601.47); price is -1.71 sd from VWAP, state: below for 59 min
+- Delta (estimate): cumulative -2049, buy share 0.48
+- Yesterday's value 11550 to 11725, POC 11612.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 12137.5, value 11675 to 12700
+- TPO: POC 11562.5, value 11500 to 11625; Initial Balance 11500.0 to 11675.0, extension down; single prints -; excess high, excess low
+
+## BAJFINANCE · close 1083.3
+- Volume profile (derived): POC 1087.0, value 1086 to 1108; high-volume -, low-volume -
+- VWAP 1094.67 (bands 1085.63 to 1103.72); price is -1.26 sd from VWAP, state: below for 208 min
+- Delta (estimate): cumulative 365367, buy share 0.521
+- Yesterday's value 1054 to 1084, POC 1071.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1081.0, value 1064 to 1090
+- TPO: POC 1093.0, value 1084 to 1106; Initial Balance 1072.2 to 1105.9, extension up; single prints -; poor high, excess low
+
+## BALKRISIND · close 2351.9
+- Volume profile (derived): POC 2337.5, value 2335 to 2350; high-volume -, low-volume -
+- VWAP 2339.61 (bands 2334.95 to 2344.26); price is 2.64 sd from VWAP, state: reclaimed for 18 min
+- Delta (estimate): cumulative 26198, buy share 0.642
+- Yesterday's value 2330 to 2355, POC 2352.5. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 2312.5, value 2310 to 2355
+- TPO: POC 2337.5, value 2325 to 2350; Initial Balance 2310.0 to 2350.2, extension up; single prints -; poor high, excess low
+
+## BALRAMCHIN · close 678.0
+- Volume profile (derived): POC 679.5, value 677 to 694; high-volume [689.5, 693.5], low-volume [681.5, 685.5]
+- VWAP 687.16 (bands 680.62 to 693.7); price is -1.4 sd from VWAP, state: below for 351 min
+- Delta (estimate): cumulative 378, buy share 0.5; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 690 to 699, POC 694.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 697.5, value 687 to 724
+- TPO: POC 689.5, value 683 to 696; Initial Balance 689.7 to 700.6, extension down; single prints [[681, 683]]; excess high, excess low
+
+## BANDHANBNK · close 157.73
+- Volume profile (derived): POC 160.12, value 158.0 to 161.25; high-volume [158.12], low-volume [159.38]
+- VWAP 159.54 (bands 158.46 to 160.63); price is -1.67 sd from VWAP, state: below for 320 min
+- Delta (estimate): cumulative -1139352, buy share 0.371
+- Yesterday's value 156.75 to 158.5, POC 158.38. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 158.12, value 155.0 to 160.25
+- TPO: POC 158.62, value 158.0 to 160.25; Initial Balance 158.41 to 161.54, extension down; single prints -; poor high, excess low
+
+## BANKBARODA · close 291.9
+- Volume profile (derived): POC 291.75, value 290.5 to 293.0; high-volume -, low-volume -
+- VWAP 292.11 (bands 290.57 to 293.65); price is -0.14 sd from VWAP, state: lost for 7 min
+- Delta (estimate): cumulative -43500, buy share 0.498
+- Yesterday's value 288.5 to 292.0, POC 289.75. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 275.75, value 273.5 to 290.0
+- TPO: POC 291.75, value 289.5 to 293.0; Initial Balance 290.7 to 296.45, extension down; single prints -; excess high, poor low
+
+## BANKINDIA · close 176.28
+- Volume profile (derived): POC 176.62, value 175.0 to 180.75; high-volume [180.88, 182.38], low-volume [177.88]
+- VWAP 178.79 (bands 176.33 to 181.25); price is -1.02 sd from VWAP, state: below for 341 min
+- Delta (estimate): cumulative 3248053, buy share 0.559
+- Yesterday's value 172.5 to 175.25, POC 174.12. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 174.12, value 167.5 to 183.5
+- TPO: POC 176.38, value 175.25 to 179.5; Initial Balance 175.43 to 183.47, extension down; single prints -; excess high, poor low
+
+## BATAINDIA · close 604.0
+- Volume profile (derived): POC 603.5, value 603 to 606; high-volume -, low-volume -
+- VWAP 604.45 (bands 603.18 to 605.71); price is -0.35 sd from VWAP, state: below for 323 min
+- Delta (estimate): cumulative -1451, buy share 0.49
+- Yesterday's value 600 to 607, POC 600.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 603.5, value 593 to 612
+- TPO: POC 603.5, value 602 to 606; Initial Balance 604.05 to 608.4, extension down; single prints -; excess high, poor low
+
+## BBOX · close 1073.8
+- Volume profile (derived): POC 1083.0, value 1050 to 1112; high-volume [1059.0, 1099.0, 1121.0], low-volume -
+- VWAP 1085.24 (bands 1060.09 to 1110.39); price is -0.45 sd from VWAP, state: below for 80 min
+- Delta (estimate): cumulative -540679, buy share 0.465
+- Yesterday's value 1014 to 1060, POC 1047.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1047.0, value 1014 to 1128
+- TPO: POC 1059.0, value 1050 to 1100; Initial Balance 1030.9 to 1070.0, extension up; single prints -; excess high, excess low
+
+## BDL · close 1123.7
+- Volume profile (derived): POC 1131.0, value 1122 to 1136; high-volume -, low-volume -
+- VWAP 1132.64 (bands 1125.21 to 1140.07); price is -1.2 sd from VWAP, state: below for 166 min
+- Delta (estimate): cumulative -5040, buy share 0.498
+- Yesterday's value 1118 to 1128, POC 1123.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1131.0, value 1122 to 1136
+- TPO: POC 1133.0, value 1124 to 1138; Initial Balance 1118.0 to 1152.0, extension none; single prints -; excess high, excess low
+
+## BEL · close 407.55
+- Volume profile (derived): POC 407.75, value 404.5 to 409.0; high-volume [403.75], low-volume -
+- VWAP 406.86 (bands 404.91 to 408.82); price is 0.35 sd from VWAP, state: above for 311 min
+- Delta (estimate): cumulative 2644663, buy share 0.55
+- Yesterday's value 417.5 to 421.0, POC 419.75. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 407.75, value 402.0 to 421.0
+- TPO: POC 408.25, value 405.0 to 410.5; Initial Balance 402.2 to 414.55, extension none; single prints -; excess high, excess low
+
+## BELRISE · close 237.81
+- Volume profile (derived): POC 238.12, value 238.0 to 241.75; high-volume [240.12], low-volume -
+- VWAP 240.16 (bands 238.52 to 241.81); price is -1.43 sd from VWAP, state: below for 264 min
+- Delta (estimate): cumulative -53980, buy share 0.479; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 237.5 to 240.25, POC 239.62. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 242.88, value 239.25 to 244.5
+- TPO: POC 239.38, value 237.75 to 241.5; Initial Balance 238.55 to 243.35, extension down; single prints -; poor high, poor low
+
+## BEML · close 2464.0
+- Volume profile (derived): POC 2517.5, value 2465 to 2560; high-volume [2557.5], low-volume -
+- VWAP 2530.16 (bands 2493.4 to 2566.92); price is -1.8 sd from VWAP, state: below for 262 min
+- Delta (estimate): cumulative 249562, buy share 0.53; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 2400 to 2435, POC 2432.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 2517.5, value 2415 to 2610
+- TPO: POC 2522.5, value 2470 to 2565; Initial Balance 2480.2 to 2607.0, extension down; single prints -; poor high, excess low
+
+## BERGEPAINT · close 456.0
+- Volume profile (derived): POC 460.25, value 457.0 to 462.5; high-volume [458.25], low-volume [459.25]
+- VWAP 459.89 (bands 457.27 to 462.51); price is -1.48 sd from VWAP, state: below for 368 min
+- Delta (estimate): cumulative -32205, buy share 0.457; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 464.0 to 466.5, POC 465.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 478.25, value 472.0 to 481.5
+- TPO: POC 460.25, value 457.0 to 462.5; Initial Balance 459.65 to 467.0, extension down; single prints -; excess high, excess low
+
+## BHARATFORG · close 1966.0
+- Volume profile (derived): POC 1965.0, value 1952 to 2014; high-volume [1949.0, 1977.0, 1997.0, 2005.0], low-volume -
+- VWAP 1985.26 (bands 1958.55 to 2011.97); price is -0.72 sd from VWAP, state: below for 153 min
+- Delta (estimate): cumulative 492821, buy share 0.521
+- Yesterday's value 1814 to 1832, POC 1831.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1965.0, value 1936 to 2038
+- TPO: POC 1983.0, value 1966 to 2016; Initial Balance 1926.1 to 2009.0, extension up; single prints -; excess high, excess low
+
+## BHARTIARTL · close 2041.0
+- Volume profile (derived): POC 2047.5, value 2035 to 2060; high-volume -, low-volume -
+- VWAP 2050.2 (bands 2041.79 to 2058.61); price is -1.09 sd from VWAP, state: below for 179 min
+- Delta (estimate): cumulative -132460, buy share 0.489
+- Yesterday's value 2025 to 2040, POC 2027.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 2052.5, value 2030 to 2065
+- TPO: POC 2047.5, value 2035 to 2060; Initial Balance 2033.1 to 2055.2, extension up; single prints -; poor high, poor low
+
+## BHARTIHEXA · close 1516.9
+- Volume profile (derived): POC 1537.0, value 1520 to 1542; high-volume [1517.0], low-volume [1531.0]
+- VWAP 1529.16 (bands 1518.82 to 1539.51); price is -1.19 sd from VWAP, state: below for 190 min
+- Delta (estimate): cumulative -22179, buy share 0.453
+- Yesterday's value 1538 to 1560, POC 1543.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1515.0, value 1506 to 1540
+- TPO: POC 1537.0, value 1516 to 1542; Initial Balance 1534.9 to 1559.5, extension down; single prints -; excess high, poor low
+
+## BHEL · close 434.95
+- Volume profile (derived): POC 435.25, value 434.0 to 439.5; high-volume [437.75, 439.25], low-volume -
+- VWAP 437.13 (bands 434.87 to 439.39); price is -0.97 sd from VWAP, state: below for 40 min
+- Delta (estimate): cumulative -202126, buy share 0.482
+- Yesterday's value 434.5 to 440.0, POC 438.75. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 444.75, value 436.5 to 450.0
+- TPO: POC 437.75, value 434.5 to 440.0; Initial Balance 433.05 to 438.55, extension both; single prints -; excess high, poor low
+
+## BIOCON · close 388.2
+- Volume profile (derived): POC 382.25, value 380.0 to 387.5; high-volume [387.25, 389.25], low-volume [384.75]
+- VWAP 385.36 (bands 382.31 to 388.41); price is 0.93 sd from VWAP, state: above for 280 min
+- Delta (estimate): cumulative 886764, buy share 0.607
+- Yesterday's value 377.5 to 382.0, POC 379.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 378.25, value 369.0 to 383.5
+- TPO: POC 382.75, value 380.5 to 389.0; Initial Balance 379.4 to 383.2, extension up; single prints [[384.5, 385.5]]; poor high, excess low
+
+## BLS · close 233.75
+- Volume profile (derived): POC 233.62, value 230.5 to 234.75; high-volume [229.88], low-volume -
+- VWAP 231.86 (bands 230.26 to 233.47); price is 1.18 sd from VWAP, state: above for 240 min
+- Delta (estimate): cumulative 17063, buy share 0.513
+- Yesterday's value 229.0 to 231.75, POC 229.62. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 234.12, value 229.5 to 240.75
+- TPO: POC 231.38, value 229.25 to 233.0; Initial Balance 228.76 to 233.0, extension up; single prints -; poor high, poor low
+
+## BLUESTARCO · close 1793.6
+- Volume profile (derived): POC 1791.0, value 1782 to 1796; high-volume -, low-volume -
+- VWAP 1789.65 (bands 1784.7 to 1794.61); price is 0.8 sd from VWAP, state: reclaimed for 3 min
+- Delta (estimate): cumulative 33393, buy share 0.558
+- Yesterday's value 1746 to 1776, POC 1767.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1767.0, value 1746 to 1800
+- TPO: POC 1789.0, value 1784 to 1798; Initial Balance 1763.7 to 1805.0, extension none; single prints -; excess high, excess low
+
+## BOSCHLTD · close 56650.0
+- Volume profile (derived): POC 56750.0, value 56500 to 57000; high-volume -, low-volume -
+- VWAP 56750.76 (bands 56574.22 to 56927.3); price is -0.57 sd from VWAP, state: lost for 5 min
+- Delta (estimate): cumulative 1088, buy share 0.51
+- Yesterday's value 55900 to 56800, POC 56150.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 53850.0, value 53000 to 56500
+- TPO: POC 56650.0, value 56400 to 56900; Initial Balance 56350.0 to 57300.0, extension none; single prints -; excess high, poor low
+
+## BPCL · close 297.15
+- Volume profile (derived): POC 298.25, value 296.0 to 298.5; high-volume [296.75], low-volume -
+- VWAP 297.51 (bands 296.43 to 298.59); price is -0.33 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 1048194, buy share 0.612
+- Yesterday's value 289.5 to 292.0, POC 290.75. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 290.75, value 289.5 to 296.0
+- TPO: POC 296.75, value 295.5 to 298.0; Initial Balance 294.5 to 298.95, extension up; single prints -; excess high, excess low
+
+## BRIGADE · close 628.2
+- Volume profile (derived): POC 629.5, value 621 to 632; high-volume [623.5], low-volume -
+- VWAP 624.8 (bands 620.23 to 629.37); price is 0.74 sd from VWAP, state: above for 57 min
+- Delta (estimate): cumulative 90101, buy share 0.555
+- Yesterday's value 594 to 605, POC 600.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 623.5, value 613 to 632
+- TPO: POC 624.5, value 620 to 631; Initial Balance 606.0 to 625.0, extension up; single prints -; poor high, excess low
+
+## BRITANNIA · close 4953.6
+- Volume profile (derived): POC 4982.5, value 4970 to 5005; high-volume -, low-volume -
+- VWAP 4982.69 (bands 4965.3 to 5000.09); price is -1.67 sd from VWAP, state: below for 39 min
+- Delta (estimate): cumulative 30801, buy share 0.555
+- Yesterday's value 4900 to 4925, POC 4922.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 4902.5, value 4820 to 4945
+- TPO: POC 4987.5, value 4965 to 5010; Initial Balance 4925.1 to 4988.0, extension up; single prints -; poor high, excess low
+
+## BSE · close 4041.0
+- Volume profile (derived): POC 4067.5, value 4045 to 4080; high-volume [4042.5], low-volume -
+- VWAP 4059.65 (bands 4046.48 to 4072.82); price is -1.42 sd from VWAP, state: below for 136 min
+- Delta (estimate): cumulative -98188, buy share 0.473
+- Yesterday's value 4055 to 4100, POC 4067.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 4062.5, value 4000 to 4085
+- TPO: POC 4057.5, value 4045 to 4080; Initial Balance 4045.9 to 4089.0, extension down; single prints -; poor high, excess low
+
+## BSOFT · close 299.5
+- Volume profile (derived): POC 302.75, value 299.5 to 303.0; high-volume [300.75], low-volume -
+- VWAP 301.57 (bands 300.19 to 302.95); price is -1.5 sd from VWAP, state: below for 164 min
+- Delta (estimate): cumulative -175151, buy share 0.455
+- Yesterday's value 298.5 to 305.0, POC 301.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 301.75, value 294.5 to 304.0
+- TPO: POC 301.25, value 299.0 to 303.5; Initial Balance 296.0 to 304.8, extension none; single prints -; excess high, excess low
+
+## CAMS · close 723.0
+- Volume profile (derived): POC 722.5, value 720 to 727; high-volume [727.5], low-volume -
+- VWAP 724.9 (bands 721.56 to 728.25); price is -0.57 sd from VWAP, state: below for 346 min
+- Delta (estimate): cumulative -90326, buy share 0.445
+- Yesterday's value 724 to 729, POC 726.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 723.5, value 719 to 730
+- TPO: POC 722.5, value 722 to 729; Initial Balance 725.4 to 734.55, extension down; single prints -; excess high, poor low
+
+## CANBK · close 133.65
+- Volume profile (derived): POC 133.62, value 133.0 to 135.25; high-volume [134.62], low-volume -
+- VWAP 134.34 (bands 133.34 to 135.34); price is -0.69 sd from VWAP, state: below for 343 min
+- Delta (estimate): cumulative 773401, buy share 0.512
+- Yesterday's value 131.25 to 133.5, POC 133.38. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 130.12, value 127.5 to 132.75
+- TPO: POC 133.62, value 132.5 to 134.75; Initial Balance 133.7 to 136.38, extension down; single prints -; poor high, poor low
+
+## CANFINHOME · close 781.45
+- Volume profile (derived): POC 788.5, value 786 to 791; high-volume -, low-volume -
+- VWAP 786.86 (bands 783.95 to 789.76); price is -1.86 sd from VWAP, state: lost for 30 min
+- Delta (estimate): cumulative 8346, buy share 0.535; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 778 to 785, POC 782.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 785.5, value 779 to 788
+- TPO: POC 788.5, value 784 to 791; Initial Balance 780.0 to 788.8, extension both; single prints -; poor high, poor low
+
+## CANHLIFE · close 131.0
+- Volume profile (derived): POC 131.88, value 130.75 to 132.5; high-volume -, low-volume [130.88]
+- VWAP 131.32 (bands 130.63 to 132.01); price is -0.46 sd from VWAP, state: lost for 14 min
+- Delta (estimate): cumulative 33164, buy share 0.555; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 130.25 to 132.0, POC 130.88. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 133.62, value 130.0 to 137.25
+- TPO: POC 131.88, value 131.25 to 132.5; Initial Balance 130.5 to 132.45, extension both; single prints -; poor high, excess low
+
+## CAPLIPOINT · close 2049.6
+- Volume profile (derived): POC 2037.5, value 2030 to 2080; high-volume [2077.5], low-volume [2062.5]
+- VWAP 2054.88 (bands 2035.66 to 2074.1); price is -0.27 sd from VWAP, state: below for 234 min
+- Delta (estimate): cumulative 754, buy share 0.503
+- Yesterday's value 2045 to 2070, POC 2047.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 2032.5, value 2030 to 2065
+- TPO: POC 2042.5, value 2030 to 2085; Initial Balance 2063.0 to 2087.6, extension both; single prints -; poor high, poor low
+
+## CARBORUNIV · close 1025.1
+- Volume profile (derived): POC 1021.0, value 1016 to 1026; high-volume -, low-volume -
+- VWAP 1022.84 (bands 1017.95 to 1027.72); price is 0.46 sd from VWAP, state: reclaimed for 2 min
+- Delta (estimate): cumulative -62110, buy share 0.402
+- Yesterday's value 1012 to 1018, POC 1017.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1017.0, value 1012 to 1042
+- TPO: POC 1025.0, value 1020 to 1038; Initial Balance 1011.5 to 1026.9, extension up; single prints -; poor high, excess low
+
+## CARTRADE · close 2524.6
+- Volume profile (derived): POC 2512.5, value 2510 to 2555; high-volume [2552.5], low-volume -
+- VWAP 2537.26 (bands 2513.69 to 2560.83); price is -0.54 sd from VWAP, state: lost for 19 min
+- Delta (estimate): cumulative -37226, buy share 0.459
+- Yesterday's value 2530 to 2555, POC 2542.5. Open was inside value: breakdown below yesterday's value
 - 5-day composite: POC 2492.5, value 2480 to 2555
-- TPO: POC 2542.5, value 2530 to 2565; Initial Balance 2544.6 to 2613.8, extension down; single prints -; excess high, poor low
+- TPO: POC 2517.5, value 2505 to 2550; Initial Balance 2509.6 to 2614.4, extension down; single prints -; excess high, poor low
 
-## CASTROLIND · close 191.39
-- Volume profile (derived): POC 190.12, value 190.0 to 192.25; high-volume [191.38], low-volume [191.88]
-- VWAP 191.27 (bands 190.27 to 192.26); price is 0.12 sd from VWAP, state: reclaimed for 14 min
-- Delta (estimate): cumulative 107638, buy share 0.542
-- Yesterday's value 189.5 to 189.75, POC 189.62. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 190.12, value 189.0 to 190.75
-- TPO: POC 190.12, value 190.0 to 191.75; Initial Balance 189.68 to 190.61, extension up; single prints -; poor high, poor low
+## CASTROLIND · close 191.16
+- Volume profile (derived): POC 191.12, value 191.0 to 191.75; high-volume -, low-volume -
+- VWAP 191.2 (bands 190.99 to 191.42); price is -0.19 sd from VWAP, state: lost for 9 min
+- Delta (estimate): cumulative -485158, buy share 0.346
+- Yesterday's value 190.0 to 192.25, POC 190.12. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 190.12, value 189.5 to 191.25
+- TPO: POC 191.12, value 191.0 to 191.75; Initial Balance 190.91 to 191.99, extension down; single prints -; poor high, poor low
 
-## CCL · close 990.8
-- Volume profile (derived): POC 993.5, value 983 to 998; high-volume [989.5], low-volume -
-- VWAP 988.38 (bands 982.19 to 994.58); price is 0.39 sd from VWAP, state: above for 86 min
-- Delta (estimate): cumulative 29485, buy share 0.584
-- Yesterday's value 976 to 989, POC 982.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 929.5, value 923 to 974
-- TPO: POC 981.5, value 979 to 994; Initial Balance 979.85 to 997.1, extension both; single prints -; poor high, poor low
+## CCL · close 985.0
+- Volume profile (derived): POC 1004.5, value 996 to 1015; high-volume [997.5], low-volume -
+- VWAP 1002.78 (bands 994.35 to 1011.21); price is -2.11 sd from VWAP, state: below for 288 min
+- Delta (estimate): cumulative 23439, buy share 0.551; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 983 to 998, POC 993.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 939.5, value 927 to 986
+- TPO: POC 997.5, value 991 to 1010; Initial Balance 988.0 to 1009.35, extension both; single prints -; excess high, excess low
 
-## CDSL · close 1413.8
-- Volume profile (derived): POC 1413.0, value 1408 to 1418; high-volume -, low-volume -
-- VWAP 1416.11 (bands 1409.77 to 1422.44); price is -0.36 sd from VWAP, state: below for 342 min
-- Delta (estimate): cumulative -215288, buy share 0.424
-- Yesterday's value 1402 to 1424, POC 1407.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1413.0, value 1400 to 1450
-- TPO: POC 1415.0, value 1406 to 1420; Initial Balance 1413.9 to 1438.0, extension down; single prints [[1418, 1422]]; excess high, poor low
+## CDSL · close 1416.0
+- Volume profile (derived): POC 1411.0, value 1406 to 1416; high-volume -, low-volume -
+- VWAP 1413.29 (bands 1408.91 to 1417.67); price is 0.62 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -155315, buy share 0.426
+- Yesterday's value 1408 to 1418, POC 1413.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1413.0, value 1408 to 1430
+- TPO: POC 1413.0, value 1408 to 1418; Initial Balance 1405.1 to 1427.3, extension none; single prints -; excess high, poor low
 
-## CEATLTD · close 3507.0
-- Volume profile (derived): POC 3507.5, value 3465 to 3510; high-volume [3482.5], low-volume -
-- VWAP 3487.58 (bands 3471.43 to 3503.73); price is 1.2 sd from VWAP, state: above for 140 min
-- Delta (estimate): cumulative -1149, buy share 0.486
-- Yesterday's value 3465 to 3520, POC 3477.5. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 3537.5, value 3495 to 3590
-- TPO: POC 3487.5, value 3465 to 3500; Initial Balance 3445.0 to 3483.9, extension up; single prints -; poor high, excess low
+## CEATLTD · close 3530.0
+- Volume profile (derived): POC 3547.5, value 3535 to 3570; high-volume -, low-volume [3562.5]
+- VWAP 3553.04 (bands 3537.65 to 3568.43); price is -1.5 sd from VWAP, state: below for 112 min
+- Delta (estimate): cumulative 3776, buy share 0.544
+- Yesterday's value 3465 to 3510, POC 3507.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 3537.5, value 3485 to 3570
+- TPO: POC 3547.5, value 3535 to 3560; Initial Balance 3524.1 to 3549.0, extension up; single prints -; excess high, excess low
 
-## CEMPRO · close 1235.0
-- Volume profile (derived): POC 1243.0, value 1238 to 1260; high-volume [1259.0], low-volume -
-- VWAP 1251.29 (bands 1240.8 to 1261.79); price is -1.55 sd from VWAP, state: below for 362 min
-- Delta (estimate): cumulative -15461, buy share 0.449; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 1258 to 1284, POC 1283.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1329.0, value 1268 to 1334
-- TPO: POC 1245.0, value 1240 to 1266; Initial Balance 1257.4 to 1288.8, extension down; single prints -; excess high, excess low
+## CEMPRO · close 1230.0
+- Volume profile (derived): POC 1237.0, value 1232 to 1258; high-volume [1263.0], low-volume [1249.0]
+- VWAP 1248.79 (bands 1238.09 to 1259.49); price is -1.76 sd from VWAP, state: below for 237 min
+- Delta (estimate): cumulative -2633, buy share 0.489; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1238 to 1260, POC 1243.0. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 1295.0, value 1242 to 1304
+- TPO: POC 1237.0, value 1236 to 1262; Initial Balance 1232.0 to 1268.0, extension down; single prints -; poor high, excess low
 
-## CENTRALBK · close 33.25
-- Volume profile (derived): POC 33.27, value 33.05 to 33.4; high-volume -, low-volume -
-- VWAP 33.18 (bands 33.05 to 33.31); price is 0.55 sd from VWAP, state: above for 317 min
-- Delta (estimate): cumulative 1323571, buy share 0.599
-- Yesterday's value 32.6 to 33.15, POC 32.83. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 33.27, value 32.45 to 33.6
-- TPO: POC 33.27, value 33.05 to 33.4; Initial Balance 32.82 to 33.28, extension up; single prints -; poor high, excess low
+## CENTRALBK · close 33.68
+- Volume profile (derived): POC 33.77, value 33.55 to 34.4; high-volume [33.62, 34.77], low-volume [34.18]
+- VWAP 34.05 (bands 33.62 to 34.49); price is -0.85 sd from VWAP, state: below for 342 min
+- Delta (estimate): cumulative 1081522, buy share 0.532
+- Yesterday's value 33.05 to 33.4, POC 33.27. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 33.27, value 32.65 to 33.9
+- TPO: POC 33.68, value 33.45 to 34.3; Initial Balance 33.08 to 34.9, extension none; single prints -; excess high, excess low
 
-## CESC · close 126.0
-- Volume profile (derived): POC 126.12, value 125.0 to 126.25; high-volume [124.88], low-volume [125.38]
-- VWAP 125.52 (bands 124.94 to 126.11); price is 0.81 sd from VWAP, state: above for 295 min
-- Delta (estimate): cumulative 452695, buy share 0.661
-- Yesterday's value 122.75 to 124.0, POC 123.38. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 127.38, value 124.25 to 128.0
-- TPO: POC 125.12, value 124.5 to 126.25; Initial Balance 124.05 to 125.35, extension up; single prints -; poor high, poor low
+## CESC · close 124.77
+- Volume profile (derived): POC 125.38, value 124.75 to 126.0; high-volume -, low-volume -
+- VWAP 125.29 (bands 124.96 to 125.61); price is -1.61 sd from VWAP, state: lost for 10 min
+- Delta (estimate): cumulative -95156, buy share 0.478
+- Yesterday's value 125.0 to 126.25, POC 126.12. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 124.88, value 124.25 to 126.5
+- TPO: POC 125.12, value 124.5 to 125.75; Initial Balance 124.49 to 125.8, extension up; single prints -; poor high, poor low
 
-## CGCL · close 215.7
-- Volume profile (derived): POC 212.38, value 212.25 to 214.0; high-volume -, low-volume -
-- VWAP 213.19 (bands 212.15 to 214.24); price is 2.41 sd from VWAP, state: above for 148 min
-- Delta (estimate): cumulative -699573, buy share 0.434; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 211.75 to 214.0, POC 212.38. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 212.38, value 211.75 to 218.0
-- TPO: POC 213.12, value 212.0 to 214.75; Initial Balance 212.15 to 215.85, extension both; single prints -; poor high, poor low
+## CGCL · close 223.0
+- Volume profile (derived): POC 219.12, value 219.0 to 221.75; high-volume [221.38], low-volume -
+- VWAP 220.67 (bands 219.19 to 222.16); price is 1.57 sd from VWAP, state: reclaimed for 7 min
+- Delta (estimate): cumulative -417154, buy share 0.465
+- Yesterday's value 212.25 to 214.0, POC 212.38. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 212.38, value 211.75 to 218.5
+- TPO: POC 219.88, value 218.75 to 223.0; Initial Balance 215.0 to 224.5, extension none; single prints -; poor high, excess low
 
-## CGPOWER · close 805.0
-- Volume profile (derived): POC 804.5, value 802 to 807; high-volume -, low-volume -
-- VWAP 804.27 (bands 802.1 to 806.43); price is 0.34 sd from VWAP, state: above for 41 min
-- Delta (estimate): cumulative 19533, buy share 0.504
-- Yesterday's value 811 to 816, POC 813.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 804.5, value 802 to 825
-- TPO: POC 803.5, value 801 to 806; Initial Balance 801.4 to 814.1, extension down; single prints -; excess high, poor low
+## CGPOWER · close 809.4
+- Volume profile (derived): POC 809.5, value 807 to 814; high-volume -, low-volume -
+- VWAP 810.31 (bands 808.03 to 812.59); price is -0.4 sd from VWAP, state: below for 169 min
+- Delta (estimate): cumulative 108909, buy share 0.524
+- Yesterday's value 802 to 807, POC 804.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 809.5, value 799 to 824
+- TPO: POC 809.5, value 807 to 814; Initial Balance 802.6 to 811.0, extension up; single prints -; poor high, excess low
 
-## CHAMBLFERT · close 353.5
-- Volume profile (derived): POC 353.25, value 353.0 to 354.5; high-volume -, low-volume -
-- VWAP 353.52 (bands 353.12 to 353.92); price is -0.05 sd from VWAP, state: lost for 29 min
-- Delta (estimate): cumulative 11419, buy share 0.528
-- Yesterday's value 351.5 to 354.0, POC 352.75. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 353.25, value 352.0 to 359.5
-- TPO: POC 353.75, value 352.5 to 354.0; Initial Balance 352.0 to 354.8, extension up; single prints -; poor high, excess low
+## CHAMBLFERT · close 348.5
+- Volume profile (derived): POC 346.75, value 345.5 to 349.0; high-volume [349.75], low-volume -
+- VWAP 347.6 (bands 346.34 to 348.85); price is 0.72 sd from VWAP, state: above for 82 min
+- Delta (estimate): cumulative 32389, buy share 0.512
+- Yesterday's value 353.0 to 354.5, POC 353.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 346.75, value 343.5 to 355.0
+- TPO: POC 347.25, value 346.0 to 349.5; Initial Balance 343.75 to 354.8, extension none; single prints -; excess high, excess low
 
-## CHENNPETRO · close 1244.4
-- Volume profile (derived): POC 1245.0, value 1236 to 1250; high-volume -, low-volume -
-- VWAP 1245.27 (bands 1239.58 to 1250.97); price is -0.15 sd from VWAP, state: below for 86 min
-- Delta (estimate): cumulative 14169, buy share 0.507
-- Yesterday's value 1278 to 1288, POC 1283.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1283.0, value 1266 to 1304
-- TPO: POC 1245.0, value 1236 to 1254; Initial Balance 1236.7 to 1276.0, extension down; single prints -; excess high, poor low
+## CHENNPETRO · close 1232.4
+- Volume profile (derived): POC 1243.0, value 1230 to 1248; high-volume [1237.0], low-volume -
+- VWAP 1242.46 (bands 1235.19 to 1249.73); price is -1.38 sd from VWAP, state: below for 371 min
+- Delta (estimate): cumulative 43591, buy share 0.556; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1236 to 1250, POC 1245.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1273.0, value 1244 to 1302
+- TPO: POC 1239.0, value 1234 to 1248; Initial Balance 1239.0 to 1260.9, extension down; single prints -; excess high, excess low
 
-## CHOICEIN · close 770.95
-- Volume profile (derived): POC 770.5, value 768 to 773; high-volume -, low-volume -
-- VWAP 771.5 (bands 768.8 to 774.2); price is -0.2 sd from VWAP, state: below for 364 min
-- Delta (estimate): cumulative 40244, buy share 0.554
-- Yesterday's value 770 to 775, POC 772.5. Open was inside value: balance: opened and stayed in yesterday's value
+## CHOICEIN · close 766.0
+- Volume profile (derived): POC 767.5, value 765 to 774; high-volume [772.5], low-volume -
+- VWAP 770.12 (bands 766.78 to 773.47); price is -1.23 sd from VWAP, state: lost for 25 min
+- Delta (estimate): cumulative -216644, buy share 0.329
+- Yesterday's value 768 to 773, POC 770.5. Open was inside value: breakdown below yesterday's value
 - 5-day composite: POC 772.5, value 766 to 775
-- TPO: POC 770.5, value 766 to 773; Initial Balance 768.65 to 778.05, extension down; single prints -; excess high, poor low
+- TPO: POC 767.5, value 765 to 772; Initial Balance 767.7 to 777.85, extension down; single prints -; excess high, excess low
 
-## CHOLAFIN · close 1710.0
-- Volume profile (derived): POC 1707.0, value 1706 to 1716; high-volume -, low-volume -
-- VWAP 1712.2 (bands 1703.28 to 1721.11); price is -0.25 sd from VWAP, state: below for 367 min
-- Delta (estimate): cumulative -154728, buy share 0.443
-- Yesterday's value 1740 to 1754, POC 1749.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1767.0, value 1714 to 1784
-- TPO: POC 1711.0, value 1702 to 1720; Initial Balance 1706.5 to 1754.7, extension down; single prints -; excess high, poor low
+## CHOLAFIN · close 1757.0
+- Volume profile (derived): POC 1761.0, value 1752 to 1770; high-volume [1753.0], low-volume -
+- VWAP 1762.13 (bands 1754.83 to 1769.43); price is -0.7 sd from VWAP, state: below for 149 min
+- Delta (estimate): cumulative -715777, buy share 0.389
+- Yesterday's value 1706 to 1716, POC 1707.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1763.0, value 1742 to 1776
+- TPO: POC 1761.0, value 1748 to 1770; Initial Balance 1717.1 to 1781.6, extension none; single prints -; poor high, excess low
 
-## CHOLAHLDNG · close 1400.5
-- Volume profile (derived): POC 1401.0, value 1380 to 1406; high-volume [1381.0, 1389.0], low-volume -
-- VWAP 1390.21 (bands 1381.4 to 1399.03); price is 1.17 sd from VWAP, state: above for 99 min
-- Delta (estimate): cumulative 7895, buy share 0.547; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 1370 to 1384, POC 1383.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1383.0, value 1378 to 1404
-- TPO: POC 1381.0, value 1376 to 1398; Initial Balance 1378.6 to 1391.0, extension both; single prints -; excess high, excess low
+## CHOLAHLDNG · close 1415.0
+- Volume profile (derived): POC 1423.0, value 1410 to 1424; high-volume [1413.0], low-volume [1419.0]
+- VWAP 1415.3 (bands 1407.37 to 1423.22); price is -0.04 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 159, buy share 0.501
+- Yesterday's value 1380 to 1406, POC 1401.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1423.0, value 1382 to 1424
+- TPO: POC 1403.0, value 1398 to 1416; Initial Balance 1399.0 to 1421.0, extension both; single prints -; poor high, poor low
 
-## CIEINDIA · close 388.0
-- Volume profile (derived): POC 389.75, value 387.5 to 391.0; high-volume -, low-volume -
-- VWAP 389.67 (bands 388.38 to 390.97); price is -1.29 sd from VWAP, state: lost for 20 min
-- Delta (estimate): cumulative 52510, buy share 0.689
-- Yesterday's value 394.5 to 398.0, POC 395.75. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 401.75, value 395.5 to 414.0
-- TPO: POC 389.25, value 388.0 to 391.5; Initial Balance 388.4 to 393.8, extension down; single prints -; poor high, excess low
+## CIEINDIA · close 396.0
+- Volume profile (derived): POC 391.25, value 390.0 to 395.5; high-volume [395.25], low-volume -
+- VWAP 393.79 (bands 391.77 to 395.81); price is 1.09 sd from VWAP, state: above for 88 min
+- Delta (estimate): cumulative 63021, buy share 0.639
+- Yesterday's value 387.5 to 391.0, POC 389.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 401.75, value 393.5 to 411.0
+- TPO: POC 391.25, value 390.0 to 395.5; Initial Balance 387.75 to 395.4, extension up; single prints -; poor high, excess low
 
-## CIPLA · close 1497.0
-- Volume profile (derived): POC 1495.0, value 1490 to 1504; high-volume -, low-volume -
-- VWAP 1495.46 (bands 1489.02 to 1501.89); price is 0.24 sd from VWAP, state: reclaimed for 27 min
-- Delta (estimate): cumulative -111890, buy share 0.478
-- Yesterday's value 1458 to 1480, POC 1471.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1445.0, value 1432 to 1470
-- TPO: POC 1495.0, value 1486 to 1504; Initial Balance 1468.0 to 1508.2, extension none; single prints -; poor high, excess low
+## CIPLA · close 1496.0
+- Volume profile (derived): POC 1511.0, value 1498 to 1516; high-volume [1497.0], low-volume -
+- VWAP 1505.14 (bands 1497.61 to 1512.68); price is -1.21 sd from VWAP, state: below for 204 min
+- Delta (estimate): cumulative -22545, buy share 0.494
+- Yesterday's value 1490 to 1504, POC 1495.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1445.0, value 1432 to 1494
+- TPO: POC 1499.0, value 1494 to 1512; Initial Balance 1486.4 to 1500.9, extension up; single prints -; poor high, excess low
 
-## CLEAN · close 668.0
-- Volume profile (derived): POC 670.5, value 666 to 679; high-volume [673.5, 678.5], low-volume [671.5, 676.5]
-- VWAP 674.51 (bands 669.53 to 679.49); price is -1.31 sd from VWAP, state: below for 280 min
-- Delta (estimate): cumulative -26403, buy share 0.421
-- Yesterday's value 666 to 671, POC 668.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 672.5, value 668 to 679
-- TPO: POC 673.5, value 669 to 680; Initial Balance 669.0 to 685.4, extension down; single prints -; excess high, poor low
+## CLEAN · close 676.0
+- Volume profile (derived): POC 683.5, value 675 to 688; high-volume [677.5, 680.5, 691.5], low-volume -
+- VWAP 682.65 (bands 677.07 to 688.23); price is -1.19 sd from VWAP, state: below for 104 min
+- Delta (estimate): cumulative -38046, buy share 0.446
+- Yesterday's value 666 to 679, POC 670.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 677.5, value 667 to 684
+- TPO: POC 683.5, value 675 to 688; Initial Balance 669.0 to 678.75, extension up; single prints -; excess high, poor low
 
-## COALINDIA · close 390.5
-- Volume profile (derived): POC 390.25, value 390.0 to 391.5; high-volume -, low-volume -
-- VWAP 390.47 (bands 389.86 to 391.08); price is 0.05 sd from VWAP, state: reclaimed for 3 min
-- Delta (estimate): cumulative -1391562, buy share 0.409
-- Yesterday's value 388.0 to 390.5, POC 389.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 390.75, value 388.5 to 394.0
-- TPO: POC 390.25, value 389.0 to 391.5; Initial Balance 388.15 to 390.5, extension up; single prints -; poor high, poor low
+## COALINDIA · close 390.2
+- Volume profile (derived): POC 391.25, value 390.0 to 392.5; high-volume -, low-volume -
+- VWAP 390.84 (bands 390.16 to 391.51); price is -0.94 sd from VWAP, state: below for 132 min
+- Delta (estimate): cumulative 813656, buy share 0.56; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 390.0 to 391.5, POC 390.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 391.25, value 389.0 to 391.5
+- TPO: POC 390.25, value 390.0 to 392.5; Initial Balance 389.4 to 391.95, extension both; single prints -; poor high, poor low
 
-## COCHINSHIP · close 1133.6
-- Volume profile (derived): POC 1129.0, value 1128 to 1134; high-volume -, low-volume -
-- VWAP 1130.3 (bands 1127.78 to 1132.83); price is 1.31 sd from VWAP, state: above for 85 min
-- Delta (estimate): cumulative 49050, buy share 0.562
-- Yesterday's value 1128 to 1138, POC 1133.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1133.0, value 1128 to 1150
-- TPO: POC 1131.0, value 1126 to 1136; Initial Balance 1122.8 to 1136.0, extension down; single prints -; poor high, poor low
+## COCHINSHIP · close 1140.5
+- Volume profile (derived): POC 1143.0, value 1138 to 1152; high-volume -, low-volume -
+- VWAP 1146.17 (bands 1141.26 to 1151.09); price is -1.15 sd from VWAP, state: below for 97 min
+- Delta (estimate): cumulative 62822, buy share 0.545
+- Yesterday's value 1128 to 1134, POC 1129.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1133.0, value 1128 to 1146
+- TPO: POC 1145.0, value 1140 to 1150; Initial Balance 1132.5 to 1158.3, extension none; single prints -; excess high, excess low
 
-## COFORGE · close 2248.9
-- Volume profile (derived): POC 2242.5, value 2200 to 2255; high-volume [2192.5, 2217.5], low-volume -
-- VWAP 2217.2 (bands 2194.67 to 2239.73); price is 1.41 sd from VWAP, state: above for 277 min
-- Delta (estimate): cumulative 148407, buy share 0.516; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 2095 to 2120, POC 2117.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 2057.5, value 2035 to 2190
-- TPO: POC 2237.5, value 2195 to 2250; Initial Balance 2133.0 to 2219.8, extension up; single prints -; poor high, excess low
+## COFORGE · close 2256.2
+- Volume profile (derived): POC 2257.5, value 2245 to 2280; high-volume -, low-volume [2247.5]
+- VWAP 2253.12 (bands 2234.56 to 2271.68); price is 0.17 sd from VWAP, state: reclaimed for 6 min
+- Delta (estimate): cumulative 57154, buy share 0.513
+- Yesterday's value 2200 to 2255, POC 2242.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 2057.5, value 2035 to 2230
+- TPO: POC 2262.5, value 2240 to 2275; Initial Balance 2209.0 to 2249.8, extension up; single prints -; poor high, excess low
 
-## COHANCE · close 550.5
-- Volume profile (derived): POC 550.5, value 538 to 557; high-volume [535.5, 546.5], low-volume [540.5]
-- VWAP 544.04 (bands 535.94 to 552.14); price is 0.8 sd from VWAP, state: above for 347 min
-- Delta (estimate): cumulative 193212, buy share 0.52
-- Yesterday's value 509 to 520, POC 511.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 522.5, value 510 to 533
-- TPO: POC 548.5, value 534 to 557; Initial Balance 517.65 to 539.8, extension up; single prints [[540, 543]]; poor high, excess low
+## COHANCE · close 553.3
+- Volume profile (derived): POC 556.5, value 550 to 563; high-volume [561.5], low-volume -
+- VWAP 557.37 (bands 551.51 to 563.23); price is -0.69 sd from VWAP, state: lost for 7 min
+- Delta (estimate): cumulative 110979, buy share 0.525
+- Yesterday's value 538 to 557, POC 550.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 522.5, value 510 to 535
+- TPO: POC 556.5, value 550 to 563; Initial Balance 544.05 to 571.5, extension none; single prints -; excess high, poor low
 
 ## COLPAL · close 1730.0
-- Volume profile (derived): POC 1731.0, value 1726 to 1744; high-volume [1739.0], low-volume -
-- VWAP 1738.48 (bands 1731.6 to 1745.36); price is -1.23 sd from VWAP, state: below for 228 min
-- Delta (estimate): cumulative -15280, buy share 0.466
-- Yesterday's value 1736 to 1750, POC 1745.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1747.0, value 1726 to 1780
-- TPO: POC 1739.0, value 1734 to 1752; Initial Balance 1736.0 to 1753.4, extension down; single prints -; poor high, poor low
+- Volume profile (derived): POC 1729.0, value 1724 to 1750; high-volume [1745.0], low-volume [1733.0, 1739.0]
+- VWAP 1741.05 (bands 1731.16 to 1750.95); price is -1.12 sd from VWAP, state: below for 214 min
+- Delta (estimate): cumulative 29391, buy share 0.603
+- Yesterday's value 1726 to 1744, POC 1731.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1747.0, value 1726 to 1756
+- TPO: POC 1747.0, value 1738 to 1760; Initial Balance 1734.1 to 1755.7, extension both; single prints -; poor high, poor low
 
-## CONCOR · close 410.0
-- Volume profile (derived): POC 409.75, value 409.5 to 413.0; high-volume -, low-volume -
-- VWAP 410.83 (bands 409.45 to 412.21); price is -0.6 sd from VWAP, state: below for 198 min
-- Delta (estimate): cumulative -118212, buy share 0.437
-- Yesterday's value 408.0 to 413.5, POC 410.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 405.75, value 404.5 to 416.0
-- TPO: POC 410.25, value 410.0 to 413.5; Initial Balance 410.15 to 414.0, extension both; single prints -; poor high, excess low
+## CONCOR · close 406.45
+- Volume profile (derived): POC 411.25, value 408.0 to 413.5; high-volume [406.25], low-volume [409.75]
+- VWAP 410.3 (bands 408.14 to 412.46); price is -1.78 sd from VWAP, state: below for 342 min
+- Delta (estimate): cumulative -331570, buy share 0.453
+- Yesterday's value 409.5 to 413.0, POC 409.75. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 411.25, value 406.0 to 414.5
+- TPO: POC 410.25, value 408.0 to 413.5; Initial Balance 410.0 to 415.25, extension down; single prints -; poor high, poor low
 
-## CONCORDBIO · close 560.0
-- Volume profile (derived): POC 549.5, value 545 to 550; high-volume -, low-volume -
-- VWAP 549.86 (bands 546.38 to 553.34); price is 2.91 sd from VWAP, state: above for 77 min
-- Delta (estimate): cumulative 572164, buy share 0.732
-- Yesterday's value 566 to 571, POC 568.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 549.5, value 545 to 574
-- TPO: POC 547.5, value 545 to 558; Initial Balance 551.0 to 567.4, extension down; single prints -; excess high, poor low
+## CONCORDBIO · close 572.0
+- Volume profile (derived): POC 570.5, value 566 to 579; high-volume [562.5], low-volume -
+- VWAP 569.02 (bands 563.57 to 574.48); price is 0.55 sd from VWAP, state: above for 248 min
+- Delta (estimate): cumulative 12705, buy share 0.524
+- Yesterday's value 545 to 550, POC 549.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 549.5, value 543 to 574
+- TPO: POC 571.5, value 561 to 574; Initial Balance 555.0 to 571.8, extension up; single prints -; excess high, excess low
 
-## COROMANDEL · close 1975.4
-- Volume profile (derived): POC 1975.0, value 1970 to 1992; high-volume [1995.0], low-volume -
-- VWAP 1981.27 (bands 1971.32 to 1991.21); price is -0.59 sd from VWAP, state: below for 304 min
-- Delta (estimate): cumulative -15027, buy share 0.443
-- Yesterday's value 1936 to 1954, POC 1941.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1951.0, value 1902 to 1964
-- TPO: POC 1975.0, value 1970 to 1992; Initial Balance 1952.0 to 2003.0, extension none; single prints -; poor high, excess low
+## COROMANDEL · close 1985.0
+- Volume profile (derived): POC 1983.0, value 1974 to 2008; high-volume [1997.0, 2013.0], low-volume [1989.0]
+- VWAP 1998.14 (bands 1985.49 to 2010.79); price is -1.04 sd from VWAP, state: below for 336 min
+- Delta (estimate): cumulative 8026, buy share 0.521
+- Yesterday's value 1970 to 1992, POC 1975.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1913.0, value 1892 to 1986
+- TPO: POC 1985.0, value 1976 to 2002; Initial Balance 1980.6 to 2018.8, extension down; single prints -; poor high, poor low
 
-## CPPLUS · close 4218.2
-- Volume profile (derived): POC 4232.5, value 4190 to 4245; high-volume [4202.5], low-volume -
-- VWAP 4213.79 (bands 4185.07 to 4242.52); price is 0.15 sd from VWAP, state: above for 204 min
-- Delta (estimate): cumulative 7701, buy share 0.54
-- Yesterday's value 4185 to 4250, POC 4197.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 4272.5, value 4230 to 4365
-- TPO: POC 4232.5, value 4190 to 4245; Initial Balance 4123.0 to 4212.7, extension up; single prints -; poor high, excess low
+## CPPLUS · close 4545.0
+- Volume profile (derived): POC 4527.5, value 4435 to 4550; high-volume [4462.5, 4502.5], low-volume [4477.5]
+- VWAP 4450.6 (bands 4367.58 to 4533.62); price is 1.14 sd from VWAP, state: above for 277 min
+- Delta (estimate): cumulative 96984, buy share 0.616
+- Yesterday's value 4190 to 4245, POC 4232.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 4527.5, value 4275 to 4550
+- TPO: POC 4272.5, value 4230 to 4455; Initial Balance 4225.6 to 4290.0, extension up; single prints [[4320, 4360], [4370, 4385], [4410, 4435], [4475, 4485], [4505, 4520]]; poor high, poor low
 
-## CRAFTSMAN · close 12363.0
-- Volume profile (derived): POC 12312.5, value 12300 to 12425; high-volume -, low-volume -
-- VWAP 12329.37 (bands 12264.98 to 12393.76); price is 0.52 sd from VWAP, state: above for 117 min
-- Delta (estimate): cumulative 1394, buy share 0.535
-- Yesterday's value 12225 to 12550, POC 12487.5. Open was inside value: balance: opened and stayed in yesterday's value
+## CRAFTSMAN · close 12533.0
+- Volume profile (derived): POC 12562.5, value 12500 to 12625; high-volume -, low-volume -
+- VWAP 12545.95 (bands 12511.14 to 12580.75); price is -0.37 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -341, buy share 0.491
+- Yesterday's value 12300 to 12425, POC 12312.5. Open was inside value: breakout above yesterday's value
 - 5-day composite: POC 12287.5, value 12175 to 12400
-- TPO: POC 12337.5, value 12275 to 12400; Initial Balance 12121.0 to 12424.0, extension none; single prints -; poor high, excess low
+- TPO: POC 12537.5, value 12475 to 12600; Initial Balance 12363.0 to 12625.0, extension none; single prints -; poor high, excess low
 
-## CREDITACC · close 931.0
-- Volume profile (derived): POC 930.5, value 928 to 933; high-volume -, low-volume -
-- VWAP 933.22 (bands 926.49 to 939.95); price is -0.33 sd from VWAP, state: below for 368 min
-- Delta (estimate): cumulative -5649, buy share 0.493
-- Yesterday's value 935 to 944, POC 937.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 959.5, value 937 to 994
-- TPO: POC 930.5, value 928 to 941; Initial Balance 930.35 to 951.0, extension down; single prints -; excess high, poor low
+## CREDITACC · close 937.5
+- Volume profile (derived): POC 939.5, value 937 to 948; high-volume -, low-volume [947.5]
+- VWAP 943.21 (bands 938.28 to 948.14); price is -1.16 sd from VWAP, state: below for 309 min
+- Delta (estimate): cumulative -13076, buy share 0.476
+- Yesterday's value 928 to 933, POC 930.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 959.5, value 937 to 986
+- TPO: POC 939.5, value 937 to 948; Initial Balance 935.0 to 954.95, extension none; single prints -; excess high, poor low
 
-## CRISIL · close 3940.0
-- Volume profile (derived): POC 3937.5, value 3935 to 3950; high-volume -, low-volume -
-- VWAP 3940.8 (bands 3935.67 to 3945.94); price is -0.16 sd from VWAP, state: lost for 23 min
-- Delta (estimate): cumulative -2543, buy share 0.449
-- Yesterday's value 3895 to 3950, POC 3927.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 3942.5, value 3920 to 3975
-- TPO: POC 3937.5, value 3925 to 3950; Initial Balance 3910.4 to 3956.1, extension none; single prints -; poor high, excess low
+## CRISIL · close 3894.0
+- Volume profile (derived): POC 3902.5, value 3890 to 3905; high-volume -, low-volume -
+- VWAP 3901.47 (bands 3898.4 to 3904.55); price is -2.43 sd from VWAP, state: below for 75 min
+- Delta (estimate): cumulative -6307, buy share 0.448
+- Yesterday's value 3935 to 3950, POC 3937.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 3902.5, value 3890 to 3945
+- TPO: POC 3902.5, value 3890 to 3915; Initial Balance 3897.0 to 3949.5, extension down; single prints -; excess high, poor low
 
-## CROMPTON · close 194.95
-- Volume profile (derived): POC 195.12, value 194.5 to 195.75; high-volume -, low-volume -
-- VWAP 195.03 (bands 194.39 to 195.68); price is -0.13 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 79158, buy share 0.509
-- Yesterday's value 190.5 to 192.75, POC 192.12. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 194.12, value 190.0 to 199.25
-- TPO: POC 194.88, value 193.75 to 195.5; Initial Balance 192.21 to 196.87, extension none; single prints -; excess high, excess low
+## CROMPTON · close 194.65
+- Volume profile (derived): POC 201.62, value 198.0 to 205.75; high-volume [195.12, 200.62], low-volume [199.88]
+- VWAP 200.28 (bands 197.16 to 203.4); price is -1.8 sd from VWAP, state: below for 320 min
+- Delta (estimate): cumulative -433621, buy share 0.487
+- Yesterday's value 194.5 to 195.75, POC 195.12. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 194.12, value 190.0 to 200.75
+- TPO: POC 197.62, value 194.5 to 201.25; Initial Balance 194.69 to 206.2, extension down; single prints -; excess high, poor low
 
-## CUB · close 218.34
-- Volume profile (derived): POC 217.88, value 217.75 to 220.0; high-volume [219.88], low-volume -
-- VWAP 218.69 (bands 217.5 to 219.87); price is -0.29 sd from VWAP, state: below for 115 min
-- Delta (estimate): cumulative 68594, buy share 0.506
-- Yesterday's value 210.75 to 218.5, POC 211.88. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 211.88, value 211.25 to 228.0
-- TPO: POC 218.38, value 217.25 to 220.0; Initial Balance 213.43 to 221.6, extension none; single prints -; excess high, excess low
+## CUB · close 215.0
+- Volume profile (derived): POC 218.38, value 215.25 to 219.5; high-volume [215.62], low-volume [216.38]
+- VWAP 217.71 (bands 215.76 to 219.66); price is -1.39 sd from VWAP, state: below for 352 min
+- Delta (estimate): cumulative -706785, buy share 0.397
+- Yesterday's value 217.75 to 220.0, POC 217.88. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 211.88, value 211.25 to 224.5
+- TPO: POC 218.12, value 217.0 to 220.25; Initial Balance 217.4 to 221.99, extension down; single prints [[216.25, 217.0]]; excess high, excess low
 
-## CUMMINSIND · close 4320.0
-- Volume profile (derived): POC 4302.5, value 4290 to 4315; high-volume -, low-volume -
-- VWAP 4298.24 (bands 4287.71 to 4308.78); price is 2.07 sd from VWAP, state: above for 117 min
-- Delta (estimate): cumulative 9053, buy share 0.522
-- Yesterday's value 4320 to 4355, POC 4352.5. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 4352.5, value 4260 to 4355
-- TPO: POC 4302.5, value 4280 to 4315; Initial Balance 4262.0 to 4337.2, extension none; single prints -; excess high, excess low
+## CUMMINSIND · close 4307.1
+- Volume profile (derived): POC 4357.5, value 4315 to 4360; high-volume [4317.5], low-volume -
+- VWAP 4337.28 (bands 4321.53 to 4353.04); price is -1.92 sd from VWAP, state: below for 83 min
+- Delta (estimate): cumulative -30773, buy share 0.457
+- Yesterday's value 4290 to 4315, POC 4302.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 4352.5, value 4290 to 4355
+- TPO: POC 4337.5, value 4315 to 4360; Initial Balance 4306.3 to 4340.0, extension up; single prints -; poor high, poor low
 
-## CUPID · close 453.95
-- Volume profile (derived): POC 451.25, value 449.0 to 453.5; high-volume [449.25], low-volume -
-- VWAP 450.72 (bands 448.63 to 452.82); price is 1.54 sd from VWAP, state: above for 251 min
-- Delta (estimate): cumulative 7619676, buy share 0.698
-- Yesterday's value 435.5 to 441.0, POC 439.75. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 451.25, value 428.0 to 454.5
-- TPO: POC 451.75, value 447.5 to 454.0; Initial Balance 438.0 to 451.0, extension up; single prints -; poor high, excess low
+## CUPID · close 444.55
+- Volume profile (derived): POC 443.75, value 442.5 to 454.0; high-volume -, low-volume [447.75, 451.75]
+- VWAP 449.15 (bands 443.65 to 454.65); price is -0.84 sd from VWAP, state: below for 362 min
+- Delta (estimate): cumulative 438720, buy share 0.517
+- Yesterday's value 449.0 to 453.5, POC 451.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 451.25, value 435.0 to 459.5
+- TPO: POC 445.75, value 442.5 to 451.0; Initial Balance 447.1 to 459.25, extension down; single prints -; excess high, poor low
 
-## CYIENT · close 1380.1
-- Volume profile (derived): POC 1347.0, value 1334 to 1380; high-volume [1377.0, 1385.0], low-volume [1357.0]
-- VWAP 1362.68 (bands 1345.75 to 1379.61); price is 1.03 sd from VWAP, state: above for 190 min
-- Delta (estimate): cumulative 113802, buy share 0.562
-- Yesterday's value 1314 to 1336, POC 1331.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1323.0, value 1274 to 1336
-- TPO: POC 1349.0, value 1340 to 1378; Initial Balance 1333.8 to 1363.0, extension up; single prints -; poor high, excess low
+## CYIENT · close 1415.0
+- Volume profile (derived): POC 1427.0, value 1410 to 1432; high-volume [1413.0], low-volume -
+- VWAP 1418.32 (bands 1406.21 to 1430.44); price is -0.27 sd from VWAP, state: lost for 9 min
+- Delta (estimate): cumulative 55373, buy share 0.518
+- Yesterday's value 1334 to 1380, POC 1347.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1323.0, value 1270 to 1352
+- TPO: POC 1397.0, value 1388 to 1426; Initial Balance 1382.1 to 1434.1, extension up; single prints -; excess high, excess low
 
-## DABUR · close 407.1
-- Volume profile (derived): POC 407.25, value 406.0 to 409.5; high-volume -, low-volume -
-- VWAP 408.25 (bands 407.04 to 409.45); price is -0.95 sd from VWAP, state: below for 227 min
-- Delta (estimate): cumulative 92944, buy share 0.556; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 405.5 to 410.0, POC 407.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 407.75, value 406.5 to 413.0
-- TPO: POC 408.25, value 407.0 to 410.5; Initial Balance 406.1 to 412.0, extension none; single prints -; excess high, poor low
+## DABUR · close 407.2
+- Volume profile (derived): POC 410.75, value 409.5 to 416.0; high-volume [407.25, 413.25, 414.75], low-volume -
+- VWAP 411.17 (bands 408.47 to 413.87); price is -1.47 sd from VWAP, state: below for 219 min
+- Delta (estimate): cumulative -1091, buy share 0.5; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 406.0 to 409.5, POC 407.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 407.75, value 406.5 to 412.0
+- TPO: POC 411.25, value 409.0 to 415.5; Initial Balance 408.15 to 413.65, extension both; single prints -; poor high, poor low
 
-## DALBHARAT · close 1441.0
-- Volume profile (derived): POC 1445.0, value 1436 to 1458; high-volume [1465.0], low-volume [1457.0]
-- VWAP 1451.96 (bands 1442.59 to 1461.33); price is -1.17 sd from VWAP, state: below for 252 min
-- Delta (estimate): cumulative -33841, buy share 0.451
-- Yesterday's value 1448 to 1462, POC 1461.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1465.0, value 1448 to 1482
-- TPO: POC 1445.0, value 1440 to 1458; Initial Balance 1442.1 to 1457.0, extension both; single prints -; excess high, poor low
+## DALBHARAT · close 1424.2
+- Volume profile (derived): POC 1451.0, value 1426 to 1456; high-volume [1425.0, 1431.0], low-volume [1437.0]
+- VWAP 1439.37 (bands 1427.8 to 1450.95); price is -1.31 sd from VWAP, state: below for 210 min
+- Delta (estimate): cumulative -73539, buy share 0.38
+- Yesterday's value 1436 to 1458, POC 1445.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1451.0, value 1442 to 1476
+- TPO: POC 1451.0, value 1430 to 1460; Initial Balance 1441.6 to 1457.9, extension both; single prints [[1436, 1440]]; poor high, poor low
 
-## DATAPATTNS · close 4375.0
-- Volume profile (derived): POC 4372.5, value 4310 to 4405; high-volume [4312.5], low-volume [4332.5]
-- VWAP 4346.23 (bands 4310.6 to 4381.85); price is 0.81 sd from VWAP, state: above for 205 min
-- Delta (estimate): cumulative 42448, buy share 0.543
-- Yesterday's value 4385 to 4450, POC 4407.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 4437.5, value 4375 to 4470
-- TPO: POC 4367.5, value 4315 to 4410; Initial Balance 4284.0 to 4434.0, extension none; single prints -; excess high, excess low
+## DATAPATTNS · close 4805.0
+- Volume profile (derived): POC 4827.5, value 4815 to 4960; high-volume [4842.5, 4897.5, 4942.5, 4972.5], low-volume [4832.5]
+- VWAP 4889.29 (bands 4823.78 to 4954.8); price is -1.29 sd from VWAP, state: below for 258 min
+- Delta (estimate): cumulative 410575, buy share 0.542
+- Yesterday's value 4310 to 4405, POC 4372.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 4827.5, value 4745 to 4990
+- TPO: POC 4842.5, value 4820 to 4975; Initial Balance 4655.0 to 4992.0, extension none; single prints -; poor high, excess low
 
-## DEEPAKFERT · close 1512.4
-- Volume profile (derived): POC 1509.0, value 1504 to 1518; high-volume [1517.0], low-volume -
-- VWAP 1512.67 (bands 1506.78 to 1518.57); price is -0.05 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 64894, buy share 0.671
-- Yesterday's value 1514 to 1528, POC 1519.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1521.0, value 1508 to 1530
-- TPO: POC 1511.0, value 1506 to 1520; Initial Balance 1508.1 to 1534.0, extension down; single prints -; excess high, poor low
+## DEEPAKFERT · close 1519.9
+- Volume profile (derived): POC 1535.0, value 1526 to 1548; high-volume -, low-volume -
+- VWAP 1531.56 (bands 1520.81 to 1542.32); price is -1.08 sd from VWAP, state: below for 217 min
+- Delta (estimate): cumulative 82950, buy share 0.62
+- Yesterday's value 1504 to 1518, POC 1509.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1533.0, value 1512 to 1538
+- TPO: POC 1533.0, value 1516 to 1546; Initial Balance 1513.8 to 1543.8, extension both; single prints -; excess high, poor low
 
-## DEEPAKNTR · close 1619.6
-- Volume profile (derived): POC 1599.0, value 1590 to 1616; high-volume [1621.0], low-volume [1611.0]
-- VWAP 1606.47 (bands 1596.84 to 1616.11); price is 1.36 sd from VWAP, state: reclaimed for 20 min
-- Delta (estimate): cumulative 672, buy share 0.502
-- Yesterday's value 1582 to 1608, POC 1603.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1599.0, value 1578 to 1616
-- TPO: POC 1599.0, value 1590 to 1608; Initial Balance 1583.1 to 1609.7, extension up; single prints -; excess high, excess low
+## DEEPAKNTR · close 1622.0
+- Volume profile (derived): POC 1631.0, value 1626 to 1640; high-volume [1637.0], low-volume -
+- VWAP 1631.74 (bands 1626.81 to 1636.67); price is -1.98 sd from VWAP, state: lost for 20 min
+- Delta (estimate): cumulative 1282, buy share 0.503
+- Yesterday's value 1590 to 1616, POC 1599.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1599.0, value 1578 to 1628
+- TPO: POC 1631.0, value 1626 to 1640; Initial Balance 1609.1 to 1638.8, extension up; single prints -; poor high, excess low
 
-## DELHIVERY · close 460.25
-- Volume profile (derived): POC 462.25, value 459.0 to 463.5; high-volume [456.25, 459.75], low-volume -
-- VWAP 459.84 (bands 456.94 to 462.74); price is 0.14 sd from VWAP, state: above for 251 min
-- Delta (estimate): cumulative -105908, buy share 0.477; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 459.0 to 461.5, POC 460.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 459.75, value 455.5 to 463.0
-- TPO: POC 459.25, value 455.0 to 462.5; Initial Balance 455.2 to 460.0, extension both; single prints -; poor high, excess low
+## DELHIVERY · close 463.85
+- Volume profile (derived): POC 466.25, value 464.0 to 473.5; high-volume [475.25], low-volume [472.25]
+- VWAP 469.4 (bands 465.71 to 473.1); price is -1.5 sd from VWAP, state: below for 336 min
+- Delta (estimate): cumulative -308871, buy share 0.431
+- Yesterday's value 459.0 to 463.5, POC 462.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 459.75, value 453.5 to 464.0
+- TPO: POC 466.75, value 464.5 to 471.0; Initial Balance 461.0 to 476.5, extension none; single prints -; excess high, excess low
 
-## DEVYANI · close 127.18
-- Volume profile (derived): POC 127.12, value 124.5 to 127.25; high-volume [124.12], low-volume [124.88, 126.12]
-- VWAP 125.92 (bands 124.64 to 127.19); price is 0.99 sd from VWAP, state: above for 61 min
-- Delta (estimate): cumulative -22366, buy share 0.487; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 123.5 to 125.75, POC 124.12. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 124.12, value 121.5 to 128.75
-- TPO: POC 124.38, value 123.75 to 126.5; Initial Balance 124.41 to 126.26, extension both; single prints -; poor high, poor low
+## DEVYANI · close 126.65
+- Volume profile (derived): POC 126.62, value 126.0 to 127.75; high-volume [127.38], low-volume -
+- VWAP 126.89 (bands 126.11 to 127.66); price is -0.31 sd from VWAP, state: below for 327 min
+- Delta (estimate): cumulative -70045, buy share 0.441
+- Yesterday's value 124.5 to 127.25, POC 127.12. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 124.12, value 122.5 to 127.75
+- TPO: POC 127.12, value 126.0 to 127.75; Initial Balance 126.8 to 128.81, extension down; single prints -; excess high, excess low
 
-## DIVISLAB · close 12825.0
-- Volume profile (derived): POC 12787.5, value 12725 to 12850; high-volume -, low-volume -
-- VWAP 12778.11 (bands 12744.94 to 12811.29); price is 1.41 sd from VWAP, state: above for 50 min
-- Delta (estimate): cumulative -61205, buy share 0.443
-- Yesterday's value 12775 to 12900, POC 12837.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 12787.5, value 12325 to 12950
-- TPO: POC 12787.5, value 12725 to 12850; Initial Balance 12694.0 to 12884.0, extension down; single prints -; poor high, poor low
+## DIVISLAB · close 12691.0
+- Volume profile (derived): POC 12712.5, value 12700 to 12925; high-volume [12862.5, 12937.5], low-volume [12762.5]
+- VWAP 12831.23 (bands 12745.18 to 12917.27); price is -1.63 sd from VWAP, state: below for 255 min
+- Delta (estimate): cumulative -36375, buy share 0.469; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 12725 to 12850, POC 12787.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 12787.5, value 12425 to 13000
+- TPO: POC 12837.5, value 12775 to 12950; Initial Balance 12782.0 to 12989.0, extension both; single prints -; poor high, poor low
 
-## DIXON · close 13459.0
-- Volume profile (derived): POC 13462.5, value 13050 to 13500; high-volume [12787.5, 13287.5], low-volume [13112.5]
-- VWAP 13193.52 (bands 12949.39 to 13437.64); price is 1.09 sd from VWAP, state: above for 277 min
-- Delta (estimate): cumulative 3837, buy share 0.503; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 12675 to 12850, POC 12787.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 13312.5, value 12800 to 13475
-- TPO: POC 13412.5, value 12900 to 13500; Initial Balance 12700.0 to 12964.0, extension up; single prints [[12975, 13125]]; poor high, poor low
+## DIXON · close 13613.0
+- Volume profile (derived): POC 13612.5, value 13500 to 13725; high-volume [13737.5], low-volume [13687.5]
+- VWAP 13638.08 (bands 13551.79 to 13724.37); price is -0.29 sd from VWAP, state: below for 40 min
+- Delta (estimate): cumulative 21780, buy share 0.527
+- Yesterday's value 13050 to 13500, POC 13462.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 12787.5, value 12625 to 13400
+- TPO: POC 13612.5, value 13500 to 13725; Initial Balance 13453.0 to 13668.0, extension up; single prints -; poor high, poor low
 
-## DLF · close 781.4
-- Volume profile (derived): POC 780.5, value 778 to 785; high-volume -, low-volume -
-- VWAP 783.28 (bands 779.87 to 786.7); price is -0.55 sd from VWAP, state: below for 341 min
-- Delta (estimate): cumulative 231429, buy share 0.578
-- Yesterday's value 780 to 793, POC 784.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 794.5, value 780 to 797
-- TPO: POC 781.5, value 779 to 788; Initial Balance 783.05 to 796.85, extension down; single prints -; excess high, poor low
+## DLF · close 799.0
+- Volume profile (derived): POC 799.5, value 797 to 808; high-volume [803.5, 806.5], low-volume -
+- VWAP 800.35 (bands 795.29 to 805.41); price is -0.27 sd from VWAP, state: below for 136 min
+- Delta (estimate): cumulative 207371, buy share 0.547
+- Yesterday's value 778 to 785, POC 780.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 794.5, value 784 to 801
+- TPO: POC 799.5, value 795 to 808; Initial Balance 784.0 to 799.95, extension up; single prints -; poor high, excess low
 
-## DMART · close 3506.2
-- Volume profile (derived): POC 3537.5, value 3505 to 3540; high-volume [3512.5], low-volume -
-- VWAP 3525.83 (bands 3513.16 to 3538.5); price is -1.55 sd from VWAP, state: below for 111 min
-- Delta (estimate): cumulative -28406, buy share 0.437; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 3545 to 3580, POC 3557.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 3552.5, value 3510 to 3575
-- TPO: POC 3537.5, value 3515 to 3550; Initial Balance 3531.9 to 3579.8, extension down; single prints -; excess high, poor low
+## DMART · close 3492.9
+- Volume profile (derived): POC 3487.5, value 3485 to 3520; high-volume [3507.5], low-volume -
+- VWAP 3504.7 (bands 3490.77 to 3518.63); price is -0.85 sd from VWAP, state: below for 150 min
+- Delta (estimate): cumulative 5040, buy share 0.512
+- Yesterday's value 3505 to 3540, POC 3537.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 3552.5, value 3500 to 3555
+- TPO: POC 3507.5, value 3495 to 3530; Initial Balance 3492.6 to 3525.4, extension both; single prints -; excess high, poor low
 
-## DOMS · close 2350.0
-- Volume profile (derived): POC 2352.5, value 2330 to 2365; high-volume [2307.5], low-volume -
-- VWAP 2337.94 (bands 2311.85 to 2364.04); price is 0.46 sd from VWAP, state: above for 311 min
-- Delta (estimate): cumulative 13417, buy share 0.587
-- Yesterday's value 2240 to 2265, POC 2252.5. Open was inside value: breakout above yesterday's value
+## DOMS · close 2328.0
+- Volume profile (derived): POC 2337.5, value 2305 to 2360; high-volume [2292.5], low-volume [2322.5]
+- VWAP 2324.73 (bands 2305.24 to 2344.21); price is 0.17 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -134, buy share 0.496
+- Yesterday's value 2330 to 2365, POC 2352.5. Open was inside value: breakdown below yesterday's value
 - 5-day composite: POC 2352.5, value 2250 to 2365
-- TPO: POC 2352.5, value 2290 to 2370; Initial Balance 2258.1 to 2288.0, extension both; single prints [[2290, 2300], [2320, 2330]]; poor high, poor low
+- TPO: POC 2337.5, value 2315 to 2350; Initial Balance 2337.1 to 2361.0, extension down; single prints -; excess high, excess low
 
-## DRREDDY · close 1436.0
-- Volume profile (derived): POC 1435.0, value 1422 to 1440; high-volume [1419.0, 1427.0], low-volume -
-- VWAP 1426.25 (bands 1417.95 to 1434.54); price is 1.18 sd from VWAP, state: above for 195 min
-- Delta (estimate): cumulative 611793, buy share 0.56
-- Yesterday's value 1378 to 1392, POC 1387.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1381.0, value 1348 to 1414
-- TPO: POC 1427.0, value 1414 to 1436; Initial Balance 1392.1 to 1426.0, extension up; single prints -; poor high, excess low
+## DRREDDY · close 1446.0
+- Volume profile (derived): POC 1441.0, value 1436 to 1450; high-volume -, low-volume -
+- VWAP 1439.68 (bands 1433.89 to 1445.46); price is 1.09 sd from VWAP, state: above for 62 min
+- Delta (estimate): cumulative 365977, buy share 0.571
+- Yesterday's value 1422 to 1440, POC 1435.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1435.0, value 1382 to 1452
+- TPO: POC 1441.0, value 1432 to 1446; Initial Balance 1421.4 to 1442.0, extension up; single prints -; excess high, excess low
 
-## ECLERX · close 1608.3
-- Volume profile (derived): POC 1611.0, value 1590 to 1620; high-volume -, low-volume -
-- VWAP 1602.74 (bands 1588.14 to 1617.34); price is 0.38 sd from VWAP, state: above for 93 min
-- Delta (estimate): cumulative 18855, buy share 0.548
-- Yesterday's value 1550 to 1588, POC 1563.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1547.0, value 1514 to 1584
-- TPO: POC 1609.0, value 1580 to 1622; Initial Balance 1574.1 to 1613.9, extension both; single prints -; excess high, poor low
+## ECLERX · close 1600.0
+- Volume profile (derived): POC 1601.0, value 1596 to 1606; high-volume -, low-volume -
+- VWAP 1601.93 (bands 1597.54 to 1606.33); price is -0.44 sd from VWAP, state: below for 39 min
+- Delta (estimate): cumulative -13448, buy share 0.427
+- Yesterday's value 1590 to 1620, POC 1611.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1601.0, value 1548 to 1618
+- TPO: POC 1603.0, value 1594 to 1608; Initial Balance 1590.1 to 1615.9, extension up; single prints -; poor high, poor low
 
-## EICHERMOT · close 8100.0
-- Volume profile (derived): POC 8125.0, value 8080 to 8190; high-volume [8155.0, 8195.0], low-volume -
-- VWAP 8138.75 (bands 8098.55 to 8178.96); price is -0.96 sd from VWAP, state: below for 144 min
-- Delta (estimate): cumulative -33330, buy share 0.456
-- Yesterday's value 8080 to 8130, POC 8105.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 8105.0, value 8040 to 8150
-- TPO: POC 8135.0, value 8090 to 8180; Initial Balance 8040.0 to 8163.5, extension up; single prints -; poor high, excess low
+## EICHERMOT · close 8230.0
+- Volume profile (derived): POC 8255.0, value 8210 to 8260; high-volume [8225.0], low-volume -
+- VWAP 8235.82 (bands 8212.71 to 8258.93); price is -0.25 sd from VWAP, state: below for 32 min
+- Delta (estimate): cumulative -1392, buy share 0.498
+- Yesterday's value 8080 to 8190, POC 8125.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 8125.0, value 8040 to 8170
+- TPO: POC 8245.0, value 8200 to 8270; Initial Balance 8160.0 to 8270.0, extension up; single prints -; poor high, excess low
 
-## EIDPARRY · close 666.0
-- Volume profile (derived): POC 667.5, value 665 to 672; high-volume -, low-volume -
-- VWAP 668.5 (bands 665.78 to 671.21); price is -0.92 sd from VWAP, state: below for 303 min
-- Delta (estimate): cumulative 73522, buy share 0.641
-- Yesterday's value 662 to 669, POC 666.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 665.5, value 661 to 670
-- TPO: POC 666.5, value 664 to 669; Initial Balance 663.15 to 673.8, extension down; single prints -; excess high, poor low
+## EIDPARRY · close 665.5
+- Volume profile (derived): POC 665.5, value 663 to 668; high-volume -, low-volume -
+- VWAP 666.02 (bands 664.1 to 667.94); price is -0.27 sd from VWAP, state: below for 307 min
+- Delta (estimate): cumulative 30870, buy share 0.631
+- Yesterday's value 665 to 672, POC 667.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 666.5, value 660 to 669
+- TPO: POC 665.5, value 663 to 668; Initial Balance 664.9 to 671.75, extension down; single prints -; excess high, poor low
 
-## EIHOTEL · close 352.0
-- Volume profile (derived): POC 354.25, value 353.0 to 356.5; high-volume -, low-volume -
-- VWAP 355.24 (bands 353.25 to 357.22); price is -1.63 sd from VWAP, state: below for 359 min
-- Delta (estimate): cumulative 15521, buy share 0.518; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 350.5 to 356.0, POC 350.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 361.75, value 355.5 to 363.0
-- TPO: POC 354.75, value 352.5 to 357.0; Initial Balance 350.0 to 361.65, extension none; single prints -; excess high, excess low
+## EIHOTEL · close 345.45
+- Volume profile (derived): POC 347.75, value 346.5 to 352.0; high-volume [349.75], low-volume -
+- VWAP 349.36 (bands 346.45 to 352.26); price is -1.35 sd from VWAP, state: below for 300 min
+- Delta (estimate): cumulative -40219, buy share 0.459
+- Yesterday's value 353.0 to 356.5, POC 354.25. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 358.75, value 352.5 to 362.0
+- TPO: POC 349.25, value 346.0 to 354.5; Initial Balance 351.0 to 356.9, extension both; single prints -; excess high, excess low
 
-## ELECON · close 436.5
-- Volume profile (derived): POC 435.75, value 433.5 to 437.0; high-volume -, low-volume -
-- VWAP 436.02 (bands 434.13 to 437.91); price is 0.25 sd from VWAP, state: reclaimed for 19 min
-- Delta (estimate): cumulative -16518, buy share 0.454
-- Yesterday's value 439.0 to 444.5, POC 442.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 442.25, value 435.0 to 451.5
-- TPO: POC 436.25, value 433.0 to 437.5; Initial Balance 434.2 to 442.8, extension down; single prints -; excess high, poor low
+## ELECON · close 438.4
+- Volume profile (derived): POC 442.25, value 440.0 to 444.5; high-volume -, low-volume -
+- VWAP 441.7 (bands 439.87 to 443.54); price is -1.8 sd from VWAP, state: below for 211 min
+- Delta (estimate): cumulative 41261, buy share 0.537; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 433.5 to 437.0, POC 435.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 442.25, value 437.0 to 447.5
+- TPO: POC 441.25, value 438.0 to 443.5; Initial Balance 435.6 to 444.3, extension up; single prints -; excess high, excess low
 
-## ELGIEQUIP · close 562.95
-- Volume profile (derived): POC 561.5, value 561 to 566; high-volume [565.5], low-volume -
-- VWAP 563.32 (bands 561.51 to 565.14); price is -0.21 sd from VWAP, state: below for 249 min
-- Delta (estimate): cumulative 9363, buy share 0.567
-- Yesterday's value 566 to 571, POC 568.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 562.5, value 558 to 567
-- TPO: POC 561.5, value 561 to 568; Initial Balance 563.35 to 570.0, extension down; single prints -; excess high, poor low
+## ELGIEQUIP · close 556.3
+- Volume profile (derived): POC 555.5, value 555 to 562; high-volume [560.5], low-volume [558.5]
+- VWAP 558.53 (bands 555.49 to 561.56); price is -0.73 sd from VWAP, state: below for 235 min
+- Delta (estimate): cumulative 51, buy share 0.5
+- Yesterday's value 561 to 566, POC 561.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 561.5, value 559 to 568
+- TPO: POC 560.5, value 556 to 563; Initial Balance 560.05 to 564.4, extension both; single prints -; poor high, excess low
 
-## EMAMILTD · close 420.0
-- Volume profile (derived): POC 419.75, value 415.5 to 421.0; high-volume [418.25], low-volume [415.75]
-- VWAP 417.62 (bands 414.97 to 420.26); price is 0.9 sd from VWAP, state: above for 321 min
-- Delta (estimate): cumulative -10225, buy share 0.482
-- Yesterday's value 417.0 to 421.5, POC 420.25. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 419.75, value 418.5 to 426.0
-- TPO: POC 418.75, value 414.5 to 420.0; Initial Balance 411.85 to 416.85, extension up; single prints -; excess high, excess low
+## EMAMILTD · close 418.0
+- Volume profile (derived): POC 419.75, value 418.5 to 421.0; high-volume -, low-volume -
+- VWAP 419.43 (bands 418.43 to 420.43); price is -1.43 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -133002, buy share 0.413
+- Yesterday's value 415.5 to 421.0, POC 419.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 419.75, value 417.5 to 424.0
+- TPO: POC 419.25, value 417.0 to 420.5; Initial Balance 416.45 to 426.0, extension down; single prints -; excess high, poor low
 
-## EMCURE · close 2232.0
-- Volume profile (derived): POC 2217.5, value 2205 to 2230; high-volume -, low-volume -
-- VWAP 2220.48 (bands 2212.53 to 2228.43); price is 1.45 sd from VWAP, state: above for 78 min
-- Delta (estimate): cumulative 105315, buy share 0.625
-- Yesterday's value 2210 to 2225, POC 2212.5. Open was inside value: breakout above yesterday's value
+## EMCURE · close 2228.9
+- Volume profile (derived): POC 2222.5, value 2210 to 2235; high-volume -, low-volume -
+- VWAP 2222.84 (bands 2216.55 to 2229.12); price is 0.97 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 14720, buy share 0.534; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 2205 to 2230, POC 2217.5. Open was above value: rejection: opened above value, closed back inside or below
 - 5-day composite: POC 2242.5, value 2220 to 2265
-- TPO: POC 2212.5, value 2210 to 2235; Initial Balance 2210.0 to 2239.0, extension down; single prints -; poor high, poor low
+- TPO: POC 2227.5, value 2215 to 2240; Initial Balance 2212.0 to 2259.0, extension none; single prints -; excess high, poor low
 
-## EMMVEE · close 264.0
-- Volume profile (derived): POC 264.75, value 263.5 to 269.0; high-volume -, low-volume [266.25]
-- VWAP 266.72 (bands 264.34 to 269.1); price is -1.14 sd from VWAP, state: below for 339 min
-- Delta (estimate): cumulative -199458, buy share 0.411
-- Yesterday's value 266.0 to 270.5, POC 267.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 269.75, value 264.5 to 273.0
-- TPO: POC 265.25, value 264.0 to 269.5; Initial Balance 265.05 to 271.7, extension down; single prints -; poor high, poor low
+## EMMVEE · close 266.05
+- Volume profile (derived): POC 266.75, value 266.5 to 269.0; high-volume -, low-volume -
+- VWAP 267.44 (bands 266.48 to 268.39); price is -1.46 sd from VWAP, state: below for 74 min
+- Delta (estimate): cumulative -83413, buy share 0.456
+- Yesterday's value 263.5 to 269.0, POC 264.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 269.75, value 265.5 to 271.0
+- TPO: POC 267.25, value 266.0 to 268.5; Initial Balance 264.55 to 269.5, extension up; single prints -; excess high, excess low
 
-## ENDURANCE · close 2504.7
-- Volume profile (derived): POC 2507.5, value 2495 to 2520; high-volume -, low-volume -
-- VWAP 2506.12 (bands 2498.03 to 2514.2); price is -0.18 sd from VWAP, state: lost for 3 min
-- Delta (estimate): cumulative -1651, buy share 0.487
-- Yesterday's value 2520 to 2545, POC 2532.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 2572.5, value 2500 to 2575
-- TPO: POC 2512.5, value 2490 to 2525; Initial Balance 2500.1 to 2548.0, extension down; single prints -; excess high, poor low
+## ENDURANCE · close 2516.2
+- Volume profile (derived): POC 2522.5, value 2520 to 2545; high-volume [2537.5], low-volume -
+- VWAP 2532.33 (bands 2520.62 to 2544.04); price is -1.38 sd from VWAP, state: lost for 3 min
+- Delta (estimate): cumulative -4891, buy share 0.466
+- Yesterday's value 2495 to 2520, POC 2507.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 2572.5, value 2520 to 2575
+- TPO: POC 2537.5, value 2515 to 2550; Initial Balance 2513.0 to 2565.6, extension down; single prints -; poor high, poor low
 
-## ENGINERSIN · close 302.0
-- Volume profile (derived): POC 302.25, value 299.0 to 304.5; high-volume [300.75], low-volume [299.75]
-- VWAP 300.82 (bands 298.44 to 303.19); price is 0.5 sd from VWAP, state: above for 33 min
-- Delta (estimate): cumulative 53825, buy share 0.514
-- Yesterday's value 297.0 to 302.5, POC 299.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 309.25, value 303.0 to 315.5
-- TPO: POC 302.75, value 298.5 to 304.0; Initial Balance 295.25 to 300.75, extension up; single prints -; excess high, excess low
+## ENGINERSIN · close 303.85
+- Volume profile (derived): POC 306.25, value 304.0 to 309.5; high-volume [303.25, 308.25], low-volume -
+- VWAP 306.53 (bands 304.23 to 308.82); price is -1.17 sd from VWAP, state: below for 339 min
+- Delta (estimate): cumulative -118133, buy share 0.478
+- Yesterday's value 299.0 to 304.5, POC 302.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 310.25, value 302.0 to 314.5
+- TPO: POC 305.75, value 303.5 to 309.0; Initial Balance 302.5 to 311.9, extension down; single prints -; poor high, poor low
 
-## ENRIN · close 3279.0
-- Volume profile (derived): POC 3277.5, value 3275 to 3310; high-volume [3307.5], low-volume -
-- VWAP 3293.15 (bands 3279.73 to 3306.56); price is -1.05 sd from VWAP, state: below for 153 min
-- Delta (estimate): cumulative 32202, buy share 0.545
-- Yesterday's value 3320 to 3355, POC 3342.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 3422.5, value 3310 to 3475
-- TPO: POC 3307.5, value 3275 to 3310; Initial Balance 3278.0 to 3349.9, extension down; single prints -; excess high, poor low
+## ENRIN · close 3328.0
+- Volume profile (derived): POC 3322.5, value 3290 to 3335; high-volume [3292.5], low-volume [3307.5]
+- VWAP 3308.76 (bands 3290.22 to 3327.31); price is 1.04 sd from VWAP, state: above for 255 min
+- Delta (estimate): cumulative 5173, buy share 0.509
+- Yesterday's value 3275 to 3310, POC 3277.5. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 3422.5, value 3320 to 3475
+- TPO: POC 3322.5, value 3290 to 3335; Initial Balance 3268.5 to 3297.8, extension up; single prints -; poor high, poor low
 
-## ESCORTS · close 2558.3
-- Volume profile (derived): POC 2552.5, value 2550 to 2575; high-volume [2567.5], low-volume -
-- VWAP 2570.11 (bands 2554.38 to 2585.83); price is -0.75 sd from VWAP, state: below for 366 min
-- Delta (estimate): cumulative -4837, buy share 0.455
-- Yesterday's value 2565 to 2590, POC 2577.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 2632.5, value 2550 to 2735
-- TPO: POC 2572.5, value 2550 to 2585; Initial Balance 2571.7 to 2618.0, extension down; single prints -; excess high, poor low
+## ESCORTS · close 2566.2
+- Volume profile (derived): POC 2622.5, value 2560 to 2635; high-volume [2567.5], low-volume [2582.5, 2597.5, 2612.5]
+- VWAP 2590.81 (bands 2564.54 to 2617.09); price is -0.94 sd from VWAP, state: below for 86 min
+- Delta (estimate): cumulative 4244, buy share 0.523
+- Yesterday's value 2550 to 2575, POC 2552.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 2632.5, value 2560 to 2655
+- TPO: POC 2577.5, value 2545 to 2610; Initial Balance 2546.2 to 2580.0, extension up; single prints -; poor high, poor low
 
-## ETERNAL · close 377.15
-- Volume profile (derived): POC 375.75, value 374.5 to 378.0; high-volume [378.25], low-volume -
-- VWAP 376.07 (bands 374.61 to 377.53); price is 0.74 sd from VWAP, state: reclaimed for 16 min
-- Delta (estimate): cumulative 1223449, buy share 0.555
-- Yesterday's value 371.0 to 373.5, POC 372.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 375.75, value 371.5 to 377.0
-- TPO: POC 375.75, value 373.5 to 378.0; Initial Balance 371.45 to 379.25, extension none; single prints -; excess high, excess low
+## ETERNAL · close 378.2
+- Volume profile (derived): POC 377.75, value 376.5 to 381.0; high-volume -, low-volume -
+- VWAP 378.91 (bands 376.98 to 380.84); price is -0.37 sd from VWAP, state: below for 155 min
+- Delta (estimate): cumulative 316857, buy share 0.512; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 374.5 to 378.0, POC 375.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 372.25, value 371.0 to 378.5
+- TPO: POC 377.75, value 376.5 to 381.0; Initial Balance 376.35 to 379.15, extension both; single prints -; poor high, poor low
 
-## EXIDEIND · close 369.0
-- Volume profile (derived): POC 369.25, value 368.0 to 371.5; high-volume -, low-volume [370.25]
-- VWAP 370.44 (bands 368.32 to 372.56); price is -0.68 sd from VWAP, state: below for 369 min
-- Delta (estimate): cumulative 208553, buy share 0.587
-- Yesterday's value 374.0 to 377.5, POC 376.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 369.25, value 368.0 to 384.5
-- TPO: POC 368.75, value 368.0 to 371.0; Initial Balance 368.6 to 376.0, extension down; single prints -; excess high, poor low
+## EXIDEIND · close 370.0
+- Volume profile (derived): POC 369.75, value 367.5 to 370.0; high-volume -, low-volume -
+- VWAP 369.54 (bands 368.01 to 371.07); price is 0.3 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 280181, buy share 0.608
+- Yesterday's value 368.0 to 371.5, POC 369.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 369.25, value 367.0 to 381.5
+- TPO: POC 369.25, value 367.0 to 370.5; Initial Balance 368.4 to 375.5, extension down; single prints -; excess high, poor low
 
-## FACT · close 776.0
-- Volume profile (derived): POC 776.5, value 774 to 785; high-volume [782.5], low-volume -
-- VWAP 781.65 (bands 775.47 to 787.83); price is -0.91 sd from VWAP, state: below for 331 min
-- Delta (estimate): cumulative 8824, buy share 0.564; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 772 to 777, POC 774.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 783.5, value 773 to 792
-- TPO: POC 777.5, value 773 to 784; Initial Balance 773.1 to 799.3, extension down; single prints -; excess high, poor low
+## FACT · close 786.65
+- Volume profile (derived): POC 790.5, value 788 to 795; high-volume -, low-volume [794.5]
+- VWAP 790.75 (bands 786.79 to 794.7); price is -1.04 sd from VWAP, state: lost for 11 min
+- Delta (estimate): cumulative 3344, buy share 0.514
+- Yesterday's value 774 to 785, POC 776.5. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 790.5, value 776 to 793
+- TPO: POC 789.5, value 787 to 796; Initial Balance 772.05 to 800.0, extension none; single prints -; excess high, excess low
 
-## FEDERALBNK · close 354.7
-- Volume profile (derived): POC 354.75, value 352.5 to 356.0; high-volume -, low-volume -
-- VWAP 354.24 (bands 352.94 to 355.55); price is 0.35 sd from VWAP, state: above for 98 min
-- Delta (estimate): cumulative 115993, buy share 0.511
-- Yesterday's value 351.0 to 356.5, POC 355.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 355.25, value 342.0 to 360.5
-- TPO: POC 354.25, value 353.0 to 356.5; Initial Balance 353.7 to 358.0, extension down; single prints -; excess high, excess low
+## FEDERALBNK · close 356.5
+- Volume profile (derived): POC 356.25, value 355.0 to 357.5; high-volume -, low-volume -
+- VWAP 356.6 (bands 355.85 to 357.35); price is -0.14 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 46223, buy share 0.507
+- Yesterday's value 352.5 to 356.0, POC 354.75. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 356.25, value 348.0 to 359.5
+- TPO: POC 356.25, value 355.0 to 357.5; Initial Balance 356.05 to 358.8, extension down; single prints -; excess high, poor low
 
-## FINCABLES · close 1174.9
-- Volume profile (derived): POC 1175.0, value 1166 to 1180; high-volume -, low-volume -
-- VWAP 1172.98 (bands 1167.77 to 1178.2); price is 0.37 sd from VWAP, state: above for 274 min
-- Delta (estimate): cumulative -71338, buy share 0.422
-- Yesterday's value 1170 to 1192, POC 1175.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1175.0, value 1166 to 1220
-- TPO: POC 1173.0, value 1168 to 1182; Initial Balance 1158.0 to 1183.1, extension up; single prints -; poor high, excess low
+## FINCABLES · close 1185.5
+- Volume profile (derived): POC 1179.0, value 1170 to 1192; high-volume [1187.0], low-volume -
+- VWAP 1185.09 (bands 1175.4 to 1194.78); price is 0.04 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -145428, buy share 0.437
+- Yesterday's value 1166 to 1180, POC 1175.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1175.0, value 1166 to 1208
+- TPO: POC 1185.0, value 1176 to 1198; Initial Balance 1174.3 to 1199.0, extension both; single prints -; excess high, poor low
 
-## FIRSTCRY · close 164.0
-- Volume profile (derived): POC 166.62, value 164.5 to 167.25; high-volume [164.38, 165.38], low-volume -
-- VWAP 166.23 (bands 165.02 to 167.44); price is -1.84 sd from VWAP, state: below for 192 min
-- Delta (estimate): cumulative 3874, buy share 0.501; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 171.0 to 174.25, POC 173.12. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 174.38, value 167.75 to 177.5
-- TPO: POC 166.62, value 164.5 to 167.25; Initial Balance 164.66 to 170.25, extension down; single prints -; excess high, excess low
+## FIRSTCRY · close 166.4
+- Volume profile (derived): POC 168.12, value 166.5 to 170.25; high-volume [170.12], low-volume -
+- VWAP 167.96 (bands 166.16 to 169.76); price is -0.87 sd from VWAP, state: below for 128 min
+- Delta (estimate): cumulative -139105, buy share 0.486
+- Yesterday's value 164.5 to 167.25, POC 166.62. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 174.38, value 167.25 to 177.0
+- TPO: POC 167.62, value 165.0 to 170.25; Initial Balance 163.35 to 165.25, extension up; single prints -; excess high, poor low
 
-## FIVESTAR · close 370.05
-- Volume profile (derived): POC 368.25, value 367.0 to 370.5; high-volume -, low-volume -
-- VWAP 369.33 (bands 367.69 to 370.97); price is 0.44 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative -83059, buy share 0.406
-- Yesterday's value 362.0 to 372.5, POC 372.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 376.25, value 362.0 to 382.5
-- TPO: POC 368.75, value 367.5 to 371.0; Initial Balance 367.2 to 376.0, extension down; single prints -; excess high, poor low
+## FIVESTAR · close 369.0
+- Volume profile (derived): POC 368.75, value 367.5 to 370.0; high-volume -, low-volume -
+- VWAP 368.62 (bands 367.53 to 369.72); price is 0.35 sd from VWAP, state: reclaimed for 8 min
+- Delta (estimate): cumulative -42779, buy share 0.46
+- Yesterday's value 367.0 to 370.5, POC 368.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 376.25, value 365.0 to 379.5
+- TPO: POC 368.25, value 367.0 to 370.5; Initial Balance 366.25 to 372.8, extension down; single prints -; excess high, poor low
 
-## FLUOROCHEM · close 5370.0
-- Volume profile (derived): POC 5395.0, value 5370 to 5460; high-volume -, low-volume -
-- VWAP 5393.99 (bands 5348.6 to 5439.39); price is -0.53 sd from VWAP, state: lost for 22 min
-- Delta (estimate): cumulative 29576, buy share 0.529
-- Yesterday's value 5080 to 5190, POC 5105.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 5395.0, value 5090 to 5500
-- TPO: POC 5395.0, value 5370 to 5460; Initial Balance 5200.0 to 5499.9, extension none; single prints -; poor high, excess low
+## FLUOROCHEM · close 5400.0
+- Volume profile (derived): POC 5505.0, value 5400 to 5570; high-volume [5435.0], low-volume [5545.0]
+- VWAP 5516.88 (bands 5439.9 to 5593.87); price is -1.52 sd from VWAP, state: below for 349 min
+- Delta (estimate): cumulative -38567, buy share 0.452
+- Yesterday's value 5370 to 5460, POC 5395.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 5395.0, value 5170 to 5680
+- TPO: POC 5485.0, value 5420 to 5550; Initial Balance 5441.9 to 5679.0, extension down; single prints -; excess high, excess low
 
-## FORCEMOT · close 22640.0
-- Volume profile (derived): POC 22687.5, value 22525 to 22750; high-volume [22562.5], low-volume -
-- VWAP 22646.44 (bands 22554.39 to 22738.49); price is -0.07 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 6406, buy share 0.547
-- Yesterday's value 22800 to 23075, POC 23012.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 22712.5, value 22200 to 23125
-- TPO: POC 22712.5, value 22600 to 22825; Initial Balance 22400.0 to 23000.0, extension none; single prints -; excess high, excess low
+## FORCEMOT · close 24210.0
+- Volume profile (derived): POC 23887.5, value 23825 to 24300; high-volume [24012.5, 24187.5, 24287.5, 24512.5, 24537.5], low-volume -
+- VWAP 24050.0 (bands 23771.18 to 24328.82); price is 0.57 sd from VWAP, state: reclaimed for 28 min
+- Delta (estimate): cumulative 26727, buy share 0.535
+- Yesterday's value 22525 to 22750, POC 22687.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 22712.5, value 21850 to 23925
+- TPO: POC 23987.5, value 23775 to 24450; Initial Balance 22790.0 to 24675.0, extension none; single prints -; excess high, excess low
 
-## FORTIS · close 870.2
-- Volume profile (derived): POC 866.5, value 860 to 871; high-volume [862.5, 869.5], low-volume -
-- VWAP 867.5 (bands 862.09 to 872.91); price is 0.5 sd from VWAP, state: above for 110 min
-- Delta (estimate): cumulative 303546, buy share 0.597
-- Yesterday's value 862 to 875, POC 864.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 868.5, value 844 to 881
-- TPO: POC 863.5, value 859 to 870; Initial Balance 858.35 to 871.45, extension up; single prints -; poor high, poor low
+## FORTIS · close 882.55
+- Volume profile (derived): POC 881.5, value 877 to 900; high-volume [885.5, 889.5], low-volume -
+- VWAP 892.66 (bands 881.99 to 903.34); price is -0.95 sd from VWAP, state: below for 368 min
+- Delta (estimate): cumulative 216112, buy share 0.515
+- Yesterday's value 860 to 871, POC 866.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 868.5, value 854 to 909
+- TPO: POC 886.5, value 878 to 893; Initial Balance 884.55 to 917.6, extension down; single prints -; excess high, excess low
 
-## FSL · close 297.15
-- Volume profile (derived): POC 297.25, value 293.0 to 298.5; high-volume [293.25], low-volume -
-- VWAP 295.45 (bands 293.33 to 297.56); price is 0.8 sd from VWAP, state: above for 54 min
-- Delta (estimate): cumulative -41871, buy share 0.484
-- Yesterday's value 287.5 to 294.0, POC 292.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 285.25, value 282.0 to 296.5
-- TPO: POC 293.25, value 292.0 to 296.5; Initial Balance 292.8 to 299.8, extension down; single prints -; excess high, poor low
+## FSL · close 294.9
+- Volume profile (derived): POC 294.25, value 293.0 to 296.5; high-volume -, low-volume -
+- VWAP 295.4 (bands 293.59 to 297.2); price is -0.27 sd from VWAP, state: below for 166 min
+- Delta (estimate): cumulative 13361, buy share 0.515; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 293.0 to 298.5, POC 297.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 285.25, value 282.0 to 294.5
+- TPO: POC 294.25, value 293.0 to 295.5; Initial Balance 293.2 to 299.9, extension down; single prints -; excess high, poor low
 
-## GABRIEL · close 1443.0
-- Volume profile (derived): POC 1443.0, value 1434 to 1444; high-volume -, low-volume -
-- VWAP 1441.22 (bands 1437.26 to 1445.18); price is 0.45 sd from VWAP, state: reclaimed for 3 min
-- Delta (estimate): cumulative 9269, buy share 0.548
-- Yesterday's value 1404 to 1442, POC 1417.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1431.0, value 1406 to 1480
-- TPO: POC 1441.0, value 1436 to 1446; Initial Balance 1435.3 to 1455.4, extension down; single prints -; excess high, poor low
+## GABRIEL · close 1508.9
+- Volume profile (derived): POC 1521.0, value 1488 to 1526; high-volume [1485.0, 1491.0], low-volume -
+- VWAP 1500.14 (bands 1483.44 to 1516.85); price is 0.52 sd from VWAP, state: above for 285 min
+- Delta (estimate): cumulative 79124, buy share 0.577; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 1434 to 1444, POC 1443.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1431.0, value 1410 to 1492
+- TPO: POC 1489.0, value 1480 to 1518; Initial Balance 1443.2 to 1498.0, extension up; single prints -; poor high, excess low
 
-## GAIL · close 194.93
-- Volume profile (derived): POC 196.38, value 194.25 to 198.0; high-volume [193.88], low-volume -
-- VWAP 195.63 (bands 194.15 to 197.1); price is -0.47 sd from VWAP, state: lost for 15 min
-- Delta (estimate): cumulative -230723, buy share 0.494
-- Yesterday's value 189.25 to 190.5, POC 189.88. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 189.88, value 187.25 to 192.0
-- TPO: POC 196.62, value 194.5 to 198.25; Initial Balance 191.87 to 198.5, extension none; single prints -; poor high, excess low
+## GAIL · close 199.88
+- Volume profile (derived): POC 196.62, value 196.0 to 198.25; high-volume [198.12], low-volume -
+- VWAP 197.45 (bands 196.42 to 198.48); price is 2.35 sd from VWAP, state: above for 184 min
+- Delta (estimate): cumulative -328335, buy share 0.485; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 194.25 to 198.0, POC 196.38. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 187.88, value 187.25 to 196.5
+- TPO: POC 197.12, value 196.0 to 198.25; Initial Balance 195.84 to 198.45, extension up; single prints [[198.75, 199.25]]; poor high, poor low
 
-## GALLANTT · close 552.0
-- Volume profile (derived): POC 550.5, value 548 to 555; high-volume -, low-volume -
-- VWAP 551.53 (bands 548.52 to 554.54); price is 0.16 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 18711, buy share 0.551
-- Yesterday's value 538 to 543, POC 542.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 541.5, value 539 to 550
-- TPO: POC 550.5, value 548 to 555; Initial Balance 542.6 to 552.0, extension up; single prints -; excess high, excess low
+## GALLANTT · close 566.0
+- Volume profile (derived): POC 566.5, value 560 to 569; high-volume [560.5], low-volume -
+- VWAP 564.29 (bands 560.59 to 568.0); price is 0.46 sd from VWAP, state: reclaimed for 14 min
+- Delta (estimate): cumulative 43305, buy share 0.575
+- Yesterday's value 548 to 555, POC 550.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 541.5, value 539 to 562
+- TPO: POC 565.5, value 559 to 570; Initial Balance 549.85 to 566.8, extension up; single prints -; excess high, excess low
 
-## GESHIP · close 1723.0
-- Volume profile (derived): POC 1719.0, value 1702 to 1726; high-volume [1705.0], low-volume -
-- VWAP 1711.3 (bands 1700.15 to 1722.46); price is 1.05 sd from VWAP, state: above for 369 min
-- Delta (estimate): cumulative 82592, buy share 0.578
-- Yesterday's value 1678 to 1688, POC 1683.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1681.0, value 1616 to 1690
-- TPO: POC 1715.0, value 1702 to 1724; Initial Balance 1670.4 to 1716.0, extension up; single prints -; poor high, excess low
+## GESHIP · close 1656.9
+- Volume profile (derived): POC 1731.0, value 1678 to 1752; high-volume [1671.0, 1683.0, 1713.0, 1721.0], low-volume [1689.0, 1695.0, 1701.0, 1709.0]
+- VWAP 1703.11 (bands 1671.71 to 1734.51); price is -1.47 sd from VWAP, state: below for 171 min
+- Delta (estimate): cumulative -55308, buy share 0.466
+- Yesterday's value 1702 to 1726, POC 1719.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1683.0, value 1630 to 1696
+- TPO: POC 1733.0, value 1692 to 1750; Initial Balance 1702.7 to 1750.0, extension down; single prints [[1660, 1670], [1676, 1680], [1694, 1702]]; excess high, poor low
 
-## GICRE · close 330.8
-- Volume profile (derived): POC 331.75, value 330.5 to 332.0; high-volume -, low-volume -
-- VWAP 331.72 (bands 330.97 to 332.47); price is -1.23 sd from VWAP, state: lost for 23 min
-- Delta (estimate): cumulative 873, buy share 0.502; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 334.5 to 336.0, POC 335.75. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 338.75, value 333.5 to 342.0
-- TPO: POC 331.75, value 330.5 to 333.0; Initial Balance 331.45 to 335.15, extension down; single prints -; excess high, poor low
+## GICRE · close 334.0
+- Volume profile (derived): POC 333.75, value 333.5 to 336.0; high-volume -, low-volume [334.75]
+- VWAP 333.72 (bands 332.64 to 334.8); price is 0.26 sd from VWAP, state: reclaimed for 2 min
+- Delta (estimate): cumulative 79694, buy share 0.578
+- Yesterday's value 330.5 to 332.0, POC 331.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 338.75, value 333.5 to 340.0
+- TPO: POC 333.75, value 331.5 to 335.0; Initial Balance 331.2 to 334.45, extension both; single prints -; poor high, poor low
 
-## GILLETTE · close 7650.0
-- Volume profile (derived): POC 7625.0, value 7620 to 7670; high-volume [7655.0], low-volume -
-- VWAP 7631.24 (bands 7603.36 to 7659.12); price is 0.67 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 4477, buy share 0.582
-- Yesterday's value 7530 to 7580, POC 7555.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 7555.0, value 7270 to 7680
-- TPO: POC 7635.0, value 7610 to 7660; Initial Balance 7511.0 to 7675.0, extension none; single prints -; poor high, excess low
+## GILLETTE · close 7538.0
+- Volume profile (derived): POC 7575.0, value 7530 to 7620; high-volume [7525.0], low-volume [7535.0]
+- VWAP 7565.6 (bands 7533.58 to 7597.61); price is -0.86 sd from VWAP, state: below for 78 min
+- Delta (estimate): cumulative -578, buy share 0.472; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 7620 to 7670, POC 7625.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 7555.0, value 7390 to 7680
+- TPO: POC 7575.0, value 7530 to 7600; Initial Balance 7551.5 to 7680.0, extension down; single prints -; excess high, poor low
 
-## GLAND · close 3446.4
-- Volume profile (derived): POC 3467.5, value 3455 to 3470; high-volume -, low-volume -
-- VWAP 3463.46 (bands 3455.9 to 3471.02); price is -2.26 sd from VWAP, state: below for 91 min
-- Delta (estimate): cumulative 29619, buy share 0.573
-- Yesterday's value 3425 to 3450, POC 3437.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 3497.5, value 3465 to 3510
-- TPO: POC 3462.5, value 3450 to 3475; Initial Balance 3429.5 to 3483.0, extension none; single prints -; poor high, excess low
+## GLAND · close 3425.0
+- Volume profile (derived): POC 3427.5, value 3415 to 3440; high-volume -, low-volume -
+- VWAP 3433.33 (bands 3422.41 to 3444.25); price is -0.76 sd from VWAP, state: below for 109 min
+- Delta (estimate): cumulative 2646, buy share 0.514; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 3455 to 3470, POC 3467.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 3467.5, value 3445 to 3500
+- TPO: POC 3427.5, value 3415 to 3440; Initial Balance 3416.1 to 3480.0, extension down; single prints -; excess high, poor low
 
-## GLAXO · close 2985.0
-- Volume profile (derived): POC 2982.5, value 2970 to 3005; high-volume -, low-volume -
-- VWAP 2976.42 (bands 2959.06 to 2993.78); price is 0.49 sd from VWAP, state: above for 333 min
-- Delta (estimate): cumulative 1362, buy share 0.509
-- Yesterday's value 2890 to 2925, POC 2902.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 2867.5, value 2845 to 2960
-- TPO: POC 2977.5, value 2955 to 3000; Initial Balance 2900.0 to 2966.0, extension up; single prints -; poor high, excess low
+## GLAXO · close 2960.0
+- Volume profile (derived): POC 2952.5, value 2950 to 2985; high-volume [2977.5], low-volume [2967.5]
+- VWAP 2971.65 (bands 2954.74 to 2988.56); price is -0.69 sd from VWAP, state: below for 351 min
+- Delta (estimate): cumulative 10214, buy share 0.56
+- Yesterday's value 2970 to 3005, POC 2982.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 2952.5, value 2910 to 3005
+- TPO: POC 2977.5, value 2955 to 3000; Initial Balance 2988.8 to 3019.0, extension down; single prints -; excess high, poor low
 
-## GLENMARK · close 2994.0
-- Volume profile (derived): POC 2987.5, value 2975 to 3010; high-volume -, low-volume [3007.5]
-- VWAP 2995.7 (bands 2979.0 to 3012.4); price is -0.1 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 14618, buy share 0.515
-- Yesterday's value 2935 to 3040, POC 2997.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2897.5, value 2845 to 2950
-- TPO: POC 2992.5, value 2970 to 3005; Initial Balance 2996.1 to 3041.5, extension down; single prints -; excess high, poor low
+## GLENMARK · close 2984.9
+- Volume profile (derived): POC 2947.5, value 2945 to 2980; high-volume [2972.5], low-volume -
+- VWAP 2966.93 (bands 2951.1 to 2982.77); price is 1.13 sd from VWAP, state: above for 44 min
+- Delta (estimate): cumulative 107965, buy share 0.561
+- Yesterday's value 2975 to 3010, POC 2987.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 2897.5, value 2895 to 2990
+- TPO: POC 2967.5, value 2945 to 2980; Initial Balance 2963.8 to 3002.8, extension down; single prints -; poor high, poor low
 
-## GMDCLTD · close 447.05
-- Volume profile (derived): POC 447.75, value 446.5 to 450.0; high-volume [449.75], low-volume -
-- VWAP 449.27 (bands 447.08 to 451.46); price is -1.01 sd from VWAP, state: below for 373 min
-- Delta (estimate): cumulative -1268, buy share 0.498
-- Yesterday's value 452.0 to 455.5, POC 453.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 459.25, value 457.0 to 465.5
-- TPO: POC 447.75, value 446.5 to 451.0; Initial Balance 447.8 to 456.95, extension down; single prints -; excess high, poor low
+## GMDCLTD · close 446.3
+- Volume profile (derived): POC 450.25, value 447.0 to 455.5; high-volume [448.25, 458.25], low-volume [452.75, 455.25]
+- VWAP 452.6 (bands 448.78 to 456.42); price is -1.65 sd from VWAP, state: below for 368 min
+- Delta (estimate): cumulative 1499, buy share 0.501
+- Yesterday's value 446.5 to 450.0, POC 447.75. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 459.25, value 451.0 to 463.5
+- TPO: POC 450.75, value 447.5 to 453.0; Initial Balance 449.0 to 460.5, extension down; single prints -; excess high, excess low
 
-## GMRAIRPORT · close 97.95
-- Volume profile (derived): POC 97.55, value 97.3 to 98.0; high-volume -, low-volume -
-- VWAP 97.78 (bands 97.27 to 98.29); price is 0.34 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative -3103696, buy share 0.419
-- Yesterday's value 99.8 to 100.5, POC 100.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 100.25, value 98.4 to 101.9
-- TPO: POC 97.75, value 97.3 to 99.0; Initial Balance 98.77 to 100.31, extension down; single prints [[99.1, 99.3]]; excess high, poor low
+## GMRAIRPORT · close 98.1
+- Volume profile (derived): POC 97.95, value 97.7 to 99.6; high-volume [99.55], low-volume [98.15, 98.75]
+- VWAP 98.77 (bands 98.04 to 99.51); price is -0.91 sd from VWAP, state: below for 132 min
+- Delta (estimate): cumulative -825465, buy share 0.469
+- Yesterday's value 97.3 to 98.0, POC 97.55. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 97.55, value 97.3 to 99.8
+- TPO: POC 99.45, value 98.8 to 99.9; Initial Balance 98.67 to 100.09, extension down; single prints [[98.3, 98.6]]; poor high, excess low
 
-## GODFRYPHLP · close 1772.0
-- Volume profile (derived): POC 1767.0, value 1758 to 1772; high-volume -, low-volume -
-- VWAP 1768.53 (bands 1762.07 to 1774.99); price is 0.54 sd from VWAP, state: reclaimed for 10 min
-- Delta (estimate): cumulative 9610, buy share 0.529
-- Yesterday's value 1758 to 1776, POC 1763.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1789.0, value 1756 to 1814
-- TPO: POC 1767.0, value 1758 to 1772; Initial Balance 1760.2 to 1790.8, extension down; single prints -; excess high, poor low
+## GODFRYPHLP · close 1761.0
+- Volume profile (derived): POC 1761.0, value 1756 to 1778; high-volume [1777.0], low-volume [1767.0, 1773.0]
+- VWAP 1769.3 (bands 1759.82 to 1778.78); price is -0.88 sd from VWAP, state: below for 228 min
+- Delta (estimate): cumulative -10401, buy share 0.47
+- Yesterday's value 1758 to 1772, POC 1767.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1789.0, value 1760 to 1798
+- TPO: POC 1775.0, value 1758 to 1784; Initial Balance 1773.0 to 1792.3, extension down; single prints -; excess high, poor low
 
-## GODREJCP · close 924.0
-- Volume profile (derived): POC 926.5, value 922 to 927; high-volume [922.5], low-volume -
-- VWAP 924.7 (bands 922.02 to 927.39); price is -0.26 sd from VWAP, state: below for 182 min
-- Delta (estimate): cumulative -66047, buy share 0.461
-- Yesterday's value 936 to 945, POC 938.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 923.5, value 915 to 930
-- TPO: POC 924.5, value 920 to 929; Initial Balance 925.8 to 937.45, extension down; single prints -; excess high, poor low
+## GODREJCP · close 900.25
+- Volume profile (derived): POC 924.5, value 914 to 935; high-volume [901.5], low-volume [933.5]
+- VWAP 917.74 (bands 907.56 to 927.92); price is -1.72 sd from VWAP, state: below for 168 min
+- Delta (estimate): cumulative 84027, buy share 0.533; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 922 to 927, POC 926.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 924.5, value 912 to 931
+- TPO: POC 923.5, value 909 to 936; Initial Balance 923.3 to 936.15, extension down; single prints [[907, 916]]; excess high, poor low
 
-## GODREJIND · close 1031.1
-- Volume profile (derived): POC 1037.0, value 1032 to 1042; high-volume -, low-volume -
-- VWAP 1037.3 (bands 1034.66 to 1039.94); price is -2.35 sd from VWAP, state: lost for 11 min
-- Delta (estimate): cumulative -2622, buy share 0.472; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 1036 to 1046, POC 1041.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1087.0, value 1046 to 1100
-- TPO: POC 1037.0, value 1032 to 1042; Initial Balance 1032.7 to 1047.8, extension down; single prints -; poor high, poor low
+## GODREJIND · close 1027.7
+- Volume profile (derived): POC 1033.0, value 1028 to 1046; high-volume [1045.0], low-volume -
+- VWAP 1035.08 (bands 1029.2 to 1040.97); price is -1.25 sd from VWAP, state: below for 57 min
+- Delta (estimate): cumulative -12345, buy share 0.421
+- Yesterday's value 1032 to 1042, POC 1037.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1039.0, value 1022 to 1064
+- TPO: POC 1035.0, value 1026 to 1040; Initial Balance 1031.0 to 1048.0, extension down; single prints -; poor high, poor low
 
-## GODREJPROP · close 1797.8
-- Volume profile (derived): POC 1807.0, value 1794 to 1824; high-volume [1795.0], low-volume [1799.0]
-- VWAP 1805.77 (bands 1795.65 to 1815.89); price is -0.79 sd from VWAP, state: below for 97 min
-- Delta (estimate): cumulative 22042, buy share 0.515
-- Yesterday's value 1810 to 1840, POC 1827.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1877.0, value 1824 to 1958
-- TPO: POC 1811.0, value 1802 to 1824; Initial Balance 1805.9 to 1834.1, extension down; single prints -; excess high, excess low
+## GODREJPROP · close 1866.5
+- Volume profile (derived): POC 1861.0, value 1852 to 1874; high-volume [1867.0], low-volume -
+- VWAP 1861.33 (bands 1851.7 to 1870.96); price is 0.54 sd from VWAP, state: above for 185 min
+- Delta (estimate): cumulative 82952, buy share 0.527
+- Yesterday's value 1794 to 1824, POC 1807.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1861.0, value 1816 to 1890
+- TPO: POC 1867.0, value 1854 to 1880; Initial Balance 1817.8 to 1878.3, extension up; single prints -; poor high, excess low
 
-## GPIL · close 216.0
-- Volume profile (derived): POC 216.12, value 215.5 to 218.25; high-volume -, low-volume -
-- VWAP 217.19 (bands 215.78 to 218.61); price is -0.84 sd from VWAP, state: below for 202 min
-- Delta (estimate): cumulative -16365, buy share 0.488
-- Yesterday's value 214.0 to 217.25, POC 216.62. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 216.12, value 209.0 to 219.25
-- TPO: POC 216.38, value 215.25 to 217.5; Initial Balance 215.0 to 218.04, extension both; single prints -; excess high, excess low
+## GPIL · close 213.0
+- Volume profile (derived): POC 213.12, value 212.5 to 217.75; high-volume [215.38, 218.12], low-volume [214.38]
+- VWAP 215.58 (bands 213.39 to 217.76); price is -1.18 sd from VWAP, state: below for 181 min
+- Delta (estimate): cumulative 146170, buy share 0.599
+- Yesterday's value 215.5 to 218.25, POC 216.12. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 216.12, value 212.5 to 219.25
+- TPO: POC 218.12, value 214.5 to 219.75; Initial Balance 215.05 to 218.15, extension both; single prints [[214.25, 215.0]]; excess high, poor low
 
-## GRANULES · close 833.8
-- Volume profile (derived): POC 836.5, value 834 to 843; high-volume [841.5], low-volume -
-- VWAP 838.24 (bands 835.12 to 841.37); price is -1.42 sd from VWAP, state: lost for 25 min
-- Delta (estimate): cumulative -481301, buy share 0.423
-- Yesterday's value 821 to 828, POC 823.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 836.5, value 826 to 845
-- TPO: POC 836.5, value 832 to 843; Initial Balance 823.55 to 844.8, extension up; single prints -; poor high, excess low
+## GRANULES · close 847.0
+- Volume profile (derived): POC 838.5, value 836 to 847; high-volume [844.5], low-volume -
+- VWAP 840.61 (bands 835.83 to 845.39); price is 1.34 sd from VWAP, state: above for 43 min
+- Delta (estimate): cumulative 90591, buy share 0.535
+- Yesterday's value 834 to 843, POC 836.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 838.5, value 832 to 843
+- TPO: POC 838.5, value 830 to 841; Initial Balance 829.0 to 841.0, extension up; single prints -; excess high, poor low
 
-## GRAPHITE · close 822.6
-- Volume profile (derived): POC 822.5, value 820 to 829; high-volume -, low-volume -
-- VWAP 823.68 (bands 820.32 to 827.04); price is -0.32 sd from VWAP, state: below for 160 min
-- Delta (estimate): cumulative -20324, buy share 0.465
-- Yesterday's value 822 to 831, POC 826.5. Open was inside value: balance: opened and stayed in yesterday's value
+## GRAPHITE · close 822.2
+- Volume profile (derived): POC 829.5, value 823 to 830; high-volume [825.5], low-volume -
+- VWAP 826.09 (bands 823.35 to 828.83); price is -1.42 sd from VWAP, state: lost for 11 min
+- Delta (estimate): cumulative 77880, buy share 0.606
+- Yesterday's value 820 to 829, POC 822.5. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 826.5, value 818 to 831
-- TPO: POC 824.5, value 820 to 829; Initial Balance 818.75 to 827.5, extension both; single prints -; poor high, poor low
+- TPO: POC 823.5, value 821 to 828; Initial Balance 822.0 to 830.0, extension both; single prints -; excess high, poor low
 
-## GRASIM · close 3080.0
-- Volume profile (derived): POC 3052.5, value 3040 to 3075; high-volume [3067.5], low-volume -
-- VWAP 3054.59 (bands 3040.44 to 3068.73); price is 1.8 sd from VWAP, state: above for 55 min
-- Delta (estimate): cumulative 69915, buy share 0.535; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 3020 to 3045, POC 3022.5. Open was below value: rejection: opened below value, closed back inside or above
+## GRASIM · close 3104.8
+- Volume profile (derived): POC 3112.5, value 3100 to 3135; high-volume [3132.5], low-volume -
+- VWAP 3121.2 (bands 3110.21 to 3132.19); price is -1.49 sd from VWAP, state: below for 136 min
+- Delta (estimate): cumulative -56338, buy share 0.463
+- Yesterday's value 3040 to 3075, POC 3052.5. Open was above value: acceptance above yesterday's value
 - 5-day composite: POC 3047.5, value 3015 to 3110
-- TPO: POC 3057.5, value 3035 to 3080; Initial Balance 3006.2 to 3078.2, extension up; single prints -; poor high, excess low
+- TPO: POC 3122.5, value 3110 to 3145; Initial Balance 3091.1 to 3143.0, extension up; single prints -; excess high, excess low
 
-## GRAVITA · close 1445.0
-- Volume profile (derived): POC 1449.0, value 1444 to 1466; high-volume [1463.0], low-volume [1457.0]
-- VWAP 1460.44 (bands 1448.81 to 1472.07); price is -1.33 sd from VWAP, state: below for 342 min
-- Delta (estimate): cumulative -10291, buy share 0.453; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 1456 to 1478, POC 1473.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1485.0, value 1468 to 1506
-- TPO: POC 1469.0, value 1456 to 1490; Initial Balance 1468.0 to 1489.0, extension down; single prints [[1456, 1460]]; excess high, poor low
+## GRAVITA · close 1493.8
+- Volume profile (derived): POC 1507.0, value 1482 to 1512; high-volume [1463.0, 1485.0, 1495.0], low-volume -
+- VWAP 1491.13 (bands 1476.74 to 1505.51); price is 0.19 sd from VWAP, state: reclaimed for 3 min
+- Delta (estimate): cumulative -1111, buy share 0.498
+- Yesterday's value 1444 to 1466, POC 1449.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1491.0, value 1470 to 1508
+- TPO: POC 1493.0, value 1480 to 1510; Initial Balance 1449.5 to 1487.5, extension up; single prints -; poor high, excess low
 
-## GROWW · close 235.2
-- Volume profile (derived): POC 234.12, value 233.0 to 236.25; high-volume [235.88], low-volume -
-- VWAP 235.26 (bands 233.76 to 236.77); price is -0.04 sd from VWAP, state: lost for 3 min
-- Delta (estimate): cumulative -774820, buy share 0.484
-- Yesterday's value 234.25 to 242.0, POC 240.38. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 240.38, value 228.75 to 242.5
-- TPO: POC 234.38, value 233.25 to 237.0; Initial Balance 233.1 to 242.88, extension down; single prints -; excess high, poor low
+## GROWW · close 236.41
+- Volume profile (derived): POC 236.12, value 235.0 to 237.75; high-volume [234.12], low-volume -
+- VWAP 235.87 (bands 234.74 to 237.01); price is 0.47 sd from VWAP, state: reclaimed for 30 min
+- Delta (estimate): cumulative 2192680, buy share 0.564
+- Yesterday's value 233.0 to 236.25, POC 234.12. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 234.12, value 231.5 to 242.25
+- TPO: POC 236.12, value 235.0 to 237.25; Initial Balance 233.05 to 236.2, extension up; single prints -; excess high, excess low
 
-## GRSE · close 2211.0
-- Volume profile (derived): POC 2207.5, value 2205 to 2220; high-volume -, low-volume -
-- VWAP 2209.29 (bands 2203.22 to 2215.35); price is 0.28 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative -5281, buy share 0.486
-- Yesterday's value 2205 to 2250, POC 2237.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2232.5, value 2200 to 2245
-- TPO: POC 2207.5, value 2200 to 2220; Initial Balance 2203.5 to 2240.8, extension down; single prints -; excess high, poor low
+## GRSE · close 2210.0
+- Volume profile (derived): POC 2237.5, value 2225 to 2270; high-volume -, low-volume [2252.5]
+- VWAP 2236.87 (bands 2220.61 to 2253.13); price is -1.65 sd from VWAP, state: below for 363 min
+- Delta (estimate): cumulative 2963, buy share 0.503; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 2205 to 2220, POC 2207.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 2237.5, value 2205 to 2250
+- TPO: POC 2227.5, value 2215 to 2250; Initial Balance 2210.0 to 2271.0, extension down; single prints -; excess high, poor low
 
-## GVT&D · close 4139.3
-- Volume profile (derived): POC 4152.5, value 4140 to 4185; high-volume -, low-volume -
-- VWAP 4168.98 (bands 4139.37 to 4198.59); price is -1.0 sd from VWAP, state: below for 354 min
-- Delta (estimate): cumulative -61505, buy share 0.448
-- Yesterday's value 4245 to 4300, POC 4277.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 4277.5, value 4235 to 4470
-- TPO: POC 4152.5, value 4140 to 4205; Initial Balance 4176.5 to 4278.0, extension down; single prints [[4200, 4215]]; excess high, poor low
+## GVT&D · close 4229.0
+- Volume profile (derived): POC 4142.5, value 4120 to 4225; high-volume [4222.5], low-volume [4162.5, 4182.5]
+- VWAP 4181.94 (bands 4144.0 to 4219.89); price is 1.24 sd from VWAP, state: above for 253 min
+- Delta (estimate): cumulative 52968, buy share 0.524
+- Yesterday's value 4140 to 4185, POC 4152.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 4142.5, value 4130 to 4305
+- TPO: POC 4217.5, value 4145 to 4240; Initial Balance 4122.0 to 4156.0, extension up; single prints [[4160, 4190], [4200, 4210]]; poor high, poor low
 
-## HAL · close 5442.5
-- Volume profile (derived): POC 5455.0, value 5430 to 5480; high-volume -, low-volume -
-- VWAP 5461.05 (bands 5440.32 to 5481.77); price is -0.89 sd from VWAP, state: below for 270 min
-- Delta (estimate): cumulative 131988, buy share 0.601
-- Yesterday's value 5450 to 5500, POC 5475.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 5415.0, value 5390 to 5480
-- TPO: POC 5465.0, value 5440 to 5490; Initial Balance 5446.0 to 5520.0, extension down; single prints -; excess high, poor low
+## HAL · close 5490.0
+- Volume profile (derived): POC 5505.0, value 5440 to 5550; high-volume [5475.0], low-volume -
+- VWAP 5486.19 (bands 5442.07 to 5530.32); price is 0.09 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 70172, buy share 0.537
+- Yesterday's value 5430 to 5480, POC 5455.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 5455.0, value 5410 to 5480
+- TPO: POC 5485.0, value 5440 to 5530; Initial Balance 5393.0 to 5531.0, extension up; single prints -; excess high, poor low
 
-## HAVELLS · close 1109.0
-- Volume profile (derived): POC 1109.0, value 1100 to 1110; high-volume -, low-volume -
-- VWAP 1106.5 (bands 1103.19 to 1109.81); price is 0.76 sd from VWAP, state: above for 77 min
-- Delta (estimate): cumulative 35336, buy share 0.531
-- Yesterday's value 1112 to 1122, POC 1117.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1123.0, value 1114 to 1136
-- TPO: POC 1105.0, value 1100 to 1110; Initial Balance 1100.0 to 1125.5, extension none; single prints -; excess high, poor low
+## HAVELLS · close 1123.2
+- Volume profile (derived): POC 1121.0, value 1120 to 1126; high-volume -, low-volume -
+- VWAP 1121.18 (bands 1118.83 to 1123.54); price is 0.86 sd from VWAP, state: reclaimed for 24 min
+- Delta (estimate): cumulative 33948, buy share 0.537
+- Yesterday's value 1100 to 1110, POC 1109.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1121.0, value 1108 to 1130
+- TPO: POC 1121.0, value 1116 to 1126; Initial Balance 1108.6 to 1120.4, extension up; single prints -; poor high, excess low
 
-## HBLENGINE · close 737.8
-- Volume profile (derived): POC 733.5, value 731 to 736; high-volume -, low-volume -
-- VWAP 733.75 (bands 732.06 to 735.43); price is 2.41 sd from VWAP, state: above for 59 min
-- Delta (estimate): cumulative 89310, buy share 0.605
-- Yesterday's value 731 to 738, POC 731.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 742.5, value 734 to 753
-- TPO: POC 733.5, value 731 to 736; Initial Balance 729.0 to 736.6, extension up; single prints -; excess high, poor low
+## HBLENGINE · close 733.5
+- Volume profile (derived): POC 737.5, value 733 to 738; high-volume -, low-volume -
+- VWAP 736.99 (bands 734.8 to 739.18); price is -1.59 sd from VWAP, state: below for 101 min
+- Delta (estimate): cumulative -11040, buy share 0.481; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 731 to 736, POC 733.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 736.5, value 730 to 741
+- TPO: POC 736.5, value 734 to 739; Initial Balance 735.65 to 742.95, extension down; single prints -; excess high, poor low
 
-## HCLTECH · close 1509.0
-- Volume profile (derived): POC 1513.0, value 1484 to 1518; high-volume [1473.0], low-volume [1489.0]
-- VWAP 1496.14 (bands 1480.42 to 1511.85); price is 0.82 sd from VWAP, state: above for 277 min
-- Delta (estimate): cumulative 1056810, buy share 0.582
-- Yesterday's value 1418 to 1436, POC 1431.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1431.0, value 1368 to 1480
-- TPO: POC 1511.0, value 1474 to 1516; Initial Balance 1448.0 to 1484.8, extension up; single prints [[1488, 1492]]; poor high, excess low
+## HCLTECH · close 1554.0
+- Volume profile (derived): POC 1551.0, value 1538 to 1556; high-volume [1543.0], low-volume -
+- VWAP 1539.76 (bands 1521.81 to 1557.71); price is 0.79 sd from VWAP, state: above for 368 min
+- Delta (estimate): cumulative 489941, buy share 0.541
+- Yesterday's value 1484 to 1518, POC 1513.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1551.0, value 1426 to 1560
+- TPO: POC 1551.0, value 1522 to 1560; Initial Balance 1485.2 to 1521.6, extension up; single prints [[1522, 1538]]; poor high, excess low
 
-## HDBFS · close 502.0
-- Volume profile (derived): POC 503.5, value 501 to 506; high-volume -, low-volume -
-- VWAP 504.14 (bands 502.39 to 505.9); price is -1.22 sd from VWAP, state: below for 263 min
-- Delta (estimate): cumulative -99963, buy share 0.431
-- Yesterday's value 509 to 514, POC 511.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 503.5, value 501 to 524
-- TPO: POC 503.5, value 501 to 506; Initial Balance 505.55 to 510.45, extension down; single prints -; excess high, poor low
+## HDBFS · close 501.55
+- Volume profile (derived): POC 500.5, value 499 to 503; high-volume -, low-volume -
+- VWAP 501.47 (bands 499.75 to 503.2); price is 0.04 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 26281, buy share 0.513; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 501 to 506, POC 503.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 501.5, value 499 to 516
+- TPO: POC 500.5, value 500 to 505; Initial Balance 502.15 to 506.85, extension down; single prints -; poor high, poor low
 
-## HDFCAMC · close 2631.8
-- Volume profile (derived): POC 2627.5, value 2595 to 2630; high-volume [2602.5], low-volume [2612.5]
-- VWAP 2614.15 (bands 2600.1 to 2628.21); price is 1.26 sd from VWAP, state: above for 103 min
-- Delta (estimate): cumulative 94643, buy share 0.629
-- Yesterday's value 2600 to 2635, POC 2622.5. Open was above value: rejection: opened above value, closed back inside or below
+## HDFCAMC · close 2630.0
+- Volume profile (derived): POC 2642.5, value 2620 to 2645; high-volume -, low-volume -
+- VWAP 2634.6 (bands 2627.51 to 2641.7); price is -0.65 sd from VWAP, state: lost for 3 min
+- Delta (estimate): cumulative 7233, buy share 0.509
+- Yesterday's value 2595 to 2630, POC 2627.5. Open was above value: rejection: opened above value, closed back inside or below
 - 5-day composite: POC 2602.5, value 2590 to 2635
-- TPO: POC 2602.5, value 2590 to 2625; Initial Balance 2602.0 to 2644.7, extension down; single prints -; excess high, poor low
+- TPO: POC 2637.5, value 2625 to 2650; Initial Balance 2616.1 to 2649.2, extension none; single prints -; poor high, poor low
 
-## HDFCBANK · close 867.2
-- Volume profile (derived): POC 863.5, value 861 to 866; high-volume -, low-volume -
-- VWAP 863.58 (bands 861.53 to 865.62); price is 1.77 sd from VWAP, state: above for 34 min
-- Delta (estimate): cumulative 1911242, buy share 0.563
-- Yesterday's value 858 to 871, POC 866.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 862.5, value 858 to 871
-- TPO: POC 862.5, value 860 to 865; Initial Balance 860.0 to 870.65, extension down; single prints -; excess high, poor low
+## HDFCBANK · close 871.4
+- Volume profile (derived): POC 873.5, value 871 to 874; high-volume -, low-volume -
+- VWAP 873.15 (bands 871.75 to 874.55); price is -1.25 sd from VWAP, state: below for 37 min
+- Delta (estimate): cumulative -2928179, buy share 0.452
+- Yesterday's value 861 to 866, POC 863.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 873.5, value 859 to 876
+- TPO: POC 872.5, value 870 to 875; Initial Balance 867.05 to 876.95, extension up; single prints -; poor high, excess low
 
-## HDFCLIFE · close 586.5
-- Volume profile (derived): POC 584.5, value 580 to 585; high-volume -, low-volume -
-- VWAP 582.4 (bands 580.2 to 584.59); price is 1.87 sd from VWAP, state: above for 46 min
-- Delta (estimate): cumulative 183522, buy share 0.585
-- Yesterday's value 576 to 583, POC 578.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 585.5, value 571 to 588
-- TPO: POC 581.5, value 579 to 584; Initial Balance 574.5 to 580.9, extension up; single prints -; poor high, excess low
+## HDFCLIFE · close 581.95
+- Volume profile (derived): POC 586.5, value 584 to 591; high-volume -, low-volume -
+- VWAP 586.1 (bands 583.25 to 588.95); price is -1.45 sd from VWAP, state: below for 207 min
+- Delta (estimate): cumulative 221699, buy share 0.548; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 580 to 585, POC 584.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 585.5, value 575 to 588
+- TPO: POC 588.5, value 584 to 591; Initial Balance 583.65 to 589.85, extension both; single prints -; poor high, poor low
 
-## HEGAM · close 365.3
-- Volume profile (derived): POC 370.25, value 365.0 to 372.5; high-volume [365.75], low-volume -
-- VWAP 366.98 (bands 360.6 to 373.36); price is -0.26 sd from VWAP, state: lost for 19 min
-- Delta (estimate): cumulative 270608, buy share 0.519
-- Yesterday's value 358.0 to 373.5, POC 369.25. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 361.25, value 331.0 to 384.5
-- TPO: POC 370.75, value 358.5 to 374.0; Initial Balance 348.6 to 357.85, extension up; single prints [[358.0, 364.5]]; poor high, excess low
+## HEGAM · close 372.0
+- Volume profile (derived): POC 372.75, value 370.5 to 379.0; high-volume [378.75], low-volume -
+- VWAP 375.93 (bands 372.09 to 379.77); price is -1.02 sd from VWAP, state: below for 214 min
+- Delta (estimate): cumulative 617397, buy share 0.554
+- Yesterday's value 365.0 to 372.5, POC 370.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 361.25, value 353.0 to 374.5
+- TPO: POC 372.25, value 370.0 to 378.5; Initial Balance 367.95 to 376.0, extension up; single prints -; excess high, excess low
 
-## HEROMOTOCO · close 5414.0
-- Volume profile (derived): POC 5425.0, value 5400 to 5550; high-volume [5535.0, 5565.0], low-volume -
-- VWAP 5484.49 (bands 5424.9 to 5544.09); price is -1.18 sd from VWAP, state: below for 151 min
-- Delta (estimate): cumulative -129359, buy share 0.441
-- Yesterday's value 5290 to 5340, POC 5315.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 5345.0, value 5300 to 5510
-- TPO: POC 5435.0, value 5390 to 5540; Initial Balance 5347.0 to 5457.5, extension up; single prints -; poor high, excess low
+## HEROMOTOCO · close 5551.0
+- Volume profile (derived): POC 5545.0, value 5540 to 5590; high-volume -, low-volume -
+- VWAP 5542.44 (bands 5503.88 to 5581.01); price is 0.22 sd from VWAP, state: reclaimed for 23 min
+- Delta (estimate): cumulative -84219, buy share 0.467
+- Yesterday's value 5400 to 5550, POC 5425.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 5345.0, value 5300 to 5550
+- TPO: POC 5545.0, value 5520 to 5590; Initial Balance 5430.5 to 5577.0, extension up; single prints [[5490, 5530]]; poor high, excess low
 
-## HEXT · close 491.0
-- Volume profile (derived): POC 491.25, value 487.0 to 492.5; high-volume -, low-volume -
-- VWAP 491.06 (bands 487.63 to 494.5); price is -0.02 sd from VWAP, state: below for 367 min
-- Delta (estimate): cumulative 17180, buy share 0.509
-- Yesterday's value 475.0 to 481.5, POC 478.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 491.25, value 479.0 to 493.5
-- TPO: POC 490.25, value 486.0 to 492.5; Initial Balance 483.85 to 501.0, extension none; single prints -; excess high, poor low
+## HEXT · close 492.6
+- Volume profile (derived): POC 492.25, value 491.0 to 496.5; high-volume [497.25], low-volume -
+- VWAP 494.24 (bands 492.09 to 496.39); price is -0.76 sd from VWAP, state: below for 234 min
+- Delta (estimate): cumulative -13545, buy share 0.48
+- Yesterday's value 487.0 to 492.5, POC 491.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 491.25, value 485.0 to 498.5
+- TPO: POC 494.75, value 491.5 to 497.0; Initial Balance 489.4 to 498.9, extension none; single prints -; poor high, excess low
 
-## HFCL · close 172.7
-- Volume profile (derived): POC 172.62, value 171.5 to 175.75; high-volume [173.38, 175.12], low-volume -
-- VWAP 173.75 (bands 171.96 to 175.54); price is -0.59 sd from VWAP, state: lost for 4 min
-- Delta (estimate): cumulative 682355, buy share 0.531
-- Yesterday's value 171.5 to 175.75, POC 174.12. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 177.12, value 173.0 to 180.25
-- TPO: POC 172.38, value 170.75 to 174.5; Initial Balance 171.88 to 178.08, extension down; single prints -; excess high, poor low
+## HFCL · close 172.29
+- Volume profile (derived): POC 173.12, value 171.0 to 173.75; high-volume [171.62], low-volume -
+- VWAP 172.3 (bands 171.27 to 173.32); price is -0.01 sd from VWAP, state: lost for 2 min
+- Delta (estimate): cumulative -118529, buy share 0.495
+- Yesterday's value 171.5 to 175.75, POC 172.62. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 173.12, value 171.0 to 177.25
+- TPO: POC 172.12, value 171.0 to 173.75; Initial Balance 169.2 to 172.97, extension up; single prints -; excess high, excess low
 
-## HINDALCO · close 919.1
-- Volume profile (derived): POC 918.5, value 916 to 921; high-volume -, low-volume -
-- VWAP 918.33 (bands 916.36 to 920.31); price is 0.39 sd from VWAP, state: above for 33 min
-- Delta (estimate): cumulative 873044, buy share 0.612
-- Yesterday's value 906 to 915, POC 912.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 916.5, value 912 to 921
-- TPO: POC 918.5, value 914 to 921; Initial Balance 905.3 to 920.35, extension up; single prints -; poor high, excess low
+## HINDALCO · close 929.95
+- Volume profile (derived): POC 929.5, value 925 to 930; high-volume -, low-volume -
+- VWAP 928.02 (bands 926.14 to 929.9); price is 1.03 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 860804, buy share 0.608
+- Yesterday's value 916 to 921, POC 918.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 915.5, value 909 to 926
+- TPO: POC 927.5, value 925 to 932; Initial Balance 920.4 to 927.95, extension up; single prints -; poor high, excess low
 
-## HINDCOPPER · close 406.45
-- Volume profile (derived): POC 407.75, value 406.5 to 409.0; high-volume -, low-volume -
-- VWAP 407.75 (bands 407.19 to 408.31); price is -2.31 sd from VWAP, state: lost for 3 min
-- Delta (estimate): cumulative 463835, buy share 0.615; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 403.5 to 406.0, POC 404.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 405.25, value 404.0 to 412.5
-- TPO: POC 407.75, value 406.5 to 409.0; Initial Balance 405.0 to 409.9, extension none; single prints -; poor high, excess low
+## HINDCOPPER · close 404.0
+- Volume profile (derived): POC 404.25, value 404.0 to 406.5; high-volume -, low-volume [405.75]
+- VWAP 405.33 (bands 403.96 to 406.69); price is -0.97 sd from VWAP, state: below for 365 min
+- Delta (estimate): cumulative 707170, buy share 0.61
+- Yesterday's value 406.5 to 409.0, POC 407.75. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 404.75, value 403.5 to 410.0
+- TPO: POC 404.75, value 403.5 to 406.0; Initial Balance 403.5 to 410.45, extension down; single prints -; excess high, poor low
 
-## HINDPETRO · close 380.9
-- Volume profile (derived): POC 380.25, value 379.0 to 381.5; high-volume -, low-volume -
-- VWAP 379.49 (bands 378.13 to 380.86); price is 1.03 sd from VWAP, state: above for 287 min
-- Delta (estimate): cumulative 33563, buy share 0.511; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 377.5 to 381.0, POC 380.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 374.25, value 370.0 to 380.5
-- TPO: POC 380.25, value 378.0 to 381.5; Initial Balance 376.1 to 379.5, extension up; single prints -; poor high, poor low
+## HINDPETRO · close 387.3
+- Volume profile (derived): POC 387.25, value 386.0 to 390.5; high-volume [390.25], low-volume -
+- VWAP 387.69 (bands 385.8 to 389.57); price is -0.2 sd from VWAP, state: below for 32 min
+- Delta (estimate): cumulative 268270, buy share 0.525
+- Yesterday's value 379.0 to 381.5, POC 380.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 374.25, value 369.5 to 384.5
+- TPO: POC 387.25, value 385.0 to 389.5; Initial Balance 384.5 to 391.5, extension down; single prints -; excess high, excess low
 
-## HINDUNILVR · close 2223.0
-- Volume profile (derived): POC 2217.5, value 2215 to 2230; high-volume -, low-volume -
-- VWAP 2218.38 (bands 2215.22 to 2221.55); price is 1.46 sd from VWAP, state: above for 45 min
-- Delta (estimate): cumulative 807358, buy share 0.656; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 2185 to 2220, POC 2207.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 2217.5, value 2155 to 2230
-- TPO: POC 2217.5, value 2205 to 2230; Initial Balance 2190.3 to 2223.5, extension up; single prints -; poor high, excess low
+## HINDUNILVR · close 2248.6
+- Volume profile (derived): POC 2252.5, value 2240 to 2265; high-volume -, low-volume -
+- VWAP 2254.02 (bands 2247.86 to 2260.18); price is -0.88 sd from VWAP, state: below for 83 min
+- Delta (estimate): cumulative 77975, buy share 0.513
+- Yesterday's value 2215 to 2230, POC 2217.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 2217.5, value 2135 to 2230
+- TPO: POC 2257.5, value 2245 to 2270; Initial Balance 2224.8 to 2259.9, extension up; single prints -; poor high, excess low
 
-## HINDZINC · close 552.0
-- Volume profile (derived): POC 548.5, value 546 to 553; high-volume -, low-volume -
-- VWAP 549.03 (bands 546.58 to 551.47); price is 1.22 sd from VWAP, state: above for 144 min
-- Delta (estimate): cumulative 570266, buy share 0.595
-- Yesterday's value 539 to 544, POC 541.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 545.5, value 539 to 548
-- TPO: POC 548.5, value 544 to 551; Initial Balance 543.95 to 552.5, extension up; single prints -; poor high, poor low
+## HINDZINC · close 550.1
+- Volume profile (derived): POC 553.5, value 549 to 556; high-volume [550.5], low-volume -
+- VWAP 552.49 (bands 550.48 to 554.5); price is -1.19 sd from VWAP, state: below for 275 min
+- Delta (estimate): cumulative 236908, buy share 0.566
+- Yesterday's value 546 to 553, POC 548.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 541.5, value 539 to 552
+- TPO: POC 553.5, value 549 to 556; Initial Balance 551.85 to 558.2, extension down; single prints -; excess high, poor low
 
-## HOMEFIRST · close 954.0
-- Volume profile (derived): POC 947.5, value 943 to 954; high-volume [951.5], low-volume -
-- VWAP 950.34 (bands 945.24 to 955.44); price is 0.72 sd from VWAP, state: reclaimed for 6 min
-- Delta (estimate): cumulative 2833, buy share 0.516
-- Yesterday's value 947 to 970, POC 957.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 978.5, value 958 to 981
-- TPO: POC 949.5, value 943 to 954; Initial Balance 950.05 to 963.0, extension down; single prints -; excess high, poor low
+## HOMEFIRST · close 954.4
+- Volume profile (derived): POC 948.5, value 944 to 953; high-volume [952.5], low-volume -
+- VWAP 949.87 (bands 945.99 to 953.75); price is 1.17 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -7069, buy share 0.464
+- Yesterday's value 943 to 954, POC 947.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 957.5, value 945 to 968
+- TPO: POC 949.5, value 945 to 954; Initial Balance 949.4 to 962.85, extension down; single prints -; excess high, poor low
 
-## HONASA · close 541.85
-- Volume profile (derived): POC 542.5, value 540 to 555; high-volume [554.5], low-volume [546.5, 551.5]
-- VWAP 548.7 (bands 543.17 to 554.23); price is -1.24 sd from VWAP, state: below for 339 min
-- Delta (estimate): cumulative -123578, buy share 0.419
-- Yesterday's value 554 to 559, POC 554.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 538.5, value 536 to 557
-- TPO: POC 554.5, value 544 to 558; Initial Balance 552.05 to 557.95, extension down; single prints [[546, 548]]; poor high, poor low
+## HONASA · close 540.0
+- Volume profile (derived): POC 539.5, value 535 to 542; high-volume [544.5], low-volume -
+- VWAP 540.74 (bands 537.72 to 543.76); price is -0.25 sd from VWAP, state: below for 256 min
+- Delta (estimate): cumulative -5452, buy share 0.496
+- Yesterday's value 540 to 555, POC 542.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 538.5, value 536 to 553
+- TPO: POC 539.5, value 537 to 544; Initial Balance 532.45 to 548.8, extension none; single prints -; excess high, excess low
 
-## HONAUT · close 29105.0
-- Volume profile (derived): POC 29075.0, value 29050 to 29200; high-volume -, low-volume -
-- VWAP 29123.06 (bands 29073.72 to 29172.39); price is -0.37 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative -141, buy share 0.446; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 28950 to 29200, POC 29075.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 29175.0, value 29050 to 29600
-- TPO: POC 29075.0, value 29050 to 29300; Initial Balance 29030.0 to 29300.0, extension down; single prints -; poor high, poor low
+## HONAUT · close 29220.0
+- Volume profile (derived): POC 29275.0, value 29250 to 29400; high-volume -, low-volume -
+- VWAP 29282.7 (bands 29237.42 to 29327.98); price is -1.38 sd from VWAP, state: below for 39 min
+- Delta (estimate): cumulative -65, buy share 0.48
+- Yesterday's value 29050 to 29200, POC 29075.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 29275.0, value 29050 to 29400
+- TPO: POC 29275.0, value 29250 to 29400; Initial Balance 29200.0 to 29315.0, extension up; single prints -; poor high, poor low
 
-## HSCL · close 563.85
-- Volume profile (derived): POC 563.5, value 559 to 570; high-volume -, low-volume -
-- VWAP 562.31 (bands 555.71 to 568.9); price is 0.23 sd from VWAP, state: above for 84 min
-- Delta (estimate): cumulative 474347, buy share 0.575
-- Yesterday's value 536 to 543, POC 540.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 542.5, value 534 to 563
-- TPO: POC 562.5, value 558 to 569; Initial Balance 544.0 to 572.75, extension none; single prints [[552, 557]]; poor high, excess low
+## HSCL · close 614.9
+- Volume profile (derived): POC 615.5, value 609 to 630; high-volume [624.5, 635.5], low-volume -
+- VWAP 619.33 (bands 607.55 to 631.1); price is -0.38 sd from VWAP, state: below for 185 min
+- Delta (estimate): cumulative 729427, buy share 0.51
+- Yesterday's value 559 to 570, POC 563.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 615.5, value 609 to 636
+- TPO: POC 612.5, value 600 to 639; Initial Balance 563.3 to 586.45, extension up; single prints [[578, 583], [587, 606]]; excess high, excess low
 
-## HUDCO · close 151.0
-- Volume profile (derived): POC 151.12, value 150.5 to 151.75; high-volume -, low-volume -
-- VWAP 150.95 (bands 150.64 to 151.26); price is 0.16 sd from VWAP, state: reclaimed for 22 min
-- Delta (estimate): cumulative -73609, buy share 0.461
-- Yesterday's value 150.5 to 151.75, POC 151.12. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 151.12, value 150.0 to 153.25
-- TPO: POC 150.88, value 150.25 to 151.5; Initial Balance 150.25 to 151.94, extension none; single prints -; excess high, poor low
+## HUDCO · close 149.35
+- Volume profile (derived): POC 150.62, value 149.0 to 150.75; high-volume -, low-volume -
+- VWAP 150.39 (bands 149.65 to 151.13); price is -1.41 sd from VWAP, state: below for 356 min
+- Delta (estimate): cumulative -117568, buy share 0.459
+- Yesterday's value 150.5 to 151.75, POC 151.12. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 151.12, value 150.0 to 152.25
+- TPO: POC 150.38, value 149.75 to 151.5; Initial Balance 150.48 to 152.42, extension down; single prints -; poor high, excess low
 
-## HYUNDAI · close 1929.9
-- Volume profile (derived): POC 1929.0, value 1924 to 1946; high-volume -, low-volume -
-- VWAP 1936.21 (bands 1927.3 to 1945.13); price is -0.71 sd from VWAP, state: below for 213 min
-- Delta (estimate): cumulative 27821, buy share 0.523
-- Yesterday's value 1920 to 1942, POC 1925.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1925.0, value 1920 to 1978
-- TPO: POC 1931.0, value 1926 to 1948; Initial Balance 1922.0 to 1947.0, extension both; single prints -; excess high, poor low
+## HYUNDAI · close 1935.6
+- Volume profile (derived): POC 1947.0, value 1934 to 1952; high-volume [1937.0], low-volume -
+- VWAP 1943.19 (bands 1936.7 to 1949.68); price is -1.17 sd from VWAP, state: below for 73 min
+- Delta (estimate): cumulative -58932, buy share 0.46
+- Yesterday's value 1924 to 1946, POC 1929.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1925.0, value 1920 to 1958
+- TPO: POC 1945.0, value 1936 to 1954; Initial Balance 1926.1 to 1953.8, extension up; single prints -; poor high, excess low
 
-## ICICIAMC · close 2864.0
-- Volume profile (derived): POC 2872.5, value 2860 to 2875; high-volume -, low-volume -
-- VWAP 2872.08 (bands 2866.19 to 2877.97); price is -1.37 sd from VWAP, state: below for 139 min
-- Delta (estimate): cumulative 26476, buy share 0.565
-- Yesterday's value 2845 to 2870, POC 2857.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2872.5, value 2840 to 2945
-- TPO: POC 2872.5, value 2860 to 2885; Initial Balance 2855.0 to 2879.9, extension up; single prints -; poor high, poor low
+## ICICIAMC · close 2860.0
+- Volume profile (derived): POC 2872.5, value 2860 to 2885; high-volume -, low-volume -
+- VWAP 2874.56 (bands 2866.94 to 2882.18); price is -1.91 sd from VWAP, state: below for 193 min
+- Delta (estimate): cumulative -553, buy share 0.498; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 2860 to 2875, POC 2872.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 2872.5, value 2840 to 2925
+- TPO: POC 2867.5, value 2865 to 2890; Initial Balance 2864.9 to 2890.0, extension both; single prints -; poor high, poor low
 
-## ICICIBANK · close 1657.0
-- Volume profile (derived): POC 1653.0, value 1648 to 1658; high-volume -, low-volume -
-- VWAP 1653.39 (bands 1650.69 to 1656.09); price is 1.34 sd from VWAP, state: above for 64 min
-- Delta (estimate): cumulative 1083343, buy share 0.58
-- Yesterday's value 1648 to 1666, POC 1661.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1647.0, value 1638 to 1656
-- TPO: POC 1655.0, value 1650 to 1660; Initial Balance 1650.5 to 1668.0, extension down; single prints -; excess high, excess low
+## ICICIBANK · close 1665.2
+- Volume profile (derived): POC 1665.0, value 1660 to 1670; high-volume -, low-volume [1669.0]
+- VWAP 1666.81 (bands 1662.11 to 1671.51); price is -0.34 sd from VWAP, state: below for 235 min
+- Delta (estimate): cumulative -829038, buy share 0.474
+- Yesterday's value 1648 to 1658, POC 1653.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1663.0, value 1638 to 1668
+- TPO: POC 1665.0, value 1660 to 1674; Initial Balance 1660.1 to 1677.1, extension up; single prints -; excess high, poor low
 
-## ICICIGI · close 1692.0
-- Volume profile (derived): POC 1681.0, value 1680 to 1694; high-volume [1691.0], low-volume -
-- VWAP 1686.18 (bands 1681.46 to 1690.9); price is 1.23 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 44309, buy share 0.593
-- Yesterday's value 1686 to 1696, POC 1691.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1721.0, value 1688 to 1730
-- TPO: POC 1685.0, value 1680 to 1694; Initial Balance 1688.6 to 1703.0, extension down; single prints -; excess high, poor low
+## ICICIGI · close 1695.0
+- Volume profile (derived): POC 1695.0, value 1694 to 1716; high-volume [1703.0, 1715.0], low-volume [1697.0]
+- VWAP 1706.9 (bands 1698.93 to 1714.87); price is -1.49 sd from VWAP, state: below for 61 min
+- Delta (estimate): cumulative -20321, buy share 0.475
+- Yesterday's value 1680 to 1694, POC 1681.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1715.0, value 1690 to 1724
+- TPO: POC 1705.0, value 1700 to 1718; Initial Balance 1695.5 to 1711.2, extension both; single prints -; excess high, poor low
 
-## ICICILIFE · close 469.25
-- Volume profile (derived): POC 468.75, value 467.5 to 472.0; high-volume [471.25], low-volume -
-- VWAP 469.91 (bands 468.1 to 471.72); price is -0.36 sd from VWAP, state: below for 341 min
-- Delta (estimate): cumulative 22710, buy share 0.526
-- Yesterday's value 471.5 to 478.0, POC 475.75. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 490.25, value 482.0 to 497.5
-- TPO: POC 468.75, value 466.5 to 471.0; Initial Balance 469.1 to 475.0, extension down; single prints -; excess high, poor low
+## ICICILIFE · close 465.0
+- Volume profile (derived): POC 474.75, value 469.5 to 479.0; high-volume [465.75, 471.25], low-volume [469.75, 477.75]
+- VWAP 471.99 (bands 467.97 to 476.01); price is -1.74 sd from VWAP, state: below for 228 min
+- Delta (estimate): cumulative 62105, buy share 0.552; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 467.5 to 472.0, POC 468.75. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 484.25, value 473.0 to 487.5
+- TPO: POC 473.25, value 470.0 to 476.5; Initial Balance 470.0 to 476.6, extension both; single prints [[466.5, 470.0]]; excess high, excess low
 
-## IDBI · close 76.02
-- Volume profile (derived): POC 76.25, value 76.0 to 76.5; high-volume -, low-volume -
-- VWAP 76.22 (bands 76.04 to 76.39); price is -1.13 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 284196, buy share 0.557
-- Yesterday's value 75.5 to 76.4, POC 75.75. Open was above value: rejection: opened above value, closed back inside or below
+## IDBI · close 76.35
+- Volume profile (derived): POC 76.15, value 76.1 to 76.6; high-volume -, low-volume -
+- VWAP 76.29 (bands 76.11 to 76.46); price is 0.35 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -45937, buy share 0.491
+- Yesterday's value 76.0 to 76.5, POC 76.25. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 74.95, value 74.7 to 76.2
-- TPO: POC 76.25, value 76.0 to 76.5; Initial Balance 76.06 to 76.9, extension down; single prints -; excess high, poor low
+- TPO: POC 76.25, value 76.0 to 76.5; Initial Balance 76.02 to 76.79, extension down; single prints -; poor high, poor low
 
-## IDEA · close 12.01
-- Volume profile (derived): POC 11.98, value 11.85 to 12.1; high-volume -, low-volume -
-- VWAP 11.95 (bands 11.88 to 12.03); price is 0.74 sd from VWAP, state: above for 224 min
-- Delta (estimate): cumulative 29002852, buy share 0.547
-- Yesterday's value 11.7 to 11.95, POC 11.83. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 11.93, value 11.6 to 12.05
-- TPO: POC 11.98, value 11.85 to 12.1; Initial Balance 11.8 to 12.01, extension both; single prints -; poor high, poor low
+## IDEA · close 11.97
+- Volume profile (derived): POC 12.03, value 11.9 to 12.05; high-volume -, low-volume -
+- VWAP 12.01 (bands 11.96 to 12.06); price is -0.86 sd from VWAP, state: below for 86 min
+- Delta (estimate): cumulative -5030155, buy share 0.49
+- Yesterday's value 11.85 to 12.1, POC 11.98. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 11.93, value 11.8 to 12.15
+- TPO: POC 12.03, value 11.9 to 12.05; Initial Balance 11.93 to 12.17, extension none; single prints -; excess high, poor low
 
-## IDFCFIRSTB · close 83.06
-- Volume profile (derived): POC 83.25, value 82.6 to 84.5; high-volume [85.55], low-volume [83.55, 84.35, 84.45]
-- VWAP 83.9 (bands 82.78 to 85.03); price is -0.75 sd from VWAP, state: below for 351 min
-- Delta (estimate): cumulative -1131605, buy share 0.482
-- Yesterday's value 86.5 to 88.2, POC 86.95. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 86.95, value 85.5 to 88.6
-- TPO: POC 83.35, value 82.7 to 85.4; Initial Balance 85.2 to 86.89, extension down; single prints [[84.1, 84.7]]; excess high, poor low
+## IDFCFIRSTB · close 83.46
+- Volume profile (derived): POC 84.05, value 83.6 to 84.9; high-volume [83.55, 84.55], low-volume [83.85]
+- VWAP 84.19 (bands 83.7 to 84.68); price is -1.49 sd from VWAP, state: below for 136 min
+- Delta (estimate): cumulative 924623, buy share 0.519; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 82.6 to 84.5, POC 83.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 86.95, value 84.5 to 88.2
+- TPO: POC 84.55, value 83.9 to 85.0; Initial Balance 83.22 to 85.05, extension up; single prints -; excess high, poor low
 
-## IEX · close 109.45
-- Volume profile (derived): POC 109.62, value 109.0 to 110.25; high-volume -, low-volume -
-- VWAP 109.48 (bands 109.18 to 109.78); price is -0.11 sd from VWAP, state: below for 111 min
-- Delta (estimate): cumulative -370936, buy share 0.426
-- Yesterday's value 110.25 to 113.5, POC 110.88. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 110.88, value 109.25 to 113.0
-- TPO: POC 109.38, value 108.75 to 110.0; Initial Balance 109.25 to 110.45, extension down; single prints -; excess high, poor low
+## IEX · close 108.67
+- Volume profile (derived): POC 109.12, value 108.5 to 109.75; high-volume -, low-volume -
+- VWAP 109.09 (bands 108.71 to 109.48); price is -1.09 sd from VWAP, state: below for 112 min
+- Delta (estimate): cumulative 288743, buy share 0.556; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 109.0 to 110.25, POC 109.62. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 110.88, value 108.75 to 112.5
+- TPO: POC 109.12, value 108.5 to 109.75; Initial Balance 108.97 to 110.47, extension down; single prints -; excess high, poor low
 
-## IFCI · close 54.25
-- Volume profile (derived): POC 54.25, value 54.0 to 54.7; high-volume [54.65], low-volume -
-- VWAP 54.47 (bands 54.17 to 54.78); price is -0.73 sd from VWAP, state: below for 370 min
-- Delta (estimate): cumulative 150275, buy share 0.51
-- Yesterday's value 54.7 to 55.4, POC 55.15. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 56.05, value 54.4 to 56.5
-- TPO: POC 54.55, value 54.1 to 54.8; Initial Balance 54.48 to 55.49, extension down; single prints -; excess high, poor low
+## IFCI · close 56.01
+- Volume profile (derived): POC 57.05, value 56.6 to 58.3; high-volume [58.45, 58.75], low-volume [57.85]
+- VWAP 57.38 (bands 56.57 to 58.19); price is -1.69 sd from VWAP, state: below for 355 min
+- Delta (estimate): cumulative 2064286, buy share 0.515
+- Yesterday's value 54.0 to 54.7, POC 54.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 57.05, value 55.6 to 58.3
+- TPO: POC 56.75, value 55.7 to 57.4; Initial Balance 54.24 to 59.15, extension none; single prints -; excess high, excess low
 
-## IGIL · close 486.0
-- Volume profile (derived): POC 486.25, value 484.0 to 500.5; high-volume [488.25, 500.25, 504.25], low-volume [489.75, 492.25, 494.25, 497.25]
-- VWAP 494.61 (bands 487.33 to 501.89); price is -1.18 sd from VWAP, state: below for 307 min
-- Delta (estimate): cumulative -137542, buy share 0.441
-- Yesterday's value 497.0 to 500.5, POC 500.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 499.75, value 481.5 to 501.0
-- TPO: POC 489.25, value 485.0 to 500.5; Initial Balance 497.85 to 506.6, extension both; single prints [[492.5, 494.5], [496.5, 497.5]]; poor high, excess low
+## IGIL · close 477.0
+- Volume profile (derived): POC 489.25, value 481.0 to 491.5; high-volume -, low-volume [485.75, 487.75]
+- VWAP 484.74 (bands 479.73 to 489.75); price is -1.54 sd from VWAP, state: below for 264 min
+- Delta (estimate): cumulative 200153, buy share 0.544; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 484.0 to 500.5, POC 486.25. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 489.25, value 481.0 to 498.5
+- TPO: POC 480.75, value 476.5 to 486.0; Initial Balance 476.0 to 492.85, extension down; single prints -; excess high, poor low
 
-## IGL · close 146.08
-- Volume profile (derived): POC 146.12, value 145.5 to 147.25; high-volume -, low-volume -
-- VWAP 146.18 (bands 145.51 to 146.84); price is -0.14 sd from VWAP, state: lost for 20 min
-- Delta (estimate): cumulative 124389, buy share 0.547
-- Yesterday's value 146.75 to 148.0, POC 146.88. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 152.12, value 147.0 to 156.0
-- TPO: POC 146.12, value 145.5 to 147.25; Initial Balance 144.45 to 147.23, extension up; single prints -; excess high, excess low
+## IGL · close 149.0
+- Volume profile (derived): POC 149.12, value 148.5 to 149.25; high-volume -, low-volume -
+- VWAP 148.69 (bands 148.02 to 149.36); price is 0.47 sd from VWAP, state: above for 353 min
+- Delta (estimate): cumulative 121543, buy share 0.55
+- Yesterday's value 145.5 to 147.25, POC 146.12. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 149.12, value 146.0 to 151.25
+- TPO: POC 148.88, value 147.75 to 149.5; Initial Balance 146.01 to 148.0, extension up; single prints -; poor high, excess low
 
-## IIFL · close 541.8
-- Volume profile (derived): POC 541.5, value 539 to 556; high-volume -, low-volume [547.5]
-- VWAP 548.87 (bands 542.34 to 555.4); price is -1.08 sd from VWAP, state: below for 350 min
-- Delta (estimate): cumulative -27468, buy share 0.494
-- Yesterday's value 539 to 552, POC 543.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 570.5, value 550 to 573
-- TPO: POC 542.5, value 540 to 553; Initial Balance 547.1 to 560.9, extension down; single prints -; excess high, excess low
+## IIFL · close 535.0
+- Volume profile (derived): POC 533.5, value 529 to 544; high-volume -, low-volume [539.5]
+- VWAP 537.89 (bands 531.62 to 544.16); price is -0.46 sd from VWAP, state: below for 363 min
+- Delta (estimate): cumulative -176831, buy share 0.468
+- Yesterday's value 539 to 556, POC 541.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 556.5, value 540 to 561
+- TPO: POC 533.5, value 529 to 544; Initial Balance 541.55 to 552.8, extension down; single prints [[538, 540]]; excess high, excess low
 
-## IKS · close 1587.9
-- Volume profile (derived): POC 1585.0, value 1572 to 1594; high-volume [1573.0, 1591.0], low-volume -
-- VWAP 1583.7 (bands 1574.47 to 1592.94); price is 0.45 sd from VWAP, state: above for 210 min
-- Delta (estimate): cumulative 35287, buy share 0.588
-- Yesterday's value 1588 to 1610, POC 1593.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1607.0, value 1586 to 1632
-- TPO: POC 1585.0, value 1572 to 1594; Initial Balance 1569.2 to 1613.9, extension down; single prints -; excess high, poor low
+## IKS · close 1588.0
+- Volume profile (derived): POC 1581.0, value 1576 to 1586; high-volume -, low-volume -
+- VWAP 1581.98 (bands 1576.94 to 1587.02); price is 1.19 sd from VWAP, state: reclaimed for 3 min
+- Delta (estimate): cumulative 82883, buy share 0.703
+- Yesterday's value 1572 to 1594, POC 1585.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1585.0, value 1572 to 1610
+- TPO: POC 1581.0, value 1572 to 1586; Initial Balance 1577.8 to 1608.1, extension down; single prints -; excess high, excess low
 
-## INDHOTEL · close 902.0
-- Volume profile (derived): POC 899.5, value 897 to 902; high-volume -, low-volume -
-- VWAP 899.24 (bands 897.52 to 900.96); price is 1.61 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 429981, buy share 0.62; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 895 to 902, POC 897.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 895.5, value 893 to 914
-- TPO: POC 899.5, value 897 to 902; Initial Balance 896.85 to 906.75, extension down; single prints -; excess high, excess low
+## INDHOTEL · close 902.15
+- Volume profile (derived): POC 902.5, value 900 to 903; high-volume -, low-volume -
+- VWAP 901.35 (bands 899.87 to 902.83); price is 0.54 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 210900, buy share 0.548
+- Yesterday's value 897 to 902, POC 899.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 895.5, value 893 to 904
+- TPO: POC 901.5, value 899 to 904; Initial Balance 896.35 to 904.7, extension none; single prints -; poor high, poor low
 
-## INDIACEM · close 294.0
-- Volume profile (derived): POC 294.75, value 293.5 to 298.0; high-volume [298.25], low-volume -
-- VWAP 295.94 (bands 294.09 to 297.79); price is -1.05 sd from VWAP, state: below for 371 min
-- Delta (estimate): cumulative -98989, buy share 0.378
-- Yesterday's value 301.0 to 305.5, POC 302.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 305.25, value 294.0 to 306.5
-- TPO: POC 295.25, value 294.0 to 299.5; Initial Balance 298.0 to 302.5, extension down; single prints -; excess high, poor low
+## INDIACEM · close 288.7
+- Volume profile (derived): POC 289.25, value 288.0 to 292.5; high-volume [293.25], low-volume [292.25]
+- VWAP 290.85 (bands 288.77 to 292.94); price is -1.03 sd from VWAP, state: below for 297 min
+- Delta (estimate): cumulative -106047, buy share 0.385
+- Yesterday's value 293.5 to 298.0, POC 294.75. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 305.25, value 292.0 to 306.5
+- TPO: POC 289.75, value 288.5 to 294.0; Initial Balance 292.4 to 297.15, extension down; single prints -; excess high, poor low
 
-## INDIAMART · close 1528.0
-- Volume profile (derived): POC 1525.0, value 1520 to 1530; high-volume -, low-volume -
-- VWAP 1527.12 (bands 1521.55 to 1532.69); price is 0.16 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 32297, buy share 0.604
-- Yesterday's value 1534 to 1544, POC 1539.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1525.0, value 1520 to 1554
-- TPO: POC 1525.0, value 1520 to 1542; Initial Balance 1531.6 to 1552.1, extension down; single prints -; excess high, poor low
+## INDIAMART · close 1545.0
+- Volume profile (derived): POC 1545.0, value 1540 to 1550; high-volume -, low-volume -
+- VWAP 1546.85 (bands 1542.82 to 1550.87); price is -0.46 sd from VWAP, state: below for 73 min
+- Delta (estimate): cumulative 12721, buy share 0.565
+- Yesterday's value 1520 to 1530, POC 1525.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1545.0, value 1524 to 1558
+- TPO: POC 1545.0, value 1536 to 1550; Initial Balance 1534.7 to 1554.3, extension both; single prints -; excess high, poor low
 
-## INDIANB · close 924.15
-- Volume profile (derived): POC 919.5, value 917 to 924; high-volume [924.5], low-volume -
-- VWAP 920.92 (bands 918.16 to 923.67); price is 1.17 sd from VWAP, state: above for 42 min
-- Delta (estimate): cumulative 38804, buy share 0.533
-- Yesterday's value 911 to 928, POC 919.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 936.5, value 914 to 939
-- TPO: POC 920.5, value 916 to 923; Initial Balance 913.4 to 928.55, extension none; single prints -; excess high, excess low
+## INDIANB · close 918.25
+- Volume profile (derived): POC 918.5, value 916 to 939; high-volume [927.5], low-volume [925.5, 933.5]
+- VWAP 929.41 (bands 918.78 to 940.03); price is -1.05 sd from VWAP, state: below for 342 min
+- Delta (estimate): cumulative -87897, buy share 0.471
+- Yesterday's value 917 to 924, POC 919.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 919.5, value 911 to 932
+- TPO: POC 918.5, value 916 to 935; Initial Balance 922.95 to 949.7, extension down; single prints -; excess high, poor low
 
-## INDIGO · close 5543.5
-- Volume profile (derived): POC 5535.0, value 5490 to 5540; high-volume -, low-volume -
-- VWAP 5522.3 (bands 5507.04 to 5537.56); price is 1.39 sd from VWAP, state: above for 34 min
-- Delta (estimate): cumulative 73485, buy share 0.591
-- Yesterday's value 5530 to 5580, POC 5555.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 5455.0, value 5430 to 5560
-- TPO: POC 5535.0, value 5490 to 5540; Initial Balance 5506.5 to 5591.5, extension down; single prints -; excess high, poor low
+## INDIGO · close 5669.5
+- Volume profile (derived): POC 5655.0, value 5630 to 5680; high-volume -, low-volume -
+- VWAP 5658.67 (bands 5642.67 to 5674.67); price is 0.68 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -10192, buy share 0.493
+- Yesterday's value 5490 to 5540, POC 5535.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 5455.0, value 5430 to 5580
+- TPO: POC 5665.0, value 5640 to 5690; Initial Balance 5598.0 to 5675.0, extension up; single prints -; poor high, excess low
 
-## INDUSINDBK · close 932.0
-- Volume profile (derived): POC 931.5, value 929 to 934; high-volume -, low-volume -
-- VWAP 930.45 (bands 927.99 to 932.9); price is 0.63 sd from VWAP, state: reclaimed for 7 min
-- Delta (estimate): cumulative 325473, buy share 0.574
-- Yesterday's value 911 to 922, POC 915.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 923.5, value 907 to 936
-- TPO: POC 931.5, value 927 to 934; Initial Balance 919.0 to 933.8, extension up; single prints -; excess high, excess low
+## INDUSINDBK · close 935.5
+- Volume profile (derived): POC 933.5, value 933 to 942; high-volume [938.5], low-volume -
+- VWAP 937.74 (bands 933.77 to 941.71); price is -0.56 sd from VWAP, state: below for 215 min
+- Delta (estimate): cumulative -33938, buy share 0.493
+- Yesterday's value 929 to 934, POC 931.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 923.5, value 913 to 936
+- TPO: POC 939.5, value 933 to 944; Initial Balance 934.3 to 948.95, extension down; single prints -; poor high, excess low
 
-## INDUSTOWER · close 379.25
-- Volume profile (derived): POC 379.25, value 375.0 to 379.5; high-volume -, low-volume [377.25]
-- VWAP 377.56 (bands 375.89 to 379.24); price is 1.01 sd from VWAP, state: above for 282 min
-- Delta (estimate): cumulative 381075, buy share 0.672
-- Yesterday's value 372.0 to 376.5, POC 375.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 377.75, value 373.5 to 380.0
-- TPO: POC 377.75, value 376.5 to 380.0; Initial Balance 373.55 to 378.0, extension up; single prints -; poor high, poor low
+## INDUSTOWER · close 380.55
+- Volume profile (derived): POC 380.25, value 379.0 to 381.5; high-volume -, low-volume -
+- VWAP 380.19 (bands 379.32 to 381.05); price is 0.42 sd from VWAP, state: reclaimed for 22 min
+- Delta (estimate): cumulative 715226, buy share 0.698
+- Yesterday's value 375.0 to 379.5, POC 379.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 377.75, value 374.5 to 380.0
+- TPO: POC 380.25, value 379.0 to 381.5; Initial Balance 377.2 to 381.15, extension up; single prints -; poor high, poor low
 
-## INFY · close 1218.2
-- Volume profile (derived): POC 1221.0, value 1208 to 1222; high-volume [1215.0], low-volume -
-- VWAP 1213.45 (bands 1206.19 to 1220.7); price is 0.66 sd from VWAP, state: above for 375 min
-- Delta (estimate): cumulative 1037635, buy share 0.535
-- Yesterday's value 1160 to 1174, POC 1165.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1221.0, value 1160 to 1224
-- TPO: POC 1213.0, value 1208 to 1224; Initial Balance 1182.1 to 1217.7, extension up; single prints -; poor high, excess low
+## INFY · close 1236.2
+- Volume profile (derived): POC 1253.0, value 1232 to 1258; high-volume [1237.0], low-volume -
+- VWAP 1240.95 (bands 1226.65 to 1255.26); price is -0.33 sd from VWAP, state: below for 44 min
+- Delta (estimate): cumulative 462492, buy share 0.511
+- Yesterday's value 1208 to 1222, POC 1221.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1221.0, value 1164 to 1262
+- TPO: POC 1249.0, value 1228 to 1258; Initial Balance 1200.4 to 1230.0, extension up; single prints -; excess high, excess low
 
-## INOXINDIA · close 2317.0
-- Volume profile (derived): POC 2317.5, value 2305 to 2330; high-volume -, low-volume -
-- VWAP 2317.29 (bands 2307.96 to 2326.61); price is -0.03 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 7319, buy share 0.524
-- Yesterday's value 2320 to 2365, POC 2342.5. Open was below value: acceptance below yesterday's value
+## INOXINDIA · close 2335.0
+- Volume profile (derived): POC 2382.5, value 2340 to 2395; high-volume [2357.5], low-volume -
+- VWAP 2354.51 (bands 2326.18 to 2382.85); price is -0.69 sd from VWAP, state: lost for 15 min
+- Delta (estimate): cumulative 15640, buy share 0.526
+- Yesterday's value 2305 to 2330, POC 2317.5. Open was above value: acceptance above yesterday's value
 - 5-day composite: POC 2342.5, value 2280 to 2365
-- TPO: POC 2322.5, value 2310 to 2335; Initial Balance 2285.0 to 2331.6, extension up; single prints -; poor high, excess low
+- TPO: POC 2377.5, value 2315 to 2390; Initial Balance 2282.9 to 2342.0, extension up; single prints -; poor high, excess low
 
-## INOXWIND · close 51.2
-- Volume profile (derived): POC 51.25, value 51.2 to 52.1; high-volume [52.05], low-volume [51.55]
-- VWAP 51.69 (bands 51.26 to 52.13); price is -1.14 sd from VWAP, state: below for 240 min
-- Delta (estimate): cumulative 145729, buy share 0.507; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 51.7 to 52.2, POC 51.95. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 51.95, value 51.1 to 53.6
-- TPO: POC 51.95, value 51.7 to 52.6; Initial Balance 51.83 to 52.59, extension down; single prints -; poor high, excess low
+## INOXWIND · close 51.28
+- Volume profile (derived): POC 51.35, value 51.3 to 52.2; high-volume [51.75], low-volume -
+- VWAP 51.68 (bands 51.34 to 52.02); price is -1.18 sd from VWAP, state: below for 47 min
+- Delta (estimate): cumulative 501564, buy share 0.519
+- Yesterday's value 51.2 to 52.1, POC 51.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 51.95, value 51.1 to 53.0
+- TPO: POC 51.75, value 51.3 to 52.2; Initial Balance 51.25 to 52.45, extension down; single prints -; poor high, poor low
 
-## INTELLECT · close 594.0
-- Volume profile (derived): POC 595.5, value 583 to 598; high-volume [588.5, 591.5], low-volume -
-- VWAP 585.41 (bands 572.82 to 598.0); price is 0.68 sd from VWAP, state: reclaimed for 24 min
-- Delta (estimate): cumulative 388067, buy share 0.51
-- Yesterday's value 522 to 537, POC 530.5. Open was inside value: breakout above yesterday's value
+## INTELLECT · close 576.0
+- Volume profile (derived): POC 592.5, value 578 to 595; high-volume [577.5], low-volume -
+- VWAP 586.44 (bands 579.83 to 593.05); price is -1.58 sd from VWAP, state: below for 311 min
+- Delta (estimate): cumulative 118336, buy share 0.52
+- Yesterday's value 583 to 598, POC 595.5. Open was inside value: breakdown below yesterday's value
 - 5-day composite: POC 595.5, value 581 to 600
-- TPO: POC 593.5, value 559 to 602; Initial Balance 531.85 to 564.9, extension up; single prints [[565, 569]]; excess high, excess low
+- TPO: POC 583.5, value 575 to 590; Initial Balance 586.15 to 600.85, extension down; single prints -; excess high, poor low
 
-## IOB · close 29.91
-- Volume profile (derived): POC 29.98, value 29.85 to 30.2; high-volume -, low-volume -
-- VWAP 29.98 (bands 29.86 to 30.1); price is -0.57 sd from VWAP, state: lost for 16 min
-- Delta (estimate): cumulative 98200, buy share 0.509
-- Yesterday's value 29.9 to 30.35, POC 30.12. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 30.03, value 29.7 to 30.85
-- TPO: POC 30.03, value 29.9 to 30.15; Initial Balance 30.0 to 30.28, extension down; single prints -; poor high, poor low
+## IOB · close 30.1
+- Volume profile (derived): POC 30.12, value 30.0 to 30.55; high-volume [30.33], low-volume -
+- VWAP 30.42 (bands 30.15 to 30.68); price is -1.19 sd from VWAP, state: below for 340 min
+- Delta (estimate): cumulative 411732, buy share 0.53; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 29.85 to 30.2, POC 29.98. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 30.12, value 29.8 to 30.55
+- TPO: POC 30.12, value 30.0 to 30.55; Initial Balance 29.87 to 30.99, extension none; single prints -; excess high, excess low
 
-## IOC · close 144.62
-- Volume profile (derived): POC 144.88, value 143.75 to 145.0; high-volume -, low-volume -
-- VWAP 144.47 (bands 143.94 to 145.01); price is 0.28 sd from VWAP, state: above for 226 min
-- Delta (estimate): cumulative 784621, buy share 0.529
-- Yesterday's value 143.25 to 144.5, POC 143.38. Open was above value: acceptance above yesterday's value
+## IOC · close 146.98
+- Volume profile (derived): POC 147.12, value 146.5 to 147.75; high-volume -, low-volume -
+- VWAP 147.15 (bands 146.8 to 147.49); price is -0.48 sd from VWAP, state: below for 59 min
+- Delta (estimate): cumulative 1826872, buy share 0.585
+- Yesterday's value 143.75 to 145.0, POC 144.88. Open was above value: acceptance above yesterday's value
 - 5-day composite: POC 141.12, value 140.5 to 144.75
-- TPO: POC 144.62, value 143.5 to 145.25; Initial Balance 143.16 to 145.4, extension up; single prints -; excess high, poor low
+- TPO: POC 147.12, value 146.5 to 147.75; Initial Balance 145.76 to 147.7, extension up; single prints -; poor high, excess low
 
-## IPCALAB · close 1803.0
-- Volume profile (derived): POC 1799.0, value 1794 to 1804; high-volume -, low-volume -
-- VWAP 1797.06 (bands 1793.29 to 1800.84); price is 1.57 sd from VWAP, state: reclaimed for 12 min
-- Delta (estimate): cumulative 12014, buy share 0.542
-- Yesterday's value 1788 to 1850, POC 1809.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1735.0, value 1730 to 1812
-- TPO: POC 1797.0, value 1792 to 1802; Initial Balance 1794.1 to 1812.0, extension down; single prints -; excess high, excess low
+## IPCALAB · close 1842.0
+- Volume profile (derived): POC 1835.0, value 1830 to 1848; high-volume [1845.0], low-volume -
+- VWAP 1834.6 (bands 1823.71 to 1845.49); price is 0.68 sd from VWAP, state: above for 295 min
+- Delta (estimate): cumulative -5330, buy share 0.487; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 1794 to 1804, POC 1799.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1799.0, value 1790 to 1844
+- TPO: POC 1835.0, value 1814 to 1844; Initial Balance 1796.0 to 1824.0, extension up; single prints -; excess high, excess low
 
-## IRB · close 16.71
-- Volume profile (derived): POC 16.68, value 16.6 to 16.7; high-volume -, low-volume -
-- VWAP 16.67 (bands 16.64 to 16.7); price is 1.43 sd from VWAP, state: above for 187 min
-- Delta (estimate): cumulative 627751, buy share 0.581
-- Yesterday's value 16.6 to 16.85, POC 16.62. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 16.62, value 16.6 to 17.15
-- TPO: POC 16.68, value 16.6 to 16.7; Initial Balance 16.63 to 16.75, extension down; single prints -; poor high, poor low
+## IRB · close 16.76
+- Volume profile (derived): POC 16.78, value 16.75 to 16.9; high-volume -, low-volume -
+- VWAP 16.8 (bands 16.74 to 16.86); price is -0.71 sd from VWAP, state: below for 343 min
+- Delta (estimate): cumulative 871629, buy share 0.602; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 16.6 to 16.7, POC 16.68. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 16.78, value 16.55 to 16.9
+- TPO: POC 16.78, value 16.65 to 16.9; Initial Balance 16.66 to 16.98, extension none; single prints -; excess high, poor low
 
-## IRCON · close 107.11
-- Volume profile (derived): POC 107.12, value 106.5 to 107.75; high-volume -, low-volume -
-- VWAP 107.2 (bands 106.93 to 107.47); price is -0.33 sd from VWAP, state: below for 265 min
-- Delta (estimate): cumulative -5224, buy share 0.497
-- Yesterday's value 106.75 to 108.0, POC 107.38. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 107.62, value 106.5 to 109.75
-- TPO: POC 107.12, value 106.5 to 107.75; Initial Balance 106.9 to 108.0, extension down; single prints -; poor high, poor low
+## IRCON · close 106.96
+- Volume profile (derived): POC 107.62, value 106.5 to 108.25; high-volume -, low-volume -
+- VWAP 107.66 (bands 107.0 to 108.32); price is -1.06 sd from VWAP, state: below for 361 min
+- Delta (estimate): cumulative 96332, buy share 0.544
+- Yesterday's value 106.5 to 107.75, POC 107.12. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 107.62, value 106.5 to 109.25
+- TPO: POC 107.38, value 106.75 to 108.0; Initial Balance 107.3 to 109.4, extension down; single prints -; excess high, poor low
 
-## IRCTC · close 445.6
-- Volume profile (derived): POC 444.25, value 443.0 to 445.5; high-volume -, low-volume -
-- VWAP 444.23 (bands 443.2 to 445.26); price is 1.33 sd from VWAP, state: above for 48 min
-- Delta (estimate): cumulative -38776, buy share 0.465; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 439.0 to 445.5, POC 441.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 442.75, value 438.5 to 455.0
-- TPO: POC 444.25, value 443.0 to 445.5; Initial Balance 441.8 to 446.95, extension none; single prints -; poor high, excess low
+## IRCTC · close 446.5
+- Volume profile (derived): POC 446.75, value 445.5 to 448.0; high-volume -, low-volume -
+- VWAP 446.54 (bands 445.91 to 447.18); price is -0.07 sd from VWAP, state: lost for 25 min
+- Delta (estimate): cumulative 26458, buy share 0.519
+- Yesterday's value 443.0 to 445.5, POC 444.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 442.75, value 441.5 to 448.0
+- TPO: POC 446.75, value 445.5 to 448.0; Initial Balance 445.35 to 448.55, extension down; single prints -; excess high, poor low
 
-## IREDA · close 122.5
-- Volume profile (derived): POC 123.12, value 122.5 to 123.75; high-volume -, low-volume -
-- VWAP 122.96 (bands 122.47 to 123.44); price is -0.93 sd from VWAP, state: below for 92 min
-- Delta (estimate): cumulative -510779, buy share 0.434
-- Yesterday's value 123.0 to 125.75, POC 125.12. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 123.88, value 122.75 to 127.0
-- TPO: POC 123.12, value 122.5 to 123.75; Initial Balance 122.64 to 123.93, extension both; single prints -; poor high, poor low
+## IREDA · close 122.39
+- Volume profile (derived): POC 122.88, value 122.25 to 123.5; high-volume -, low-volume -
+- VWAP 122.94 (bands 122.44 to 123.44); price is -1.11 sd from VWAP, state: below for 35 min
+- Delta (estimate): cumulative -117906, buy share 0.483; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 122.5 to 123.75, POC 123.12. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 123.88, value 122.25 to 125.5
+- TPO: POC 122.88, value 122.25 to 123.5; Initial Balance 122.52 to 124.3, extension down; single prints -; excess high, excess low
 
-## IRFC · close 79.48
-- Volume profile (derived): POC 79.45, value 79.2 to 79.7; high-volume -, low-volume -
-- VWAP 79.47 (bands 79.28 to 79.65); price is 0.06 sd from VWAP, state: reclaimed for 3 min
-- Delta (estimate): cumulative 557841, buy share 0.556
-- Yesterday's value 79.0 to 79.7, POC 79.05. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 79.55, value 78.9 to 81.2
-- TPO: POC 79.45, value 79.2 to 79.7; Initial Balance 79.04 to 80.1, extension none; single prints -; excess high, poor low
+## IRFC · close 79.62
+- Volume profile (derived): POC 80.05, value 79.6 to 80.5; high-volume -, low-volume -
+- VWAP 80.09 (bands 79.77 to 80.41); price is -1.46 sd from VWAP, state: below for 136 min
+- Delta (estimate): cumulative 465764, buy share 0.532; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 79.2 to 79.7, POC 79.45. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 80.05, value 79.0 to 80.3
+- TPO: POC 80.05, value 79.6 to 80.3; Initial Balance 79.59 to 80.85, extension down; single prints -; excess high, poor low
 
 ## ITC · close 302.85
-- Volume profile (derived): POC 302.25, value 302.0 to 303.5; high-volume -, low-volume -
-- VWAP 302.42 (bands 302.02 to 302.81); price is 1.09 sd from VWAP, state: reclaimed for 17 min
-- Delta (estimate): cumulative 1113917, buy share 0.595
-- Yesterday's value 300.0 to 304.5, POC 301.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 302.25, value 298.0 to 304.5
-- TPO: POC 302.25, value 302.0 to 303.5; Initial Balance 301.65 to 303.95, extension down; single prints -; poor high, poor low
+- Volume profile (derived): POC 302.75, value 302.5 to 306.0; high-volume -, low-volume -
+- VWAP 304.26 (bands 303.08 to 305.44); price is -1.2 sd from VWAP, state: below for 132 min
+- Delta (estimate): cumulative 1092560, buy share 0.562; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 302.0 to 303.5, POC 302.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 302.75, value 298.5 to 304.0
+- TPO: POC 304.75, value 303.5 to 306.0; Initial Balance 302.85 to 304.6, extension both; single prints -; poor high, poor low
 
-## ITCHOTELS · close 196.99
-- Volume profile (derived): POC 200.38, value 197.25 to 201.0; high-volume [198.62, 199.38], low-volume [197.62, 198.38]
-- VWAP 199.64 (bands 198.03 to 201.25); price is -1.65 sd from VWAP, state: below for 323 min
-- Delta (estimate): cumulative 555348, buy share 0.578; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 197.25 to 198.5, POC 197.88. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 198.62, value 196.5 to 202.75
-- TPO: POC 199.12, value 198.0 to 201.25; Initial Balance 198.64 to 203.15, extension down; single prints -; excess high, poor low
+## ITCHOTELS · close 198.9
+- Volume profile (derived): POC 198.62, value 197.5 to 200.25; high-volume -, low-volume [198.12]
+- VWAP 198.32 (bands 197.21 to 199.43); price is 0.52 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 1827353, buy share 0.638
+- Yesterday's value 197.25 to 201.0, POC 200.38. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 198.62, value 197.0 to 199.75
+- TPO: POC 198.62, value 197.5 to 199.75; Initial Balance 195.97 to 198.29, extension up; single prints -; poor high, poor low
 
-## ITI · close 261.85
-- Volume profile (derived): POC 263.75, value 259.5 to 265.0; high-volume [261.25], low-volume -
-- VWAP 262.5 (bands 260.55 to 264.45); price is -0.33 sd from VWAP, state: lost for 13 min
-- Delta (estimate): cumulative 14198, buy share 0.51
-- Yesterday's value 259.5 to 262.0, POC 260.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 264.75, value 259.5 to 269.0
-- TPO: POC 262.75, value 259.5 to 264.0; Initial Balance 258.6 to 262.55, extension up; single prints -; excess high, poor low
+## ITI · close 262.0
+- Volume profile (derived): POC 261.75, value 260.5 to 265.0; high-volume -, low-volume -
+- VWAP 263.54 (bands 261.7 to 265.38); price is -0.84 sd from VWAP, state: lost for 24 min
+- Delta (estimate): cumulative 41238, buy share 0.53
+- Yesterday's value 259.5 to 265.0, POC 263.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 261.25, value 260.0 to 268.5
+- TPO: POC 261.75, value 260.5 to 264.0; Initial Balance 261.0 to 264.05, extension both; single prints -; excess high, poor low
 
-## J&KBANK · close 145.74
-- Volume profile (derived): POC 145.62, value 145.5 to 147.25; high-volume [146.62], low-volume -
-- VWAP 146.17 (bands 145.46 to 146.89); price is -0.61 sd from VWAP, state: lost for 16 min
-- Delta (estimate): cumulative 82964, buy share 0.527
-- Yesterday's value 147.25 to 149.5, POC 148.38. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 148.38, value 143.75 to 151.5
-- TPO: POC 145.62, value 145.0 to 146.75; Initial Balance 146.1 to 148.77, extension down; single prints -; excess high, poor low
+## J&KBANK · close 142.11
+- Volume profile (derived): POC 142.12, value 141.0 to 145.75; high-volume [145.12, 146.88], low-volume [143.38]
+- VWAP 143.91 (bands 142.01 to 145.81); price is -0.95 sd from VWAP, state: below for 348 min
+- Delta (estimate): cumulative -267454, buy share 0.454
+- Yesterday's value 145.5 to 147.25, POC 145.62. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 148.38, value 145.25 to 150.0
+- TPO: POC 145.12, value 143.0 to 147.75; Initial Balance 145.0 to 147.5, extension down; single prints [[143.5, 144.0]]; excess high, excess low
 
-## JAINREC · close 276.05
-- Volume profile (derived): POC 276.75, value 274.5 to 277.0; high-volume -, low-volume -
-- VWAP 276.15 (bands 275.29 to 277.0); price is -0.11 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 39916, buy share 0.569
-- Yesterday's value 273.5 to 277.0, POC 274.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 277.25, value 274.0 to 280.5
-- TPO: POC 275.25, value 274.0 to 276.5; Initial Balance 274.1 to 277.2, extension up; single prints -; poor high, poor low
+## JAINREC · close 276.0
+- Volume profile (derived): POC 276.25, value 274.0 to 277.5; high-volume -, low-volume -
+- VWAP 276.15 (bands 274.84 to 277.47); price is -0.12 sd from VWAP, state: below for 368 min
+- Delta (estimate): cumulative -33403, buy share 0.428
+- Yesterday's value 274.5 to 277.0, POC 276.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 277.25, value 274.0 to 278.5
+- TPO: POC 276.25, value 275.0 to 277.5; Initial Balance 275.15 to 279.3, extension down; single prints -; excess high, poor low
 
-## JBMA · close 471.0
-- Volume profile (derived): POC 471.25, value 466.0 to 472.5; high-volume [466.25], low-volume -
-- VWAP 469.14 (bands 466.73 to 471.55); price is 0.77 sd from VWAP, state: above for 82 min
-- Delta (estimate): cumulative 11443, buy share 0.521
-- Yesterday's value 462.0 to 466.5, POC 465.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 469.75, value 465.5 to 473.0
-- TPO: POC 466.75, value 465.5 to 472.0; Initial Balance 464.0 to 471.0, extension up; single prints -; poor high, excess low
+## JBMA · close 475.1
+- Volume profile (derived): POC 475.75, value 473.5 to 479.0; high-volume -, low-volume -
+- VWAP 475.11 (bands 472.81 to 477.42); price is -0.01 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 20163, buy share 0.54
+- Yesterday's value 466.0 to 472.5, POC 471.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 470.25, value 464.0 to 473.5
+- TPO: POC 475.25, value 472.0 to 477.5; Initial Balance 469.5 to 478.85, extension up; single prints -; poor high, excess low
 
-## JINDALSAW · close 235.05
-- Volume profile (derived): POC 236.38, value 234.75 to 237.5; high-volume -, low-volume -
-- VWAP 235.91 (bands 234.81 to 237.01); price is -0.78 sd from VWAP, state: lost for 13 min
-- Delta (estimate): cumulative 2465, buy share 0.504
-- Yesterday's value 232.0 to 234.25, POC 232.62. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 236.12, value 232.0 to 239.25
-- TPO: POC 236.38, value 234.75 to 237.5; Initial Balance 233.61 to 238.5, extension down; single prints -; excess high, poor low
+## JINDALSAW · close 235.96
+- Volume profile (derived): POC 235.88, value 235.25 to 237.5; high-volume [236.62], low-volume -
+- VWAP 236.64 (bands 235.55 to 237.74); price is -0.62 sd from VWAP, state: below for 223 min
+- Delta (estimate): cumulative 116074, buy share 0.624
+- Yesterday's value 234.75 to 237.5, POC 236.38. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 236.12, value 233.0 to 237.75
+- TPO: POC 236.62, value 235.0 to 237.25; Initial Balance 234.31 to 239.84, extension down; single prints -; excess high, poor low
 
-## JINDALSTEL · close 1110.0
-- Volume profile (derived): POC 1111.0, value 1106 to 1116; high-volume -, low-volume -
-- VWAP 1111.95 (bands 1108.74 to 1115.16); price is -0.61 sd from VWAP, state: lost for 15 min
-- Delta (estimate): cumulative -11035, buy share 0.494
-- Yesterday's value 1094 to 1104, POC 1099.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 1111.0, value 1098 to 1132
-- TPO: POC 1113.0, value 1108 to 1118; Initial Balance 1089.2 to 1119.4, extension up; single prints -; poor high, excess low
+## JINDALSTEL · close 1144.6
+- Volume profile (derived): POC 1143.0, value 1130 to 1146; high-volume [1125.0], low-volume [1135.0]
+- VWAP 1136.4 (bands 1128.36 to 1144.43); price is 1.02 sd from VWAP, state: above for 251 min
+- Delta (estimate): cumulative -26179, buy share 0.489; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 1106 to 1116, POC 1111.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1111.0, value 1094 to 1132
+- TPO: POC 1143.0, value 1126 to 1146; Initial Balance 1114.0 to 1126.3, extension up; single prints -; poor high, excess low
 
-## JIOFIN · close 216.54
-- Volume profile (derived): POC 216.62, value 215.5 to 216.75; high-volume -, low-volume -
-- VWAP 216.34 (bands 215.87 to 216.8); price is 0.44 sd from VWAP, state: above for 46 min
-- Delta (estimate): cumulative 7463, buy share 0.5
-- Yesterday's value 214.75 to 217.5, POC 215.38. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 216.62, value 215.0 to 220.25
-- TPO: POC 216.38, value 215.75 to 217.0; Initial Balance 215.0 to 217.0, extension up; single prints -; poor high, poor low
+## JIOFIN · close 214.6
+- Volume profile (derived): POC 217.88, value 215.75 to 218.5; high-volume [216.12], low-volume [216.62, 217.38]
+- VWAP 216.71 (bands 215.37 to 218.05); price is -1.57 sd from VWAP, state: below for 223 min
+- Delta (estimate): cumulative -42612, buy share 0.498
+- Yesterday's value 215.5 to 216.75, POC 216.62. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 216.62, value 215.0 to 219.25
+- TPO: POC 217.62, value 216.0 to 218.75; Initial Balance 217.11 to 218.88, extension down; single prints [[215.25, 215.75]]; poor high, excess low
 
-## JKCEMENT · close 5132.0
-- Volume profile (derived): POC 5155.0, value 5110 to 5180; high-volume -, low-volume -
-- VWAP 5135.06 (bands 5111.06 to 5159.07); price is -0.13 sd from VWAP, state: below for 126 min
-- Delta (estimate): cumulative -23004, buy share 0.326
-- Yesterday's value 5180 to 5380, POC 5195.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 5495.0, value 5150 to 5580
-- TPO: POC 5155.0, value 5110 to 5180; Initial Balance 5127.0 to 5229.5, extension down; single prints -; excess high, excess low
+## JKCEMENT · close 5144.0
+- Volume profile (derived): POC 5155.0, value 5130 to 5180; high-volume -, low-volume [5175.0]
+- VWAP 5158.51 (bands 5144.1 to 5172.92); price is -1.01 sd from VWAP, state: below for 54 min
+- Delta (estimate): cumulative 564, buy share 0.511
+- Yesterday's value 5110 to 5180, POC 5155.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 5155.0, value 5070 to 5380
+- TPO: POC 5155.0, value 5130 to 5180; Initial Balance 5149.0 to 5203.0, extension down; single prints -; poor high, poor low
 
-## JKTYRE · close 379.55
-- Volume profile (derived): POC 379.25, value 377.0 to 380.0; high-volume -, low-volume -
-- VWAP 377.96 (bands 376.39 to 379.53); price is 1.01 sd from VWAP, state: above for 187 min
-- Delta (estimate): cumulative 26312, buy share 0.545
-- Yesterday's value 373.5 to 379.0, POC 378.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 374.75, value 368.5 to 378.0
-- TPO: POC 379.25, value 375.0 to 379.5; Initial Balance 374.55 to 379.0, extension both; single prints -; poor high, poor low
+## JKTYRE · close 381.0
+- Volume profile (derived): POC 380.25, value 378.0 to 384.5; high-volume [377.25], low-volume [379.75]
+- VWAP 380.28 (bands 378.16 to 382.4); price is 0.34 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 2004, buy share 0.503
+- Yesterday's value 377.0 to 380.0, POC 379.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 375.25, value 371.0 to 380.5
+- TPO: POC 380.25, value 378.0 to 382.5; Initial Balance 380.5 to 384.4, extension down; single prints -; excess high, excess low
 
-## JMFINANCIL · close 108.1
-- Volume profile (derived): POC 107.88, value 107.75 to 108.5; high-volume -, low-volume [108.38]
-- VWAP 108.07 (bands 107.69 to 108.44); price is 0.09 sd from VWAP, state: reclaimed for 14 min
-- Delta (estimate): cumulative -18325, buy share 0.491
-- Yesterday's value 107.5 to 108.75, POC 108.12. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 108.12, value 107.5 to 110.25
-- TPO: POC 108.12, value 107.5 to 108.25; Initial Balance 107.45 to 109.44, extension none; single prints -; excess high, poor low
+## JMFINANCIL · close 108.01
+- Volume profile (derived): POC 107.62, value 107.5 to 108.75; high-volume [108.62], low-volume -
+- VWAP 108.07 (bands 107.6 to 108.55); price is -0.13 sd from VWAP, state: lost for 4 min
+- Delta (estimate): cumulative 5384, buy share 0.501
+- Yesterday's value 107.75 to 108.5, POC 107.88. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 108.12, value 107.5 to 109.75
+- TPO: POC 107.62, value 107.5 to 108.75; Initial Balance 107.71 to 109.2, extension both; single prints -; poor high, poor low
 
-## JPPOWER · close 12.98
-- Volume profile (derived): POC 13.03, value 13.0 to 13.15; high-volume -, low-volume -
-- VWAP 13.05 (bands 13.0 to 13.09); price is -1.39 sd from VWAP, state: below for 370 min
-- Delta (estimate): cumulative -3409896, buy share 0.406
-- Yesterday's value 12.95 to 13.1, POC 12.98. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 13.08, value 12.95 to 13.2
-- TPO: POC 13.03, value 13.0 to 13.15; Initial Balance 13.03 to 13.19, extension down; single prints -; poor high, poor low
+## JPPOWER · close 12.93
+- Volume profile (derived): POC 12.93, value 12.9 to 13.05; high-volume -, low-volume -
+- VWAP 12.96 (bands 12.93 to 12.99); price is -0.87 sd from VWAP, state: below for 303 min
+- Delta (estimate): cumulative -1918945, buy share 0.456
+- Yesterday's value 13.0 to 13.15, POC 13.03. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 13.08, value 12.9 to 13.1
+- TPO: POC 12.93, value 12.9 to 13.05; Initial Balance 12.9 to 13.06, extension none; single prints -; poor high, poor low
 
-## JSL · close 706.75
-- Volume profile (derived): POC 709.5, value 701 to 710; high-volume [701.5], low-volume -
-- VWAP 705.27 (bands 701.82 to 708.72); price is 0.43 sd from VWAP, state: above for 231 min
-- Delta (estimate): cumulative -622, buy share 0.499
-- Yesterday's value 708 to 716, POC 709.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 709.5, value 703 to 718
-- TPO: POC 709.5, value 705 to 712; Initial Balance 698.45 to 713.1, extension down; single prints -; excess high, poor low
+## JSL · close 713.85
+- Volume profile (derived): POC 712.5, value 712 to 717; high-volume [715.5], low-volume -
+- VWAP 713.52 (bands 711.82 to 715.21); price is 0.2 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -14150, buy share 0.455
+- Yesterday's value 701 to 710, POC 709.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 711.5, value 705 to 716
+- TPO: POC 713.5, value 711 to 716; Initial Balance 710.0 to 714.35, extension up; single prints -; poor high, poor low
 
-## JSWCEMENT · close 126.38
-- Volume profile (derived): POC 126.62, value 125.0 to 127.25; high-volume [127.88], low-volume -
-- VWAP 126.59 (bands 125.64 to 127.54); price is -0.22 sd from VWAP, state: lost for 7 min
-- Delta (estimate): cumulative -87003, buy share 0.472
-- Yesterday's value 126.0 to 127.25, POC 126.12. Open was below value: rejection: opened below value, closed back inside or above
+## JSWCEMENT · close 128.0
+- Volume profile (derived): POC 128.12, value 126.5 to 129.25; high-volume [127.12], low-volume [127.88]
+- VWAP 127.4 (bands 126.4 to 128.4); price is 0.6 sd from VWAP, state: above for 218 min
+- Delta (estimate): cumulative 61565, buy share 0.517
+- Yesterday's value 125.0 to 127.25, POC 126.62. Open was inside value: breakout above yesterday's value
 - 5-day composite: POC 135.62, value 134.5 to 140.25
-- TPO: POC 125.88, value 125.25 to 127.5; Initial Balance 125.05 to 127.99, extension both; single prints -; excess high, poor low
+- TPO: POC 126.62, value 126.0 to 128.25; Initial Balance 126.05 to 127.68, extension both; single prints -; excess high, poor low
 
-## JSWENERGY · close 489.6
+## JSWENERGY · close 489.5
 - Volume profile (derived): POC 488.25, value 487.0 to 489.5; high-volume -, low-volume -
-- VWAP 488.11 (bands 487.16 to 489.05); price is 1.58 sd from VWAP, state: reclaimed for 22 min
-- Delta (estimate): cumulative -1221, buy share 0.5
-- Yesterday's value 486.0 to 493.5, POC 492.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 488.25, value 487.0 to 499.5
-- TPO: POC 488.25, value 486.0 to 489.5; Initial Balance 485.0 to 492.2, extension none; single prints -; excess high, poor low
+- VWAP 488.7 (bands 487.82 to 489.58); price is 0.91 sd from VWAP, state: reclaimed for 24 min
+- Delta (estimate): cumulative 554224, buy share 0.659
+- Yesterday's value 487.0 to 489.5, POC 488.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 488.25, value 486.0 to 495.5
+- TPO: POC 488.75, value 487.5 to 491.0; Initial Balance 485.5 to 490.65, extension up; single prints -; poor high, excess low
 
-## JSWINFRA · close 345.7
-- Volume profile (derived): POC 348.25, value 347.0 to 351.5; high-volume [349.75], low-volume -
-- VWAP 347.84 (bands 345.74 to 349.94); price is -1.02 sd from VWAP, state: below for 272 min
-- Delta (estimate): cumulative 5847, buy share 0.503
-- Yesterday's value 351.0 to 354.5, POC 353.25. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 352.25, value 346.0 to 353.5
-- TPO: POC 347.75, value 344.5 to 351.0; Initial Balance 348.6 to 352.25, extension down; single prints -; poor high, poor low
+## JSWINFRA · close 344.4
+- Volume profile (derived): POC 348.25, value 344.0 to 349.5; high-volume [343.75], low-volume [344.75]
+- VWAP 346.48 (bands 344.49 to 348.46); price is -1.05 sd from VWAP, state: below for 48 min
+- Delta (estimate): cumulative 343382, buy share 0.595; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 347.0 to 351.5, POC 348.25. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 348.25, value 345.0 to 352.5
+- TPO: POC 348.25, value 346.0 to 349.5; Initial Balance 344.85 to 348.9, extension both; single prints -; excess high, poor low
 
-## JSWSTEEL · close 1341.3
-- Volume profile (derived): POC 1335.0, value 1326 to 1344; high-volume [1327.0], low-volume [1339.0]
-- VWAP 1331.7 (bands 1324.71 to 1338.69); price is 1.37 sd from VWAP, state: above for 375 min
-- Delta (estimate): cumulative 325849, buy share 0.624
-- Yesterday's value 1300 to 1314, POC 1305.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1317.0, value 1304 to 1342
-- TPO: POC 1333.0, value 1324 to 1342; Initial Balance 1301.1 to 1329.9, extension up; single prints -; poor high, excess low
+## JSWSTEEL · close 1345.0
+- Volume profile (derived): POC 1349.0, value 1344 to 1354; high-volume -, low-volume -
+- VWAP 1348.46 (bands 1345.61 to 1351.31); price is -1.22 sd from VWAP, state: below for 84 min
+- Delta (estimate): cumulative -8558, buy share 0.497
+- Yesterday's value 1326 to 1344, POC 1335.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1317.0, value 1304 to 1338
+- TPO: POC 1347.0, value 1342 to 1352; Initial Balance 1341.9 to 1350.6, extension both; single prints -; poor high, poor low
 
-## JUBLFOOD · close 410.5
-- Volume profile (derived): POC 408.25, value 401.0 to 410.5; high-volume [400.25, 402.75], low-volume [406.75]
-- VWAP 405.65 (bands 401.41 to 409.89); price is 1.14 sd from VWAP, state: above for 207 min
-- Delta (estimate): cumulative -1488, buy share 0.5
-- Yesterday's value 410.0 to 415.5, POC 414.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 408.25, value 403.0 to 424.5
-- TPO: POC 408.25, value 401.0 to 413.5; Initial Balance 412.75 to 418.0, extension down; single prints [[411.0, 412.5]]; excess high, excess low
+## JUBLFOOD · close 412.95
+- Volume profile (derived): POC 413.75, value 412.5 to 415.0; high-volume -, low-volume -
+- VWAP 413.51 (bands 412.43 to 414.6); price is -0.52 sd from VWAP, state: below for 72 min
+- Delta (estimate): cumulative 125271, buy share 0.568
+- Yesterday's value 401.0 to 410.5, POC 408.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 408.25, value 407.0 to 421.5
+- TPO: POC 413.25, value 412.0 to 415.5; Initial Balance 410.05 to 414.2, extension up; single prints -; excess high, excess low
 
-## JUBLINGREA · close 599.1
-- Volume profile (derived): POC 605.5, value 601 to 610; high-volume [601.5], low-volume [603.5]
-- VWAP 604.41 (bands 601.21 to 607.61); price is -1.66 sd from VWAP, state: below for 103 min
-- Delta (estimate): cumulative 6359, buy share 0.52; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 602 to 607, POC 602.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 602.5, value 590 to 609
-- TPO: POC 605.5, value 601 to 608; Initial Balance 602.85 to 612.0, extension down; single prints -; excess high, excess low
+## JUBLINGREA · close 595.45
+- Volume profile (derived): POC 599.5, value 595 to 606; high-volume [603.5], low-volume -
+- VWAP 603.04 (bands 597.32 to 608.76); price is -1.33 sd from VWAP, state: lost for 18 min
+- Delta (estimate): cumulative 8442, buy share 0.513; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 601 to 610, POC 605.5. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 602.5, value 596 to 609
+- TPO: POC 600.5, value 598 to 609; Initial Balance 597.1 to 605.25, extension both; single prints -; excess high, poor low
 
-## JWL · close 208.5
-- Volume profile (derived): POC 208.88, value 206.75 to 210.0; high-volume [207.12], low-volume -
-- VWAP 207.96 (bands 206.19 to 209.73); price is 0.3 sd from VWAP, state: reclaimed for 26 min
-- Delta (estimate): cumulative 311214, buy share 0.539
-- Yesterday's value 202.0 to 203.75, POC 203.12. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 208.88, value 201.75 to 214.0
-- TPO: POC 208.62, value 206.5 to 210.25; Initial Balance 201.54 to 211.0, extension none; single prints [[204.0, 206.5]]; poor high, excess low
+## JWL · close 207.25
+- Volume profile (derived): POC 208.38, value 207.25 to 210.5; high-volume -, low-volume [209.88]
+- VWAP 209.34 (bands 207.8 to 210.88); price is -1.36 sd from VWAP, state: below for 365 min
+- Delta (estimate): cumulative -27262, buy share 0.492; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 206.75 to 210.0, POC 208.88. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 208.88, value 205.25 to 210.5
+- TPO: POC 208.12, value 207.5 to 209.25; Initial Balance 208.1 to 213.52, extension down; single prints -; excess high, excess low
 
-## JYOTICNC · close 1191.0
-- Volume profile (derived): POC 1155.0, value 1134 to 1184; high-volume [1167.0, 1187.0], low-volume -
-- VWAP 1159.78 (bands 1140.47 to 1179.09); price is 1.62 sd from VWAP, state: above for 266 min
-- Delta (estimate): cumulative 57871, buy share 0.517; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 1104 to 1118, POC 1113.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1131.0, value 1110 to 1156
-- TPO: POC 1155.0, value 1122 to 1164; Initial Balance 1117.8 to 1148.0, extension up; single prints [[1170, 1178]]; excess high, poor low
+## JYOTICNC · close 1181.5
+- Volume profile (derived): POC 1209.0, value 1188 to 1214; high-volume [1189.0], low-volume [1195.0]
+- VWAP 1200.18 (bands 1189.16 to 1211.19); price is -1.7 sd from VWAP, state: below for 317 min
+- Delta (estimate): cumulative -31113, buy share 0.483
+- Yesterday's value 1134 to 1184, POC 1155.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1123.0, value 1110 to 1188
+- TPO: POC 1187.0, value 1182 to 1204; Initial Balance 1181.2 to 1222.9, extension down; single prints -; excess high, poor low
 
-## KAJARIACER · close 1200.8
-- Volume profile (derived): POC 1199.0, value 1194 to 1204; high-volume -, low-volume -
-- VWAP 1199.42 (bands 1197.46 to 1201.37); price is 0.71 sd from VWAP, state: above for 51 min
-- Delta (estimate): cumulative -38262, buy share 0.415
-- Yesterday's value 1202 to 1236, POC 1207.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1251.0, value 1210 to 1256
-- TPO: POC 1201.0, value 1196 to 1206; Initial Balance 1193.9 to 1206.4, extension up; single prints -; poor high, excess low
+## KAJARIACER · close 1184.0
+- Volume profile (derived): POC 1185.0, value 1184 to 1194; high-volume -, low-volume -
+- VWAP 1191.21 (bands 1184.65 to 1197.76); price is -1.1 sd from VWAP, state: below for 366 min
+- Delta (estimate): cumulative 15601, buy share 0.531
+- Yesterday's value 1194 to 1204, POC 1199.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1251.0, value 1198 to 1256
+- TPO: POC 1187.0, value 1182 to 1196; Initial Balance 1189.0 to 1214.9, extension down; single prints -; excess high, poor low
 
-## KALYANKJIL · close 688.1
-- Volume profile (derived): POC 690.5, value 684 to 703; high-volume [693.5, 705.5], low-volume [700.5]
-- VWAP 695.73 (bands 687.79 to 703.68); price is -0.96 sd from VWAP, state: below for 318 min
-- Delta (estimate): cumulative 26924, buy share 0.501
-- Yesterday's value 669 to 682, POC 671.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 702.5, value 686 to 707
-- TPO: POC 687.5, value 683 to 700; Initial Balance 676.75 to 711.35, extension none; single prints -; excess high, excess low
+## KALYANKJIL · close 704.0
+- Volume profile (derived): POC 705.5, value 697 to 716; high-volume [691.5, 708.5, 714.5], low-volume [700.5]
+- VWAP 703.29 (bands 695.13 to 711.45); price is 0.09 sd from VWAP, state: reclaimed for 2 min
+- Delta (estimate): cumulative 219306, buy share 0.509
+- Yesterday's value 684 to 703, POC 690.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 705.5, value 689 to 712
+- TPO: POC 706.5, value 696 to 717; Initial Balance 682.55 to 699.0, extension up; single prints [[700, 702]]; poor high, excess low
 
-## KARURVYSYA · close 347.15
-- Volume profile (derived): POC 345.25, value 337.0 to 350.5; high-volume [333.25, 335.25, 337.75, 342.25], low-volume [339.25, 342.75, 346.75, 349.25]
-- VWAP 340.66 (bands 335.46 to 345.87); price is 1.25 sd from VWAP, state: above for 217 min
-- Delta (estimate): cumulative 717858, buy share 0.546
-- Yesterday's value 325.0 to 332.5, POC 325.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 329.75, value 324.5 to 345.0
-- TPO: POC 333.75, value 331.5 to 343.0; Initial Balance 329.0 to 337.5, extension up; single prints [[339.5, 341.0]]; excess high, excess low
+## KARURVYSYA · close 338.65
+- Volume profile (derived): POC 338.75, value 337.5 to 342.0; high-volume [341.25], low-volume -
+- VWAP 340.15 (bands 337.63 to 342.67); price is -0.6 sd from VWAP, state: below for 291 min
+- Delta (estimate): cumulative -98407, buy share 0.483
+- Yesterday's value 337.0 to 350.5, POC 345.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 329.75, value 327.5 to 345.0
+- TPO: POC 338.75, value 336.5 to 342.0; Initial Balance 339.5 to 348.35, extension down; single prints -; excess high, poor low
 
-## KAYNES · close 2722.0
-- Volume profile (derived): POC 2717.5, value 2715 to 2750; high-volume -, low-volume -
-- VWAP 2729.05 (bands 2716.5 to 2741.59); price is -0.56 sd from VWAP, state: below for 288 min
-- Delta (estimate): cumulative -56705, buy share 0.47
-- Yesterday's value 2735 to 2800, POC 2747.5. Open was inside value: breakdown below yesterday's value
+## KAYNES · close 2749.9
+- Volume profile (derived): POC 2752.5, value 2740 to 2785; high-volume -, low-volume -
+- VWAP 2761.48 (bands 2743.28 to 2779.68); price is -0.64 sd from VWAP, state: below for 118 min
+- Delta (estimate): cumulative 25868, buy share 0.513
+- Yesterday's value 2715 to 2750, POC 2717.5. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 2747.5, value 2695 to 2850
-- TPO: POC 2717.5, value 2715 to 2750; Initial Balance 2712.1 to 2768.2, extension down; single prints -; excess high, poor low
+- TPO: POC 2757.5, value 2725 to 2770; Initial Balance 2729.0 to 2759.5, extension both; single prints -; excess high, poor low
 
-## KEC · close 283.5
-- Volume profile (derived): POC 284.25, value 283.0 to 285.5; high-volume -, low-volume -
-- VWAP 284.81 (bands 283.64 to 285.99); price is -1.12 sd from VWAP, state: below for 219 min
-- Delta (estimate): cumulative 108399, buy share 0.556
-- Yesterday's value 282.5 to 285.0, POC 283.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 283.75, value 281.0 to 293.0
-- TPO: POC 284.25, value 283.0 to 285.5; Initial Balance 283.5 to 288.05, extension down; single prints -; excess high, poor low
+## KEC · close 288.4
+- Volume profile (derived): POC 286.25, value 286.0 to 288.5; high-volume [287.75], low-volume -
+- VWAP 287.03 (bands 285.95 to 288.1); price is 1.28 sd from VWAP, state: reclaimed for 21 min
+- Delta (estimate): cumulative 58523, buy share 0.531
+- Yesterday's value 283.0 to 285.5, POC 284.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 283.75, value 281.5 to 291.0
+- TPO: POC 286.25, value 285.0 to 287.5; Initial Balance 283.7 to 289.7, extension none; single prints -; excess high, excess low
 
-## KEI · close 3714.0
-- Volume profile (derived): POC 3697.5, value 3665 to 3720; high-volume -, low-volume -
-- VWAP 3681.03 (bands 3656.21 to 3705.86); price is 1.33 sd from VWAP, state: above for 269 min
-- Delta (estimate): cumulative 55806, buy share 0.547
-- Yesterday's value 3660 to 3705, POC 3672.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 3672.5, value 3660 to 3765
-- TPO: POC 3687.5, value 3665 to 3720; Initial Balance 3626.0 to 3694.7, extension up; single prints -; poor high, poor low
+## KEI · close 3886.0
+- Volume profile (derived): POC 3902.5, value 3880 to 3995; high-volume [3832.5, 3887.5, 3932.5, 3957.5], low-volume -
+- VWAP 3895.67 (bands 3835.17 to 3956.18); price is -0.16 sd from VWAP, state: below for 31 min
+- Delta (estimate): cumulative 78094, buy share 0.543
+- Yesterday's value 3665 to 3720, POC 3697.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 3677.5, value 3655 to 3840
+- TPO: POC 3897.5, value 3815 to 3990; Initial Balance 3717.1 to 3805.1, extension up; single prints [[3840, 3875]]; excess high, excess low
 
-## KFINTECH · close 969.0
-- Volume profile (derived): POC 964.5, value 960 to 969; high-volume -, low-volume -
-- VWAP 967.6 (bands 961.71 to 973.49); price is 0.24 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 53613, buy share 0.531
-- Yesterday's value 956 to 983, POC 958.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 961.5, value 953 to 970
-- TPO: POC 965.5, value 961 to 974; Initial Balance 968.05 to 989.95, extension down; single prints -; excess high, poor low
+## KFINTECH · close 977.4
+- Volume profile (derived): POC 976.5, value 970 to 979; high-volume -, low-volume -
+- VWAP 973.77 (bands 969.36 to 978.19); price is 0.82 sd from VWAP, state: above for 235 min
+- Delta (estimate): cumulative 87467, buy share 0.585
+- Yesterday's value 960 to 969, POC 964.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 964.5, value 956 to 977
+- TPO: POC 977.5, value 967 to 980; Initial Balance 965.0 to 981.3, extension down; single prints -; poor high, poor low
 
-## KIMS · close 764.0
-- Volume profile (derived): POC 761.5, value 759 to 766; high-volume -, low-volume -
-- VWAP 763.26 (bands 760.09 to 766.42); price is 0.24 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative -217, buy share 0.499
-- Yesterday's value 763 to 774, POC 767.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 779.5, value 759 to 786
-- TPO: POC 760.5, value 758 to 765; Initial Balance 764.0 to 774.7, extension down; single prints -; excess high, poor low
+## KIMS · close 765.0
+- Volume profile (derived): POC 770.5, value 764 to 771; high-volume [767.5], low-volume -
+- VWAP 768.59 (bands 766.18 to 770.99); price is -1.49 sd from VWAP, state: lost for 11 min
+- Delta (estimate): cumulative 2038, buy share 0.507
+- Yesterday's value 759 to 766, POC 761.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 767.5, value 759 to 788
+- TPO: POC 767.5, value 765 to 770; Initial Balance 762.5 to 771.0, extension up; single prints -; excess high, poor low
 
-## KIRLOSBROS · close 1588.5
-- Volume profile (derived): POC 1589.0, value 1584 to 1594; high-volume -, low-volume -
-- VWAP 1590.15 (bands 1584.84 to 1595.47); price is -0.31 sd from VWAP, state: lost for 13 min
-- Delta (estimate): cumulative 3126, buy share 0.547
-- Yesterday's value 1552 to 1582, POC 1557.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1567.0, value 1554 to 1584
-- TPO: POC 1589.0, value 1580 to 1594; Initial Balance 1579.7 to 1615.9, extension none; single prints -; excess high, poor low
+## KIRLOSBROS · close 1610.0
+- Volume profile (derived): POC 1587.0, value 1582 to 1608; high-volume [1607.0], low-volume -
+- VWAP 1598.73 (bands 1588.97 to 1608.48); price is 1.16 sd from VWAP, state: above for 55 min
+- Delta (estimate): cumulative 3059, buy share 0.547
+- Yesterday's value 1584 to 1594, POC 1589.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1589.0, value 1560 to 1598
+- TPO: POC 1587.0, value 1582 to 1604; Initial Balance 1582.2 to 1615.0, extension none; single prints -; poor high, poor low
 
-## KIRLOSENG · close 1715.0
-- Volume profile (derived): POC 1719.0, value 1706 to 1748; high-volume [1747.0, 1757.0], low-volume [1733.0]
-- VWAP 1732.74 (bands 1716.39 to 1749.1); price is -1.08 sd from VWAP, state: below for 321 min
-- Delta (estimate): cumulative -4336, buy share 0.49; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 1774 to 1804, POC 1799.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1797.0, value 1704 to 1806
-- TPO: POC 1739.0, value 1730 to 1776; Initial Balance 1752.1 to 1777.5, extension down; single prints [[1730, 1734]]; excess high, excess low
+## KIRLOSENG · close 1697.0
+- Volume profile (derived): POC 1697.0, value 1692 to 1714; high-volume [1713.0], low-volume -
+- VWAP 1705.59 (bands 1695.96 to 1715.21); price is -0.89 sd from VWAP, state: below for 44 min
+- Delta (estimate): cumulative -30179, buy share 0.445
+- Yesterday's value 1706 to 1748, POC 1719.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1797.0, value 1736 to 1842
+- TPO: POC 1711.0, value 1694 to 1716; Initial Balance 1690.1 to 1735.7, extension down; single prints -; excess high, poor low
 
-## KOTAKBANK · close 520.95
-- Volume profile (derived): POC 520.5, value 518 to 523; high-volume -, low-volume -
-- VWAP 521.04 (bands 519.04 to 523.05); price is -0.05 sd from VWAP, state: lost for 11 min
-- Delta (estimate): cumulative 681155, buy share 0.524
-- Yesterday's value 527 to 536, POC 529.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 515.5, value 513 to 524
-- TPO: POC 520.5, value 518 to 525; Initial Balance 522.5 to 529.0, extension down; single prints -; excess high, poor low
+## KOTAKBANK · close 519.3
+- Volume profile (derived): POC 519.5, value 518 to 522; high-volume -, low-volume [520.5]
+- VWAP 520.56 (bands 518.68 to 522.44); price is -0.67 sd from VWAP, state: below for 268 min
+- Delta (estimate): cumulative -327248, buy share 0.486
+- Yesterday's value 518 to 523, POC 520.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 519.5, value 513 to 524
+- TPO: POC 519.5, value 519 to 524; Initial Balance 521.0 to 524.9, extension both; single prints -; poor high, poor low
 
-## KPIL · close 1332.2
-- Volume profile (derived): POC 1313.0, value 1304 to 1326; high-volume -, low-volume [1323.0]
-- VWAP 1318.8 (bands 1310.86 to 1326.74); price is 1.69 sd from VWAP, state: above for 51 min
-- Delta (estimate): cumulative 13036, buy share 0.589
-- Yesterday's value 1292 to 1310, POC 1297.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1313.0, value 1304 to 1334
-- TPO: POC 1313.0, value 1304 to 1318; Initial Balance 1302.2 to 1315.2, extension up; single prints [[1322, 1326]]; poor high, poor low
+## KPIL · close 1320.5
+- Volume profile (derived): POC 1325.0, value 1320 to 1326; high-volume -, low-volume -
+- VWAP 1322.78 (bands 1319.86 to 1325.71); price is -0.78 sd from VWAP, state: lost for 3 min
+- Delta (estimate): cumulative -59113, buy share 0.351
+- Yesterday's value 1304 to 1326, POC 1313.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1325.0, value 1312 to 1334
+- TPO: POC 1325.0, value 1320 to 1330; Initial Balance 1320.1 to 1336.1, extension down; single prints -; excess high, poor low
 
-## KPITTECH · close 546.9
-- Volume profile (derived): POC 545.5, value 539 to 550; high-volume [540.5], low-volume -
-- VWAP 542.9 (bands 537.18 to 548.61); price is 0.7 sd from VWAP, state: above for 46 min
-- Delta (estimate): cumulative 650048, buy share 0.533
-- Yesterday's value 510 to 521, POC 510.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 545.5, value 533 to 552
-- TPO: POC 544.5, value 536 to 551; Initial Balance 511.0 to 548.5, extension up; single prints -; excess high, excess low
+## KPITTECH · close 550.25
+- Volume profile (derived): POC 549.5, value 537 to 552; high-volume [534.5], low-volume [546.5]
+- VWAP 543.27 (bands 536.92 to 549.61); price is 1.1 sd from VWAP, state: above for 302 min
+- Delta (estimate): cumulative 54332, buy share 0.51
+- Yesterday's value 539 to 550, POC 545.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 545.5, value 535 to 552
+- TPO: POC 546.5, value 538 to 551; Initial Balance 532.0 to 546.65, extension up; single prints -; excess high, poor low
 
-## KPRMILL · close 1210.1
-- Volume profile (derived): POC 1215.0, value 1198 to 1240; high-volume [1201.0, 1249.0], low-volume -
-- VWAP 1221.39 (bands 1204.67 to 1238.11); price is -0.68 sd from VWAP, state: below for 346 min
-- Delta (estimate): cumulative -28693, buy share 0.471
-- Yesterday's value 1200 to 1214, POC 1213.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1197.0, value 1192 to 1218
-- TPO: POC 1217.0, value 1196 to 1226; Initial Balance 1210.0 to 1252.3, extension down; single prints -; excess high, poor low
+## KPRMILL · close 1243.0
+- Volume profile (derived): POC 1233.0, value 1220 to 1246; high-volume [1221.0], low-volume [1227.0]
+- VWAP 1229.22 (bands 1220.86 to 1237.58); price is 1.65 sd from VWAP, state: reclaimed for 30 min
+- Delta (estimate): cumulative 68821, buy share 0.598
+- Yesterday's value 1198 to 1240, POC 1215.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1197.0, value 1192 to 1230
+- TPO: POC 1219.0, value 1214 to 1232; Initial Balance 1212.2 to 1244.7, extension both; single prints -; poor high, excess low
 
-## KSB · close 642.75
-- Volume profile (derived): POC 643.5, value 643 to 648; high-volume -, low-volume -
-- VWAP 644.41 (bands 642.66 to 646.16); price is -0.95 sd from VWAP, state: below for 366 min
-- Delta (estimate): cumulative -5829, buy share 0.412
-- Yesterday's value 643 to 652, POC 643.5. Open was inside value: breakdown below yesterday's value
+## KSB · close 647.0
+- Volume profile (derived): POC 647.5, value 645 to 650; high-volume -, low-volume -
+- VWAP 647.03 (bands 645.14 to 648.93); price is -0.02 sd from VWAP, state: lost for 2 min
+- Delta (estimate): cumulative -2443, buy share 0.472
+- Yesterday's value 643 to 648, POC 643.5. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 643.5, value 641 to 648
-- TPO: POC 643.5, value 641 to 646; Initial Balance 644.05 to 648.95, extension down; single prints -; poor high, poor low
+- TPO: POC 645.5, value 643 to 648; Initial Balance 643.35 to 648.95, extension both; single prints -; poor high, poor low
 
-## LALPATHLAB · close 2018.0
-- Volume profile (derived): POC 2002.5, value 1990 to 2025; high-volume [2017.5], low-volume -
-- VWAP 2009.88 (bands 1999.67 to 2020.09); price is 0.79 sd from VWAP, state: reclaimed for 18 min
-- Delta (estimate): cumulative 17062, buy share 0.523
-- Yesterday's value 1990 to 2015, POC 1992.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1997.5, value 1985 to 2020
-- TPO: POC 2002.5, value 1990 to 2025; Initial Balance 1993.0 to 2034.0, extension up; single prints -; poor high, poor low
+## LALPATHLAB · close 2015.0
+- Volume profile (derived): POC 2027.5, value 2010 to 2040; high-volume -, low-volume -
+- VWAP 2028.71 (bands 2016.4 to 2041.02); price is -1.11 sd from VWAP, state: below for 149 min
+- Delta (estimate): cumulative -8251, buy share 0.49
+- Yesterday's value 1990 to 2025, POC 2002.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1997.5, value 1985 to 2030
+- TPO: POC 2027.5, value 2015 to 2050; Initial Balance 2014.0 to 2050.0, extension both; single prints -; poor high, poor low
 
-## LAURUSLABS · close 2743.0
-- Volume profile (derived): POC 2747.5, value 2675 to 2770; high-volume [2637.5, 2682.5], low-volume [2717.5]
-- VWAP 2707.81 (bands 2662.03 to 2753.6); price is 0.77 sd from VWAP, state: above for 373 min
-- Delta (estimate): cumulative 416694, buy share 0.552
-- Yesterday's value 2555 to 2580, POC 2567.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 2557.5, value 2505 to 2670
-- TPO: POC 2742.5, value 2660 to 2765; Initial Balance 2583.0 to 2668.4, extension up; single prints [[2695, 2725]]; poor high, excess low
+## LAURUSLABS · close 2734.0
+- Volume profile (derived): POC 2742.5, value 2740 to 2765; high-volume [2757.5], low-volume -
+- VWAP 2750.89 (bands 2740.35 to 2761.43); price is -1.6 sd from VWAP, state: below for 119 min
+- Delta (estimate): cumulative 88810, buy share 0.523
+- Yesterday's value 2675 to 2770, POC 2747.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 2742.5, value 2560 to 2775
+- TPO: POC 2752.5, value 2740 to 2765; Initial Balance 2725.1 to 2768.0, extension up; single prints -; poor high, poor low
 
-## LEMONTREE · close 125.1
-- Volume profile (derived): POC 125.12, value 124.5 to 125.25; high-volume -, low-volume -
-- VWAP 124.93 (bands 124.57 to 125.29); price is 0.47 sd from VWAP, state: reclaimed for 9 min
-- Delta (estimate): cumulative 220537, buy share 0.535
-- Yesterday's value 123.5 to 124.5, POC 123.88. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 125.12, value 123.5 to 127.25
-- TPO: POC 124.62, value 124.0 to 125.25; Initial Balance 123.65 to 125.98, extension none; single prints -; poor high, excess low
+## LEMONTREE · close 122.99
+- Volume profile (derived): POC 123.38, value 123.25 to 124.0; high-volume -, low-volume -
+- VWAP 123.59 (bands 123.22 to 123.96); price is -1.64 sd from VWAP, state: below for 369 min
+- Delta (estimate): cumulative -59227, buy share 0.491
+- Yesterday's value 124.5 to 125.25, POC 125.12. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 125.12, value 123.5 to 125.75
+- TPO: POC 123.62, value 123.0 to 124.25; Initial Balance 123.6 to 125.88, extension down; single prints -; excess high, excess low
 
-## LENSKART · close 718.55
-- Volume profile (derived): POC 720.5, value 718 to 725; high-volume -, low-volume -
-- VWAP 720.84 (bands 718.31 to 723.38); price is -0.9 sd from VWAP, state: lost for 3 min
-- Delta (estimate): cumulative -772842, buy share 0.387
-- Yesterday's value 704 to 723, POC 720.5. Open was inside value: balance: opened and stayed in yesterday's value
+## LENSKART · close 720.0
+- Volume profile (derived): POC 718.5, value 714 to 721; high-volume -, low-volume -
+- VWAP 718.52 (bands 715.48 to 721.55); price is 0.49 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 88328, buy share 0.521
+- Yesterday's value 718 to 725, POC 720.5. Open was below value: rejection: opened below value, closed back inside or above
 - 5-day composite: POC 720.5, value 714 to 731
-- TPO: POC 720.5, value 716 to 725; Initial Balance 714.6 to 727.95, extension none; single prints -; poor high, poor low
+- TPO: POC 718.5, value 716 to 723; Initial Balance 711.25 to 721.8, extension up; single prints -; excess high, excess low
 
-## LGEINDIA · close 1733.3
-- Volume profile (derived): POC 1731.0, value 1730 to 1744; high-volume -, low-volume -
-- VWAP 1733.86 (bands 1728.16 to 1739.55); price is -0.1 sd from VWAP, state: lost for 2 min
-- Delta (estimate): cumulative -29211, buy share 0.463
-- Yesterday's value 1746 to 1756, POC 1751.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1765.0, value 1748 to 1778
-- TPO: POC 1735.0, value 1726 to 1744; Initial Balance 1739.3 to 1755.2, extension down; single prints -; excess high, poor low
+## LGEINDIA · close 1739.1
+- Volume profile (derived): POC 1741.0, value 1740 to 1766; high-volume [1765.0], low-volume [1749.0]
+- VWAP 1756.12 (bands 1744.82 to 1767.42); price is -1.51 sd from VWAP, state: below for 63 min
+- Delta (estimate): cumulative -72220, buy share 0.467
+- Yesterday's value 1730 to 1744, POC 1731.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1741.0, value 1728 to 1762
+- TPO: POC 1765.0, value 1752 to 1774; Initial Balance 1743.3 to 1766.9, extension both; single prints -; poor high, poor low
 
-## LICHSGFIN · close 612.5
-- Volume profile (derived): POC 607.5, value 599 to 608; high-volume [601.5], low-volume [605.5]
-- VWAP 605.26 (bands 601.7 to 608.83); price is 2.03 sd from VWAP, state: above for 191 min
-- Delta (estimate): cumulative 258882, buy share 0.542
-- Yesterday's value 599 to 612, POC 603.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 603.5, value 599 to 614
-- TPO: POC 603.5, value 601 to 610; Initial Balance 595.8 to 607.6, extension up; single prints -; poor high, excess low
+## LICHSGFIN · close 603.05
+- Volume profile (derived): POC 605.5, value 603 to 610; high-volume [608.5], low-volume -
+- VWAP 607.3 (bands 604.1 to 610.51); price is -1.33 sd from VWAP, state: below for 367 min
+- Delta (estimate): cumulative 214692, buy share 0.553; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 599 to 608, POC 607.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 603.5, value 599 to 612
+- TPO: POC 605.5, value 603 to 610; Initial Balance 607.85 to 617.05, extension down; single prints -; excess high, excess low
 
-## LICI · close 406.95
-- Volume profile (derived): POC 406.25, value 406.0 to 408.5; high-volume [407.75], low-volume -
-- VWAP 407.15 (bands 406.29 to 408.0); price is -0.23 sd from VWAP, state: lost for 28 min
-- Delta (estimate): cumulative -1036166, buy share 0.408
-- Yesterday's value 403.0 to 406.5, POC 404.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 406.25, value 401.0 to 413.5
-- TPO: POC 406.75, value 405.5 to 408.0; Initial Balance 405.15 to 408.6, extension up; single prints -; poor high, poor low
+## LICI · close 409.7
+- Volume profile (derived): POC 410.25, value 409.0 to 411.5; high-volume -, low-volume -
+- VWAP 410.32 (bands 409.33 to 411.31); price is -0.63 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -204126, buy share 0.484
+- Yesterday's value 406.0 to 408.5, POC 406.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 406.25, value 405.0 to 411.5
+- TPO: POC 409.75, value 408.5 to 412.0; Initial Balance 408.75 to 412.9, extension down; single prints -; poor high, poor low
 
-## LINDEINDIA · close 6575.5
-- Volume profile (derived): POC 6575.0, value 6550 to 6600; high-volume -, low-volume [6595.0]
-- VWAP 6577.36 (bands 6560.66 to 6594.06); price is -0.11 sd from VWAP, state: lost for 2 min
-- Delta (estimate): cumulative -3330, buy share 0.353
-- Yesterday's value 6580 to 6650, POC 6585.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 6585.0, value 6540 to 6730
-- TPO: POC 6575.0, value 6550 to 6600; Initial Balance 6555.5 to 6625.0, extension up; single prints -; poor high, poor low
+## LINDEINDIA · close 6413.5
+- Volume profile (derived): POC 6475.0, value 6390 to 6500; high-volume [6545.0], low-volume -
+- VWAP 6465.17 (bands 6421.05 to 6509.29); price is -1.17 sd from VWAP, state: below for 87 min
+- Delta (estimate): cumulative -1904, buy share 0.47; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 6550 to 6600, POC 6575.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 6585.0, value 6460 to 6670
+- TPO: POC 6475.0, value 6450 to 6560; Initial Balance 6534.0 to 6610.0, extension down; single prints -; excess high, poor low
 
-## LLOYDSME · close 1510.3
-- Volume profile (derived): POC 1487.0, value 1482 to 1508; high-volume [1507.0], low-volume [1499.0]
-- VWAP 1501.43 (bands 1489.04 to 1513.82); price is 0.72 sd from VWAP, state: above for 130 min
-- Delta (estimate): cumulative 6193, buy share 0.505
-- Yesterday's value 1506 to 1516, POC 1511.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1511.0, value 1502 to 1536
-- TPO: POC 1491.0, value 1482 to 1516; Initial Balance 1488.2 to 1517.6, extension both; single prints -; excess high, poor low
+## LLOYDSME · close 1554.0
+- Volume profile (derived): POC 1565.0, value 1544 to 1572; high-volume [1531.0, 1555.0], low-volume -
+- VWAP 1551.36 (bands 1537.0 to 1565.72); price is 0.18 sd from VWAP, state: above for 262 min
+- Delta (estimate): cumulative 75416, buy share 0.595
+- Yesterday's value 1482 to 1508, POC 1487.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1511.0, value 1494 to 1536
+- TPO: POC 1563.0, value 1530 to 1572; Initial Balance 1510.5 to 1537.5, extension up; single prints [[1538, 1542]]; poor high, excess low
 
-## LODHA · close 1197.0
-- Volume profile (derived): POC 1201.0, value 1188 to 1206; high-volume -, low-volume -
-- VWAP 1200.21 (bands 1192.47 to 1207.95); price is -0.42 sd from VWAP, state: lost for 5 min
-- Delta (estimate): cumulative 133351, buy share 0.548
-- Yesterday's value 1214 to 1240, POC 1215.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1303.0, value 1230 to 1324
-- TPO: POC 1201.0, value 1188 to 1206; Initial Balance 1188.0 to 1235.4, extension down; single prints -; excess high, poor low
+## LODHA · close 1198.6
+- Volume profile (derived): POC 1203.0, value 1198 to 1220; high-volume [1223.0], low-volume -
+- VWAP 1212.9 (bands 1202.78 to 1223.02); price is -1.41 sd from VWAP, state: below for 245 min
+- Delta (estimate): cumulative 67244, buy share 0.52; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1188 to 1206, POC 1201.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1203.0, value 1190 to 1260
+- TPO: POC 1205.0, value 1200 to 1222; Initial Balance 1200.2 to 1238.3, extension down; single prints -; excess high, poor low
 
-## LT · close 4140.9
-- Volume profile (derived): POC 4107.5, value 4095 to 4130; high-volume -, low-volume [4127.5]
-- VWAP 4114.77 (bands 4102.06 to 4127.49); price is 2.05 sd from VWAP, state: above for 48 min
-- Delta (estimate): cumulative 220806, buy share 0.613
-- Yesterday's value 4115 to 4140, POC 4127.5. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 4117.5, value 4105 to 4150
-- TPO: POC 4112.5, value 4090 to 4125; Initial Balance 4100.0 to 4128.4, extension both; single prints -; poor high, poor low
+## LT · close 4162.6
+- Volume profile (derived): POC 4172.5, value 4160 to 4185; high-volume -, low-volume -
+- VWAP 4170.4 (bands 4160.72 to 4180.09); price is -0.81 sd from VWAP, state: below for 104 min
+- Delta (estimate): cumulative 41142, buy share 0.509
+- Yesterday's value 4095 to 4130, POC 4107.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 4117.5, value 4095 to 4150
+- TPO: POC 4167.5, value 4155 to 4190; Initial Balance 4135.0 to 4184.3, extension up; single prints -; poor high, excess low
 
-## LTF · close 262.8
-- Volume profile (derived): POC 260.75, value 259.5 to 263.0; high-volume [262.75], low-volume -
-- VWAP 261.2 (bands 260.11 to 262.28); price is 1.48 sd from VWAP, state: above for 94 min
-- Delta (estimate): cumulative 693928, buy share 0.61
-- Yesterday's value 260.0 to 264.5, POC 264.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 260.75, value 258.5 to 272.0
-- TPO: POC 260.75, value 258.5 to 262.0; Initial Balance 259.05 to 264.7, extension down; single prints -; excess high, excess low
+## LTF · close 268.25
+- Volume profile (derived): POC 268.25, value 267.0 to 269.5; high-volume -, low-volume -
+- VWAP 267.9 (bands 266.81 to 268.99); price is 0.32 sd from VWAP, state: reclaimed for 4 min
+- Delta (estimate): cumulative 188726, buy share 0.522
+- Yesterday's value 259.5 to 263.0, POC 260.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 260.75, value 259.5 to 270.0
+- TPO: POC 268.25, value 266.0 to 269.5; Initial Balance 261.85 to 268.5, extension up; single prints -; poor high, excess low
 
-## LTFOODS · close 409.45
-- Volume profile (derived): POC 408.75, value 406.5 to 410.0; high-volume [406.75], low-volume -
-- VWAP 408.08 (bands 406.93 to 409.24); price is 1.18 sd from VWAP, state: reclaimed for 30 min
-- Delta (estimate): cumulative 7820, buy share 0.516
-- Yesterday's value 404.0 to 407.5, POC 405.25. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 409.25, value 403.0 to 409.5
-- TPO: POC 407.25, value 405.0 to 409.5; Initial Balance 403.4 to 407.65, extension up; single prints -; poor high, excess low
+## LTFOODS · close 407.5
+- Volume profile (derived): POC 405.25, value 403.0 to 407.5; high-volume -, low-volume -
+- VWAP 405.22 (bands 403.3 to 407.13); price is 1.19 sd from VWAP, state: reclaimed for 4 min
+- Delta (estimate): cumulative 13705, buy share 0.527
+- Yesterday's value 406.5 to 410.0, POC 408.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 405.25, value 403.0 to 408.5
+- TPO: POC 405.25, value 402.0 to 407.5; Initial Balance 406.75 to 411.95, extension down; single prints -; excess high, poor low
 
-## LTM · close 4480.0
-- Volume profile (derived): POC 4477.5, value 4455 to 4520; high-volume [4502.5, 4532.5], low-volume -
-- VWAP 4478.63 (bands 4440.82 to 4516.44); price is 0.04 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative -18806, buy share 0.495
-- Yesterday's value 4240 to 4275, POC 4262.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 4477.5, value 4295 to 4545
-- TPO: POC 4482.5, value 4440 to 4535; Initial Balance 4268.0 to 4540.0, extension none; single prints -; poor high, excess low
+## LTM · close 4520.0
+- Volume profile (derived): POC 4562.5, value 4510 to 4585; high-volume [4512.5], low-volume -
+- VWAP 4516.68 (bands 4459.73 to 4573.64); price is 0.06 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -16124, buy share 0.489
+- Yesterday's value 4455 to 4520, POC 4477.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 4477.5, value 4385 to 4580
+- TPO: POC 4517.5, value 4465 to 4590; Initial Balance 4370.6 to 4470.4, extension up; single prints [[4475, 4495]]; excess high, excess low
 
-## LTTS · close 4500.0
-- Volume profile (derived): POC 4482.5, value 4430 to 4515; high-volume [4407.5, 4437.5], low-volume [4452.5]
-- VWAP 4460.05 (bands 4425.62 to 4494.49); price is 1.16 sd from VWAP, state: above for 182 min
-- Delta (estimate): cumulative 61566, buy share 0.621
-- Yesterday's value 4325 to 4360, POC 4337.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 4357.5, value 4325 to 4430
-- TPO: POC 4412.5, value 4380 to 4485; Initial Balance 4339.0 to 4447.4, extension up; single prints -; poor high, excess low
+## LTTS · close 4590.0
+- Volume profile (derived): POC 4567.5, value 4495 to 4610; high-volume [4477.5, 4592.5], low-volume [4527.5, 4547.5]
+- VWAP 4541.72 (bands 4498.15 to 4585.29); price is 1.11 sd from VWAP, state: above for 198 min
+- Delta (estimate): cumulative 22258, buy share 0.578
+- Yesterday's value 4430 to 4515, POC 4482.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 4357.5, value 4325 to 4490
+- TPO: POC 4482.5, value 4470 to 4575; Initial Balance 4460.0 to 4505.0, extension up; single prints [[4520, 4550]]; excess high, excess low
 
-## LUPIN · close 2100.9
-- Volume profile (derived): POC 2102.5, value 2090 to 2115; high-volume -, low-volume -
-- VWAP 2100.95 (bands 2095.66 to 2106.25); price is -0.01 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 2586, buy share 0.503
-- Yesterday's value 2085 to 2110, POC 2097.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2102.5, value 2090 to 2145
-- TPO: POC 2102.5, value 2090 to 2115; Initial Balance 2088.7 to 2110.8, extension down; single prints -; poor high, poor low
+## LUPIN · close 2112.0
+- Volume profile (derived): POC 2112.5, value 2110 to 2125; high-volume -, low-volume -
+- VWAP 2113.47 (bands 2109.22 to 2117.73); price is -0.35 sd from VWAP, state: below for 32 min
+- Delta (estimate): cumulative 39116, buy share 0.545
+- Yesterday's value 2090 to 2115, POC 2102.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 2102.5, value 2090 to 2125
+- TPO: POC 2112.5, value 2110 to 2125; Initial Balance 2100.4 to 2114.3, extension up; single prints -; poor high, poor low
 
-## M&M · close 3370.0
-- Volume profile (derived): POC 3367.5, value 3345 to 3380; high-volume -, low-volume -
-- VWAP 3361.19 (bands 3348.41 to 3373.98); price is 0.69 sd from VWAP, state: reclaimed for 27 min
-- Delta (estimate): cumulative 26305, buy share 0.513
-- Yesterday's value 3370 to 3405, POC 3382.5. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 3382.5, value 3360 to 3415
-- TPO: POC 3362.5, value 3340 to 3375; Initial Balance 3358.1 to 3391.2, extension down; single prints -; poor high, poor low
+## M&M · close 3386.5
+- Volume profile (derived): POC 3392.5, value 3380 to 3425; high-volume [3412.5, 3427.5], low-volume -
+- VWAP 3405.27 (bands 3388.53 to 3422.01); price is -1.12 sd from VWAP, state: below for 132 min
+- Delta (estimate): cumulative -122666, buy share 0.469
+- Yesterday's value 3345 to 3380, POC 3367.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 3387.5, value 3375 to 3420
+- TPO: POC 3422.5, value 3390 to 3435; Initial Balance 3355.0 to 3422.0, extension up; single prints -; excess high, excess low
 
-## M&MFIN · close 276.6
-- Volume profile (derived): POC 276.75, value 274.5 to 277.0; high-volume [275.25], low-volume -
-- VWAP 275.51 (bands 274.23 to 276.79); price is 0.85 sd from VWAP, state: above for 309 min
-- Delta (estimate): cumulative 132119, buy share 0.575
-- Yesterday's value 273.0 to 276.5, POC 275.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 290.25, value 277.0 to 292.0
-- TPO: POC 276.25, value 274.0 to 277.5; Initial Balance 272.25 to 277.55, extension none; single prints -; poor high, poor low
+## M&MFIN · close 276.2
+- Volume profile (derived): POC 276.25, value 276.0 to 279.5; high-volume [279.25], low-volume -
+- VWAP 277.76 (bands 276.34 to 279.18); price is -1.1 sd from VWAP, state: below for 329 min
+- Delta (estimate): cumulative 14804, buy share 0.508; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 274.5 to 277.0, POC 276.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 276.75, value 272.5 to 282.0
+- TPO: POC 276.75, value 275.5 to 279.0; Initial Balance 276.6 to 281.1, extension down; single prints -; excess high, poor low
 
-## MAHABANK · close 97.7
-- Volume profile (derived): POC 97.55, value 97.3 to 98.6; high-volume [98.25, 98.55], low-volume [97.85]
-- VWAP 98.19 (bands 97.68 to 98.7); price is -0.96 sd from VWAP, state: below for 95 min
-- Delta (estimate): cumulative -1180901, buy share 0.466; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 98.2 to 99.9, POC 99.45. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 98.05, value 97.6 to 99.7
-- TPO: POC 98.65, value 97.8 to 98.9; Initial Balance 97.69 to 99.97, extension down; single prints -; excess high, poor low
+## MAHABANK · close 101.14
+- Volume profile (derived): POC 101.12, value 100.5 to 101.75; high-volume -, low-volume -
+- VWAP 101.27 (bands 100.67 to 101.88); price is -0.22 sd from VWAP, state: lost for 11 min
+- Delta (estimate): cumulative 1785199, buy share 0.529
+- Yesterday's value 97.5 to 98.75, POC 98.62. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 98.12, value 97.5 to 100.25
+- TPO: POC 101.12, value 100.5 to 102.25; Initial Balance 98.05 to 102.1, extension up; single prints -; poor high, excess low
 
-## MANAPPURAM · close 268.7
-- Volume profile (derived): POC 269.25, value 267.0 to 274.5; high-volume -, low-volume -
-- VWAP 271.6 (bands 268.38 to 274.81); price is -0.9 sd from VWAP, state: below for 367 min
-- Delta (estimate): cumulative -1779285, buy share 0.435
-- Yesterday's value 262.0 to 269.5, POC 264.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 269.25, value 263.0 to 270.5
-- TPO: POC 269.25, value 267.0 to 272.5; Initial Balance 268.65 to 278.55, extension down; single prints -; excess high, poor low
+## MANAPPURAM · close 276.0
+- Volume profile (derived): POC 275.75, value 274.5 to 277.0; high-volume -, low-volume -
+- VWAP 275.45 (bands 274.1 to 276.8); price is 0.41 sd from VWAP, state: above for 78 min
+- Delta (estimate): cumulative -751148, buy share 0.457
+- Yesterday's value 267.0 to 274.5, POC 269.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 269.25, value 260.0 to 272.5
+- TPO: POC 275.75, value 274.5 to 278.0; Initial Balance 268.75 to 275.9, extension up; single prints -; poor high, excess low
 
-## MANKIND · close 2754.8
-- Volume profile (derived): POC 2752.5, value 2750 to 2775; high-volume [2767.5], low-volume -
-- VWAP 2760.77 (bands 2753.14 to 2768.4); price is -0.78 sd from VWAP, state: below for 52 min
-- Delta (estimate): cumulative -5423, buy share 0.485
-- Yesterday's value 2740 to 2765, POC 2752.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2742.5, value 2720 to 2765
-- TPO: POC 2757.5, value 2745 to 2770; Initial Balance 2750.0 to 2776.7, extension down; single prints -; poor high, poor low
+## MANKIND · close 2768.9
+- Volume profile (derived): POC 2767.5, value 2765 to 2790; high-volume -, low-volume -
+- VWAP 2772.52 (bands 2762.38 to 2782.67); price is -0.36 sd from VWAP, state: below for 134 min
+- Delta (estimate): cumulative -18571, buy share 0.468
+- Yesterday's value 2750 to 2775, POC 2752.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 2742.5, value 2730 to 2775
+- TPO: POC 2782.5, value 2760 to 2790; Initial Balance 2748.4 to 2786.0, extension both; single prints -; poor high, poor low
 
-## MARICO · close 941.95
-- Volume profile (derived): POC 938.5, value 936 to 941; high-volume -, low-volume -
-- VWAP 938.65 (bands 936.76 to 940.54); price is 1.74 sd from VWAP, state: reclaimed for 25 min
-- Delta (estimate): cumulative 1316, buy share 0.5
-- Yesterday's value 926 to 931, POC 928.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 928.5, value 924 to 937
-- TPO: POC 938.5, value 936 to 941; Initial Balance 929.2 to 944.5, extension none; single prints -; poor high, excess low
+## MARICO · close 939.0
+- Volume profile (derived): POC 937.5, value 935 to 948; high-volume [942.5, 945.5, 948.5], low-volume [940.5]
+- VWAP 942.94 (bands 938.48 to 947.4); price is -0.88 sd from VWAP, state: below for 229 min
+- Delta (estimate): cumulative 7234, buy share 0.502
+- Yesterday's value 936 to 941, POC 938.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 928.5, value 924 to 939
+- TPO: POC 942.5, value 938 to 949; Initial Balance 941.2 to 948.15, extension both; single prints -; poor high, poor low
 
-## MARUTI · close 13635.0
-- Volume profile (derived): POC 13612.5, value 13550 to 13675; high-volume -, low-volume -
-- VWAP 13581.49 (bands 13526.34 to 13636.63); price is 0.97 sd from VWAP, state: reclaimed for 25 min
-- Delta (estimate): cumulative 17350, buy share 0.538
-- Yesterday's value 13475 to 13600, POC 13537.5. Open was inside value: breakout above yesterday's value
+## MARUTI · close 13625.0
+- Volume profile (derived): POC 13787.5, value 13625 to 13800; high-volume -, low-volume -
+- VWAP 13732.38 (bands 13673.78 to 13790.98); price is -1.83 sd from VWAP, state: below for 57 min
+- Delta (estimate): cumulative 2710, buy share 0.504
+- Yesterday's value 13550 to 13675, POC 13612.5. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 13562.5, value 13450 to 13675
-- TPO: POC 13612.5, value 13500 to 13675; Initial Balance 13464.0 to 13698.0, extension down; single prints -; poor high, poor low
+- TPO: POC 13762.5, value 13700 to 13825; Initial Balance 13591.0 to 13790.0, extension up; single prints -; poor high, poor low
 
-## MAXHEALTH · close 1079.0
+## MAXHEALTH · close 1070.0
+- Volume profile (derived): POC 1065.0, value 1060 to 1070; high-volume [1071.0], low-volume -
+- VWAP 1066.49 (bands 1062.0 to 1070.98); price is 0.78 sd from VWAP, state: above for 140 min
+- Delta (estimate): cumulative -2252, buy share 0.499
+- Yesterday's value 1070 to 1080, POC 1075.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1079.0, value 1062 to 1100
+- TPO: POC 1065.0, value 1060 to 1074; Initial Balance 1060.0 to 1087.3, extension down; single prints -; excess high, poor low
+
+## MAZDOCK · close 1944.7
+- Volume profile (derived): POC 1963.0, value 1942 to 1968; high-volume [1953.0], low-volume -
+- VWAP 1963.71 (bands 1948.08 to 1979.33); price is -1.22 sd from VWAP, state: below for 92 min
+- Delta (estimate): cumulative 118724, buy share 0.541
+- Yesterday's value 1922 to 1940, POC 1927.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1943.0, value 1926 to 1968
+- TPO: POC 1961.0, value 1944 to 1970; Initial Balance 1940.0 to 2004.4, extension none; single prints -; excess high, poor low
+
+## MCX · close 4100.3
+- Volume profile (derived): POC 4122.5, value 4070 to 4125; high-volume [4077.5, 4102.5], low-volume -
+- VWAP 4099.79 (bands 4078.76 to 4120.82); price is 0.02 sd from VWAP, state: reclaimed for 22 min
+- Delta (estimate): cumulative 82613, buy share 0.532
+- Yesterday's value 4050 to 4095, POC 4072.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 4067.5, value 4025 to 4110
+- TPO: POC 4112.5, value 4070 to 4125; Initial Balance 4034.8 to 4092.8, extension up; single prints -; poor high, excess low
+
+## MEDANTA · close 1498.6
+- Volume profile (derived): POC 1501.0, value 1488 to 1510; high-volume -, low-volume -
+- VWAP 1503.6 (bands 1495.12 to 1512.07); price is -0.59 sd from VWAP, state: below for 84 min
+- Delta (estimate): cumulative -10874, buy share 0.461
+- Yesterday's value 1474 to 1512, POC 1507.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1429.0, value 1420 to 1486
+- TPO: POC 1503.0, value 1490 to 1508; Initial Balance 1502.9 to 1528.8, extension down; single prints -; excess high, poor low
+
+## MEESHO · close 274.3
+- Volume profile (derived): POC 274.75, value 272.5 to 276.0; high-volume [271.75], low-volume -
+- VWAP 273.76 (bands 272.33 to 275.19); price is 0.38 sd from VWAP, state: reclaimed for 30 min
+- Delta (estimate): cumulative 1352356, buy share 0.549
+- Yesterday's value 266.5 to 273.0, POC 267.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 274.75, value 263.5 to 275.0
+- TPO: POC 274.25, value 271.0 to 275.5; Initial Balance 267.2 to 275.15, extension up; single prints -; poor high, excess low
+
+## MFSL · close 1414.8
+- Volume profile (derived): POC 1409.0, value 1404 to 1414; high-volume -, low-volume -
+- VWAP 1410.72 (bands 1406.32 to 1415.13); price is 0.92 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -63393, buy share 0.463
+- Yesterday's value 1376 to 1394, POC 1385.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1409.0, value 1380 to 1418
+- TPO: POC 1409.0, value 1404 to 1418; Initial Balance 1387.9 to 1414.9, extension up; single prints -; poor high, excess low
+
+## MGL · close 1065.7
 - Volume profile (derived): POC 1075.0, value 1070 to 1080; high-volume -, low-volume -
-- VWAP 1073.47 (bands 1069.77 to 1077.17); price is 1.49 sd from VWAP, state: above for 34 min
-- Delta (estimate): cumulative 84279, buy share 0.538
-- Yesterday's value 1078 to 1094, POC 1081.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1041.0, value 1032 to 1090
-- TPO: POC 1073.0, value 1068 to 1078; Initial Balance 1073.7 to 1084.3, extension down; single prints -; excess high, poor low
+- VWAP 1072.74 (bands 1069.31 to 1076.17); price is -2.05 sd from VWAP, state: below for 194 min
+- Delta (estimate): cumulative 14876, buy share 0.625; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1066 to 1072, POC 1071.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1085.0, value 1072 to 1098
+- TPO: POC 1073.0, value 1068 to 1078; Initial Balance 1070.4 to 1078.9, extension both; single prints -; poor high, poor low
 
-## MAZDOCK · close 1936.9
-- Volume profile (derived): POC 1927.0, value 1922 to 1940; high-volume -, low-volume -
-- VWAP 1929.49 (bands 1922.92 to 1936.07); price is 1.13 sd from VWAP, state: above for 76 min
-- Delta (estimate): cumulative -17773, buy share 0.477
-- Yesterday's value 1920 to 1954, POC 1937.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1941.0, value 1920 to 1954
-- TPO: POC 1929.0, value 1924 to 1938; Initial Balance 1912.5 to 1948.8, extension down; single prints -; excess high, poor low
+## MINDACORP · close 704.25
+- Volume profile (derived): POC 705.5, value 703 to 708; high-volume -, low-volume -
+- VWAP 705.37 (bands 703.04 to 707.7); price is -0.48 sd from VWAP, state: below for 41 min
+- Delta (estimate): cumulative -16375, buy share 0.462
+- Yesterday's value 701 to 708, POC 703.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 706.5, value 700 to 721
+- TPO: POC 705.5, value 701 to 708; Initial Balance 702.65 to 713.85, extension down; single prints -; poor high, poor low
 
-## MCX · close 4061.2
-- Volume profile (derived): POC 4072.5, value 4050 to 4095; high-volume -, low-volume -
-- VWAP 4066.6 (bands 4046.72 to 4086.47); price is -0.27 sd from VWAP, state: lost for 2 min
-- Delta (estimate): cumulative 144031, buy share 0.537
-- Yesterday's value 4075 to 4110, POC 4087.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 4067.5, value 4015 to 4110
-- TPO: POC 4072.5, value 4040 to 4095; Initial Balance 4029.6 to 4128.0, extension down; single prints -; excess high, poor low
+## MMTC · close 51.3
+- Volume profile (derived): POC 51.65, value 51.4 to 52.1; high-volume -, low-volume [51.45]
+- VWAP 51.69 (bands 51.46 to 51.91); price is -1.72 sd from VWAP, state: below for 137 min
+- Delta (estimate): cumulative 85305, buy share 0.565; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 51.3 to 51.6, POC 51.55. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 51.95, value 51.5 to 52.2
+- TPO: POC 51.65, value 51.4 to 51.9; Initial Balance 51.31 to 52.29, extension down; single prints -; excess high, poor low
 
-## MEDANTA · close 1509.5
-- Volume profile (derived): POC 1507.0, value 1474 to 1512; high-volume [1473.0, 1481.0], low-volume [1487.0, 1499.0, 1501.0]
-- VWAP 1490.79 (bands 1475.54 to 1506.05); price is 1.23 sd from VWAP, state: above for 78 min
-- Delta (estimate): cumulative -4700, buy share 0.49; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 1424 to 1450, POC 1429.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1429.0, value 1420 to 1478
-- TPO: POC 1471.0, value 1462 to 1496; Initial Balance 1452.8 to 1493.8, extension up; single prints [[1494, 1502]]; poor high, excess low
+## MOTHERSON · close 164.5
+- Volume profile (derived): POC 164.88, value 164.25 to 166.0; high-volume -, low-volume -
+- VWAP 165.52 (bands 164.77 to 166.28); price is -1.36 sd from VWAP, state: below for 218 min
+- Delta (estimate): cumulative -910347, buy share 0.464; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 163.5 to 165.25, POC 164.12. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 164.12, value 163.5 to 166.75
+- TPO: POC 165.12, value 164.5 to 166.75; Initial Balance 165.13 to 167.53, extension down; single prints -; poor high, poor low
 
-## MEESHO · close 267.55
-- Volume profile (derived): POC 267.75, value 266.5 to 273.0; high-volume [270.25, 273.25], low-volume -
-- VWAP 270.45 (bands 267.91 to 272.99); price is -1.14 sd from VWAP, state: below for 214 min
-- Delta (estimate): cumulative 1613450, buy share 0.56
-- Yesterday's value 262.0 to 269.5, POC 268.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 264.25, value 261.0 to 271.5
-- TPO: POC 268.25, value 267.0 to 273.5; Initial Balance 266.75 to 275.75, extension down; single prints -; poor high, poor low
+## MOTILALOFS · close 1222.0
+- Volume profile (derived): POC 1221.0, value 1216 to 1238; high-volume [1233.0], low-volume -
+- VWAP 1229.3 (bands 1220.49 to 1238.1); price is -0.83 sd from VWAP, state: below for 226 min
+- Delta (estimate): cumulative -81951, buy share 0.451
+- Yesterday's value 1202 to 1228, POC 1219.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1221.0, value 1216 to 1246
+- TPO: POC 1221.0, value 1216 to 1238; Initial Balance 1220.0 to 1239.6, extension both; single prints -; excess high, excess low
 
-## MFSL · close 1380.0
-- Volume profile (derived): POC 1385.0, value 1376 to 1394; high-volume -, low-volume -
-- VWAP 1388.86 (bands 1379.93 to 1397.8); price is -0.99 sd from VWAP, state: below for 367 min
-- Delta (estimate): cumulative -2548, buy share 0.496
-- Yesterday's value 1376 to 1418, POC 1401.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1417.0, value 1384 to 1438
-- TPO: POC 1385.0, value 1376 to 1390; Initial Balance 1384.2 to 1412.4, extension down; single prints [[1394, 1398]]; excess high, poor low
+## MPHASIS · close 2430.1
+- Volume profile (derived): POC 2432.5, value 2420 to 2455; high-volume [2412.5, 2447.5], low-volume -
+- VWAP 2431.74 (bands 2416.95 to 2446.52); price is -0.11 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -15427, buy share 0.487
+- Yesterday's value 2440 to 2495, POC 2472.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 2437.5, value 2375 to 2480
+- TPO: POC 2442.5, value 2420 to 2455; Initial Balance 2398.0 to 2479.0, extension none; single prints -; excess high, excess low
 
-## MGL · close 1068.5
-- Volume profile (derived): POC 1071.0, value 1066 to 1072; high-volume -, low-volume -
-- VWAP 1069.59 (bands 1067.86 to 1071.32); price is -0.63 sd from VWAP, state: lost for 6 min
-- Delta (estimate): cumulative 10020, buy share 0.562
-- Yesterday's value 1072 to 1082, POC 1077.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1085.0, value 1080 to 1098
-- TPO: POC 1071.0, value 1066 to 1076; Initial Balance 1063.2 to 1075.9, extension none; single prints -; poor high, poor low
+## MRF · close 128580.0
+- Volume profile (derived): POC 128450.0, value 128400.0 to 129300.0; high-volume [128850.0, 129150.0], low-volume [128750.0]
+- VWAP 128895.1 (bands 128523.79 to 129266.42); price is -0.85 sd from VWAP, state: below for 375 min
+- Delta (estimate): cumulative -183, buy share 0.453
+- Yesterday's value 128600.0 to 129300.0, POC 128850.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 128850.0, value 128400.0 to 130100.0
+- TPO: POC 129150.0, value 128500.0 to 129400.0; Initial Balance 129030.0 to 130190.0, extension down; single prints -; excess high, poor low
 
-## MINDACORP · close 700.0
-- Volume profile (derived): POC 703.5, value 701 to 708; high-volume -, low-volume -
-- VWAP 703.95 (bands 700.91 to 706.99); price is -1.3 sd from VWAP, state: below for 189 min
-- Delta (estimate): cumulative 10489, buy share 0.524; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 705 to 724, POC 707.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 709.5, value 703 to 724
-- TPO: POC 702.5, value 700 to 709; Initial Balance 698.55 to 713.5, extension down; single prints -; excess high, excess low
+## MRPL · close 162.35
+- Volume profile (derived): POC 162.38, value 162.25 to 164.0; high-volume -, low-volume -
+- VWAP 163.22 (bands 162.15 to 164.3); price is -0.81 sd from VWAP, state: below for 361 min
+- Delta (estimate): cumulative -189370, buy share 0.455
+- Yesterday's value 163.5 to 164.75, POC 164.12. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 162.88, value 162.25 to 164.5
+- TPO: POC 162.62, value 162.0 to 163.75; Initial Balance 162.8 to 165.97, extension down; single prints -; excess high, poor low
 
-## MMTC · close 51.5
-- Volume profile (derived): POC 51.55, value 51.3 to 51.6; high-volume -, low-volume -
-- VWAP 51.49 (bands 51.38 to 51.6); price is 0.06 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 99383, buy share 0.585; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 51.4 to 51.9, POC 51.65. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 51.95, value 51.5 to 52.8
-- TPO: POC 51.55, value 51.3 to 51.8; Initial Balance 51.34 to 51.84, extension down; single prints -; poor high, excess low
+## MSUMI · close 40.95
+- Volume profile (derived): POC 40.98, value 40.65 to 41.1; high-volume [40.78], low-volume -
+- VWAP 40.86 (bands 40.69 to 41.02); price is 0.57 sd from VWAP, state: above for 77 min
+- Delta (estimate): cumulative 1377659, buy share 0.562
+- Yesterday's value 40.2 to 40.55, POC 40.53. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 40.53, value 40.4 to 41.15
+- TPO: POC 40.62, value 40.5 to 41.05; Initial Balance 40.26 to 40.76, extension up; single prints -; poor high, excess low
 
-## MOTHERSON · close 165.13
-- Volume profile (derived): POC 164.12, value 163.5 to 165.25; high-volume [165.12], low-volume -
-- VWAP 164.13 (bands 163.42 to 164.84); price is 1.41 sd from VWAP, state: above for 185 min
-- Delta (estimate): cumulative -879842, buy share 0.458; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 163.5 to 164.75, POC 164.62. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 164.12, value 163.5 to 167.75
-- TPO: POC 163.88, value 163.25 to 165.0; Initial Balance 162.02 to 164.31, extension up; single prints -; poor high, excess low
+## MTARTECH · close 7025.0
+- Volume profile (derived): POC 7025.0, value 6960 to 7130; high-volume [6925.0, 7085.0], low-volume [6975.0, 7015.0]
+- VWAP 7013.16 (bands 6945.35 to 7080.97); price is 0.17 sd from VWAP, state: above for 313 min
+- Delta (estimate): cumulative 3109, buy share 0.507
+- Yesterday's value 6930 to 7060, POC 7015.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 7015.0, value 6990 to 7320
+- TPO: POC 7055.0, value 6970 to 7130; Initial Balance 6871.0 to 6975.5, extension up; single prints [[6980, 7010]]; poor high, poor low
 
-## MOTILALOFS · close 1220.0
-- Volume profile (derived): POC 1219.0, value 1202 to 1228; high-volume [1205.0, 1235.0], low-volume -
-- VWAP 1219.39 (bands 1209.29 to 1229.49); price is 0.06 sd from VWAP, state: reclaimed for 9 min
-- Delta (estimate): cumulative -10640, buy share 0.495
-- Yesterday's value 1226 to 1248, POC 1247.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1247.0, value 1222 to 1252
-- TPO: POC 1219.0, value 1206 to 1228; Initial Balance 1219.2 to 1245.8, extension down; single prints -; excess high, poor low
+## MUTHOOTFIN · close 2630.0
+- Volume profile (derived): POC 2612.5, value 2600 to 2625; high-volume -, low-volume -
+- VWAP 2610.76 (bands 2595.21 to 2626.31); price is 1.24 sd from VWAP, state: above for 375 min
+- Delta (estimate): cumulative 356838, buy share 0.634
+- Yesterday's value 2530 to 2565, POC 2542.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 2542.5, value 2490 to 2585
+- TPO: POC 2612.5, value 2600 to 2625; Initial Balance 2548.9 to 2624.9, extension up; single prints -; poor high, excess low
 
-## MPHASIS · close 2450.6
-- Volume profile (derived): POC 2472.5, value 2440 to 2495; high-volume [2437.5, 2492.5], low-volume -
-- VWAP 2463.5 (bands 2441.63 to 2485.37); price is -0.59 sd from VWAP, state: lost for 14 min
-- Delta (estimate): cumulative -98116, buy share 0.452
-- Yesterday's value 2340 to 2375, POC 2352.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 2437.5, value 2385 to 2500
-- TPO: POC 2457.5, value 2435 to 2490; Initial Balance 2369.0 to 2472.1, extension up; single prints -; poor high, excess low
+## NAM-INDIA · close 987.95
+- Volume profile (derived): POC 985.5, value 983 to 988; high-volume -, low-volume -
+- VWAP 986.08 (bands 983.83 to 988.32); price is 0.83 sd from VWAP, state: reclaimed for 27 min
+- Delta (estimate): cumulative 161224, buy share 0.574
+- Yesterday's value 961 to 972, POC 965.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 961.5, value 951 to 972
+- TPO: POC 985.5, value 983 to 990; Initial Balance 975.95 to 990.9, extension up; single prints -; poor high, excess low
 
-## MRF · close 128360.0
-- Volume profile (derived): POC 128850.0, value 128600.0 to 129300.0; high-volume -, low-volume -
-- VWAP 129019.0 (bands 128732.47 to 129305.54); price is -2.3 sd from VWAP, state: below for 123 min
-- Delta (estimate): cumulative 409, buy share 0.559; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 128500.0 to 129000.0, POC 128750.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 128850.0, value 128400.0 to 131300.0
-- TPO: POC 129250.0, value 128800.0 to 129500.0; Initial Balance 128600.0 to 130165.0, extension down; single prints -; excess high, excess low
+## NATCOPHARM · close 817.05
+- Volume profile (derived): POC 817.5, value 815 to 818; high-volume -, low-volume -
+- VWAP 816.32 (bands 815.2 to 817.45); price is 0.64 sd from VWAP, state: above for 38 min
+- Delta (estimate): cumulative -33714, buy share 0.436
+- Yesterday's value 813 to 818, POC 813.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 805.5, value 805 to 816
+- TPO: POC 817.5, value 813 to 818; Initial Balance 812.0 to 818.5, extension up; single prints -; poor high, poor low
 
-## MRPL · close 164.1
-- Volume profile (derived): POC 164.12, value 163.5 to 164.75; high-volume -, low-volume -
-- VWAP 163.66 (bands 162.86 to 164.47); price is 0.54 sd from VWAP, state: reclaimed for 18 min
-- Delta (estimate): cumulative 231303, buy share 0.539
-- Yesterday's value 161.5 to 163.25, POC 162.12. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 164.12, value 162.5 to 164.75
-- TPO: POC 163.88, value 163.25 to 165.0; Initial Balance 160.6 to 164.94, extension up; single prints -; poor high, excess low
+## NATIONALUM · close 311.0
+- Volume profile (derived): POC 307.25, value 306.0 to 310.5; high-volume [310.25], low-volume -
+- VWAP 308.11 (bands 306.22 to 309.99); price is 1.53 sd from VWAP, state: above for 305 min
+- Delta (estimate): cumulative 1606431, buy share 0.653
+- Yesterday's value 303.0 to 305.5, POC 304.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 304.25, value 300.0 to 308.5
+- TPO: POC 307.25, value 305.0 to 309.5; Initial Balance 303.2 to 306.85, extension up; single prints -; poor high, excess low
 
-## MSUMI · close 40.6
-- Volume profile (derived): POC 40.53, value 40.2 to 40.55; high-volume -, low-volume -
-- VWAP 40.42 (bands 40.26 to 40.57); price is 1.2 sd from VWAP, state: above for 141 min
-- Delta (estimate): cumulative 35127, buy share 0.503; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 40.1 to 40.65, POC 40.53. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 40.53, value 40.1 to 41.25
-- TPO: POC 40.43, value 40.2 to 40.65; Initial Balance 39.77 to 40.46, extension up; single prints -; excess high, excess low
-
-## MTARTECH · close 7010.0
-- Volume profile (derived): POC 7015.0, value 6930 to 7060; high-volume [6855.0, 6945.0], low-volume [6975.0]
-- VWAP 6967.79 (bands 6897.64 to 7037.95); price is 0.6 sd from VWAP, state: above for 360 min
-- Delta (estimate): cumulative -20693, buy share 0.454
-- Yesterday's value 6940 to 7070, POC 7005.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 7005.0, value 6920 to 7290
-- TPO: POC 7015.0, value 6950 to 7060; Initial Balance 6802.5 to 6983.0, extension up; single prints -; poor high, excess low
-
-## MUTHOOTFIN · close 2545.0
-- Volume profile (derived): POC 2542.5, value 2530 to 2565; high-volume [2577.5], low-volume [2562.5]
-- VWAP 2551.55 (bands 2536.8 to 2566.29); price is -0.44 sd from VWAP, state: below for 52 min
-- Delta (estimate): cumulative 164471, buy share 0.551
-- Yesterday's value 2480 to 2525, POC 2492.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 2542.5, value 2510 to 2575
-- TPO: POC 2542.5, value 2530 to 2575; Initial Balance 2506.9 to 2575.6, extension up; single prints -; excess high, excess low
-
-## NAM-INDIA · close 971.95
-- Volume profile (derived): POC 965.5, value 961 to 972; high-volume [961.5, 974.5], low-volume -
-- VWAP 967.7 (bands 963.08 to 972.32); price is 0.92 sd from VWAP, state: above for 141 min
-- Delta (estimate): cumulative 62507, buy share 0.556
-- Yesterday's value 960 to 969, POC 966.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 961.5, value 951 to 970
-- TPO: POC 967.5, value 963 to 972; Initial Balance 960.0 to 978.2, extension down; single prints -; excess high, poor low
-
-## NATCOPHARM · close 814.9
-- Volume profile (derived): POC 813.5, value 813 to 818; high-volume -, low-volume -
-- VWAP 814.73 (bands 813.1 to 816.37); price is 0.1 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 2836, buy share 0.505; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 808 to 813, POC 810.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 805.5, value 805 to 814
-- TPO: POC 814.5, value 812 to 817; Initial Balance 811.0 to 818.5, extension up; single prints -; excess high, poor low
-
-## NATIONALUM · close 304.2
-- Volume profile (derived): POC 304.25, value 303.0 to 305.5; high-volume -, low-volume -
-- VWAP 303.87 (bands 302.93 to 304.81); price is 0.35 sd from VWAP, state: above for 90 min
-- Delta (estimate): cumulative 519341, buy share 0.568
-- Yesterday's value 295.0 to 301.5, POC 300.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 304.25, value 301.0 to 306.5
-- TPO: POC 304.25, value 302.0 to 305.5; Initial Balance 299.15 to 305.4, extension up; single prints -; poor high, excess low
-
-## NAUKRI · close 1225.6
-- Volume profile (derived): POC 1223.0, value 1218 to 1228; high-volume [1231.0], low-volume -
-- VWAP 1224.61 (bands 1219.59 to 1229.63); price is 0.2 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 10338, buy share 0.506
-- Yesterday's value 1184 to 1198, POC 1193.0. Open was above value: acceptance above yesterday's value
+## NAUKRI · close 1210.1
+- Volume profile (derived): POC 1219.0, value 1214 to 1224; high-volume -, low-volume -
+- VWAP 1217.72 (bands 1213.84 to 1221.59); price is -1.97 sd from VWAP, state: below for 105 min
+- Delta (estimate): cumulative -70652, buy share 0.449
+- Yesterday's value 1218 to 1228, POC 1223.0. Open was above value: rejection: opened above value, closed back inside or below
 - 5-day composite: POC 1181.0, value 1168 to 1218
-- TPO: POC 1225.0, value 1220 to 1234; Initial Balance 1202.1 to 1237.6, extension none; single prints -; poor high, excess low
+- TPO: POC 1217.0, value 1212 to 1226; Initial Balance 1207.6 to 1233.0, extension none; single prints -; excess high, excess low
 
-## NAVA · close 534.0
-- Volume profile (derived): POC 534.5, value 532 to 537; high-volume -, low-volume -
-- VWAP 535.84 (bands 533.13 to 538.54); price is -0.68 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 9697, buy share 0.539
-- Yesterday's value 535 to 542, POC 537.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 539.5, value 531 to 546
-- TPO: POC 534.5, value 534 to 541; Initial Balance 538.75 to 546.6, extension down; single prints -; excess high, poor low
+## NAVA · close 538.0
+- Volume profile (derived): POC 537.5, value 535 to 540; high-volume -, low-volume -
+- VWAP 537.39 (bands 535.6 to 539.19); price is 0.34 sd from VWAP, state: above for 136 min
+- Delta (estimate): cumulative 5299, buy share 0.519; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 532 to 537, POC 534.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 539.5, value 533 to 544
+- TPO: POC 537.5, value 533 to 540; Initial Balance 533.0 to 538.95, extension up; single prints -; excess high, poor low
 
-## NAVINFLUOR · close 10985.0
-- Volume profile (derived): POC 11012.5, value 10850 to 11050; high-volume [10862.5], low-volume -
-- VWAP 10916.92 (bands 10824.84 to 11009.0); price is 0.74 sd from VWAP, state: above for 321 min
-- Delta (estimate): cumulative 11213, buy share 0.555
-- Yesterday's value 10675 to 10800, POC 10687.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 10712.5, value 10600 to 10825
-- TPO: POC 10912.5, value 10800 to 11025; Initial Balance 10709.0 to 10818.0, extension up; single prints -; poor high, poor low
+## NAVINFLUOR · close 11401.0
+- Volume profile (derived): POC 11212.5, value 11150 to 11325; high-volume -, low-volume -
+- VWAP 11245.29 (bands 11168.05 to 11322.53); price is 2.02 sd from VWAP, state: reclaimed for 24 min
+- Delta (estimate): cumulative 17903, buy share 0.538
+- Yesterday's value 10850 to 11050, POC 11012.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 10712.5, value 10550 to 11075
+- TPO: POC 11187.5, value 11125 to 11300; Initial Balance 11111.0 to 11289.0, extension both; single prints -; poor high, excess low
 
-## NBCC · close 73.71
-- Volume profile (derived): POC 73.65, value 73.4 to 73.9; high-volume -, low-volume -
-- VWAP 73.71 (bands 73.47 to 73.96); price is -0.02 sd from VWAP, state: lost for 2 min
-- Delta (estimate): cumulative 635930, buy share 0.598
-- Yesterday's value 73.5 to 74.2, POC 73.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 73.75, value 73.1 to 75.2
-- TPO: POC 73.65, value 73.4 to 73.9; Initial Balance 73.3 to 74.54, extension down; single prints -; excess high, poor low
+## NBCC · close 74.8
+- Volume profile (derived): POC 74.55, value 74.3 to 75.0; high-volume -, low-volume -
+- VWAP 74.75 (bands 74.47 to 75.02); price is 0.19 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 593357, buy share 0.56
+- Yesterday's value 73.4 to 73.9, POC 73.65. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 74.55, value 73.5 to 74.8
+- TPO: POC 74.55, value 74.3 to 74.8; Initial Balance 73.98 to 75.36, extension none; single prints -; excess high, excess low
 
-## NCC · close 123.93
+## NCC · close 123.99
 - Volume profile (derived): POC 123.88, value 123.75 to 124.5; high-volume -, low-volume -
-- VWAP 124.13 (bands 123.86 to 124.39); price is -0.74 sd from VWAP, state: below for 201 min
-- Delta (estimate): cumulative 145868, buy share 0.583; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 124.25 to 125.5, POC 124.38. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 129.88, value 126.25 to 134.0
-- TPO: POC 124.12, value 123.5 to 124.75; Initial Balance 123.9 to 124.99, extension down; single prints -; poor high, poor low
+- VWAP 123.88 (bands 123.62 to 124.14); price is 0.42 sd from VWAP, state: reclaimed for 4 min
+- Delta (estimate): cumulative -146019, buy share 0.439
+- Yesterday's value 123.75 to 124.5, POC 123.88. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 123.88, value 123.75 to 127.0
+- TPO: POC 123.88, value 123.25 to 124.5; Initial Balance 123.69 to 124.64, extension down; single prints -; poor high, poor low
 
-## NESTLEIND · close 1306.7
-- Volume profile (derived): POC 1303.0, value 1298 to 1308; high-volume -, low-volume -
-- VWAP 1304.26 (bands 1300.59 to 1307.93); price is 0.66 sd from VWAP, state: above for 36 min
-- Delta (estimate): cumulative 53850, buy share 0.533
-- Yesterday's value 1296 to 1306, POC 1301.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1313.0, value 1288 to 1322
-- TPO: POC 1303.0, value 1298 to 1308; Initial Balance 1294.3 to 1314.3, extension none; single prints -; poor high, poor low
+## NESTLEIND · close 1310.0
+- Volume profile (derived): POC 1311.0, value 1310 to 1332; high-volume -, low-volume [1319.0]
+- VWAP 1321.02 (bands 1312.04 to 1329.99); price is -1.23 sd from VWAP, state: below for 134 min
+- Delta (estimate): cumulative 54179, buy share 0.531
+- Yesterday's value 1298 to 1308, POC 1303.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1301.0, value 1280 to 1318
+- TPO: POC 1327.0, value 1314 to 1336; Initial Balance 1305.6 to 1327.5, extension up; single prints -; poor high, poor low
 
-## NETWEB · close 4351.0
-- Volume profile (derived): POC 4372.5, value 4340 to 4395; high-volume [4357.5], low-volume -
-- VWAP 4354.59 (bands 4325.75 to 4383.43); price is -0.12 sd from VWAP, state: lost for 2 min
-- Delta (estimate): cumulative -70003, buy share 0.455
-- Yesterday's value 4385 to 4480, POC 4407.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 4472.5, value 4320 to 4495
-- TPO: POC 4377.5, value 4345 to 4390; Initial Balance 4273.9 to 4394.0, extension none; single prints -; poor high, excess low
+## NETWEB · close 4429.1
+- Volume profile (derived): POC 4432.5, value 4370 to 4465; high-volume [4372.5], low-volume [4407.5, 4412.5]
+- VWAP 4403.75 (bands 4372.53 to 4434.98); price is 0.81 sd from VWAP, state: above for 172 min
+- Delta (estimate): cumulative 21621, buy share 0.519
+- Yesterday's value 4340 to 4395, POC 4372.5. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 4472.5, value 4350 to 4485
+- TPO: POC 4367.5, value 4345 to 4440; Initial Balance 4304.4 to 4396.9, extension up; single prints [[4400, 4415]]; excess high, excess low
 
-## NEULANDLAB · close 22205.0
-- Volume profile (derived): POC 22212.5, value 21750 to 22375; high-volume [21937.5, 22312.5, 22512.5], low-volume [22012.5, 22137.5]
-- VWAP 22229.44 (bands 21975.46 to 22483.41); price is -0.1 sd from VWAP, state: lost for 11 min
-- Delta (estimate): cumulative -101, buy share 0.499
-- Yesterday's value 21525 to 22000, POC 21687.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 21537.5, value 21425 to 22400
-- TPO: POC 22212.5, value 21900 to 22625; Initial Balance 21765.0 to 22300.0, extension both; single prints -; poor high, poor low
+## NEULANDLAB · close 21760.0
+- Volume profile (derived): POC 21762.5, value 21650 to 21775; high-volume -, low-volume -
+- VWAP 21727.67 (bands 21667.86 to 21787.48); price is 0.54 sd from VWAP, state: above for 87 min
+- Delta (estimate): cumulative -1923, buy share 0.484
+- Yesterday's value 21750 to 22375, POC 22212.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 21762.5, value 21450 to 22175
+- TPO: POC 21712.5, value 21600 to 21825; Initial Balance 21580.0 to 22265.0, extension none; single prints -; excess high, poor low
 
-## NH · close 2025.0
-- Volume profile (derived): POC 2032.5, value 2020 to 2035; high-volume -, low-volume -
-- VWAP 2030.04 (bands 2023.99 to 2036.1); price is -0.83 sd from VWAP, state: lost for 4 min
-- Delta (estimate): cumulative -4724, buy share 0.473
-- Yesterday's value 2015 to 2050, POC 2037.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2032.5, value 2010 to 2055
-- TPO: POC 2032.5, value 2020 to 2045; Initial Balance 2025.8 to 2041.0, extension both; single prints -; poor high, poor low
+## NH · close 2064.9
+- Volume profile (derived): POC 2057.5, value 2045 to 2070; high-volume -, low-volume [2047.5]
+- VWAP 2054.9 (bands 2047.07 to 2062.72); price is 1.28 sd from VWAP, state: reclaimed for 29 min
+- Delta (estimate): cumulative 13559, buy share 0.541
+- Yesterday's value 2020 to 2035, POC 2032.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 2052.5, value 2030 to 2065
+- TPO: POC 2057.5, value 2045 to 2070; Initial Balance 2029.5 to 2061.6, extension up; single prints -; poor high, poor low
 
-## NHPC · close 78.14
-- Volume profile (derived): POC 78.25, value 78.0 to 78.5; high-volume -, low-volume -
-- VWAP 78.34 (bands 78.16 to 78.52); price is -1.12 sd from VWAP, state: lost for 4 min
-- Delta (estimate): cumulative -376600, buy share 0.449
-- Yesterday's value 78.3 to 78.8, POC 78.55. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 78.75, value 78.3 to 79.6
-- TPO: POC 78.25, value 78.0 to 78.5; Initial Balance 78.0 to 78.97, extension none; single prints -; excess high, poor low
+## NHPC · close 79.25
+- Volume profile (derived): POC 79.25, value 78.4 to 79.3; high-volume -, low-volume [78.65]
+- VWAP 78.92 (bands 78.59 to 79.24); price is 1.02 sd from VWAP, state: above for 282 min
+- Delta (estimate): cumulative 530468, buy share 0.542
+- Yesterday's value 78.0 to 78.5, POC 78.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 78.75, value 78.1 to 79.4
+- TPO: POC 78.75, value 78.7 to 79.4; Initial Balance 78.2 to 78.82, extension up; single prints -; poor high, poor low
 
-## NIACL · close 145.64
-- Volume profile (derived): POC 145.88, value 145.75 to 147.0; high-volume -, low-volume -
-- VWAP 146.11 (bands 145.78 to 146.44); price is -1.44 sd from VWAP, state: below for 50 min
-- Delta (estimate): cumulative 55374, buy share 0.567; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 145.0 to 146.25, POC 145.62. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 146.12, value 145.0 to 147.25
-- TPO: POC 145.88, value 145.25 to 146.5; Initial Balance 145.1 to 146.9, extension both; single prints -; poor high, poor low
+## NIACL · close 148.3
+- Volume profile (derived): POC 148.38, value 147.25 to 151.0; high-volume [152.62], low-volume [149.88]
+- VWAP 149.71 (bands 147.75 to 151.68); price is -0.72 sd from VWAP, state: below for 360 min
+- Delta (estimate): cumulative 149409, buy share 0.529
+- Yesterday's value 145.75 to 147.0, POC 145.88. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 146.38, value 145.25 to 149.5
+- TPO: POC 148.38, value 147.25 to 150.0; Initial Balance 145.31 to 154.4, extension none; single prints -; excess high, excess low
 
-## NLCINDIA · close 227.53
-- Volume profile (derived): POC 227.88, value 227.25 to 228.0; high-volume -, low-volume -
-- VWAP 227.69 (bands 227.36 to 228.01); price is -0.48 sd from VWAP, state: lost for 5 min
-- Delta (estimate): cumulative -30669, buy share 0.474
-- Yesterday's value 228.25 to 229.5, POC 228.88. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 227.88, value 227.0 to 232.0
-- TPO: POC 227.62, value 227.0 to 228.25; Initial Balance 227.3 to 229.21, extension down; single prints -; excess high, poor low
+## NLCINDIA · close 228.75
+- Volume profile (derived): POC 228.62, value 227.5 to 229.75; high-volume [227.62], low-volume -
+- VWAP 228.43 (bands 227.61 to 229.25); price is 0.39 sd from VWAP, state: above for 187 min
+- Delta (estimate): cumulative 115612, buy share 0.555
+- Yesterday's value 227.25 to 228.0, POC 227.88. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 227.88, value 226.75 to 230.0
+- TPO: POC 228.38, value 227.25 to 229.0; Initial Balance 226.85 to 228.35, extension up; single prints -; excess high, poor low
 
-## NMDC · close 67.7
-- Volume profile (derived): POC 67.55, value 67.3 to 67.8; high-volume -, low-volume -
-- VWAP 67.5 (bands 67.31 to 67.69); price is 1.05 sd from VWAP, state: above for 42 min
-- Delta (estimate): cumulative 2622568, buy share 0.643
-- Yesterday's value 66.8 to 67.3, POC 67.05. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 68.05, value 67.2 to 68.9
-- TPO: POC 67.45, value 67.4 to 67.9; Initial Balance 67.02 to 67.64, extension both; single prints -; poor high, poor low
+## NMDC · close 67.79
+- Volume profile (derived): POC 67.85, value 67.6 to 68.1; high-volume -, low-volume -
+- VWAP 67.87 (bands 67.77 to 67.98); price is -0.78 sd from VWAP, state: below for 34 min
+- Delta (estimate): cumulative 91487, buy share 0.506
+- Yesterday's value 67.3 to 67.8, POC 67.55. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 68.05, value 67.0 to 68.3
+- TPO: POC 67.95, value 67.7 to 68.2; Initial Balance 67.59 to 67.99, extension up; single prints -; poor high, poor low
 
-## NSLNISP · close 37.26
-- Volume profile (derived): POC 37.27, value 37.25 to 37.6; high-volume [37.52], low-volume -
-- VWAP 37.45 (bands 37.3 to 37.6); price is -1.24 sd from VWAP, state: below for 334 min
-- Delta (estimate): cumulative -44095, buy share 0.488; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 37.6 to 37.85, POC 37.73. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 37.73, value 37.2 to 38.55
-- TPO: POC 37.52, value 37.3 to 37.65; Initial Balance 37.5 to 37.85, extension down; single prints -; excess high, poor low
+## NSLNISP · close 37.23
+- Volume profile (derived): POC 37.27, value 37.25 to 37.4; high-volume -, low-volume -
+- VWAP 37.3 (bands 37.22 to 37.38); price is -0.84 sd from VWAP, state: below for 301 min
+- Delta (estimate): cumulative -58991, buy share 0.486
+- Yesterday's value 37.25 to 37.6, POC 37.27. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 37.27, value 37.15 to 38.0
+- TPO: POC 37.27, value 37.15 to 37.4; Initial Balance 37.22 to 37.69, extension down; single prints -; excess high, poor low
 
-## NTPC · close 327.05
-- Volume profile (derived): POC 324.25, value 321.0 to 325.5; high-volume [322.25], low-volume -
-- VWAP 323.86 (bands 321.88 to 325.85); price is 1.61 sd from VWAP, state: above for 271 min
-- Delta (estimate): cumulative 2559880, buy share 0.666
-- Yesterday's value 322.0 to 325.5, POC 324.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 325.25, value 324.0 to 328.5
-- TPO: POC 324.25, value 321.0 to 325.5; Initial Balance 319.95 to 323.35, extension up; single prints -; excess high, poor low
+## NTPC · close 321.8
+- Volume profile (derived): POC 322.75, value 321.5 to 324.0; high-volume -, low-volume -
+- VWAP 322.89 (bands 322.05 to 323.72); price is -1.3 sd from VWAP, state: below for 34 min
+- Delta (estimate): cumulative 438338, buy share 0.515
+- Yesterday's value 321.0 to 325.5, POC 324.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 322.75, value 322.5 to 327.0
+- TPO: POC 323.25, value 321.0 to 324.5; Initial Balance 322.85 to 327.75, extension down; single prints -; excess high, poor low
 
-## NTPCGREEN · close 81.17
-- Volume profile (derived): POC 80.85, value 80.6 to 81.3; high-volume -, low-volume -
-- VWAP 81.02 (bands 80.76 to 81.27); price is 0.6 sd from VWAP, state: above for 62 min
-- Delta (estimate): cumulative 173905, buy share 0.583
-- Yesterday's value 80.9 to 81.2, POC 80.95. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 80.95, value 80.7 to 81.8
-- TPO: POC 80.85, value 80.6 to 81.1; Initial Balance 80.81 to 81.12, extension both; single prints -; poor high, poor low
+## NTPCGREEN · close 81.55
+- Volume profile (derived): POC 81.45, value 81.4 to 81.9; high-volume [81.75], low-volume -
+- VWAP 81.6 (bands 81.45 to 81.75); price is -0.33 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 109948, buy share 0.569
+- Yesterday's value 80.6 to 81.3, POC 80.85. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 81.75, value 80.9 to 81.8
+- TPO: POC 81.45, value 81.2 to 81.7; Initial Balance 81.25 to 81.9, extension up; single prints -; poor high, poor low
 
-## NUVAMA · close 1791.0
-- Volume profile (derived): POC 1777.0, value 1772 to 1798; high-volume [1785.0, 1793.0], low-volume -
-- VWAP 1787.82 (bands 1777.61 to 1798.02); price is 0.31 sd from VWAP, state: above for 40 min
-- Delta (estimate): cumulative -13336, buy share 0.468
-- Yesterday's value 1806 to 1828, POC 1823.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1855.0, value 1822 to 1912
-- TPO: POC 1791.0, value 1774 to 1804; Initial Balance 1775.1 to 1840.0, extension down; single prints -; excess high, poor low
+## NUVAMA · close 1752.4
+- Volume profile (derived): POC 1751.0, value 1746 to 1764; high-volume -, low-volume -
+- VWAP 1752.36 (bands 1745.17 to 1759.55); price is 0.01 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -4795, buy share 0.496
+- Yesterday's value 1772 to 1798, POC 1777.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1751.0, value 1736 to 1824
+- TPO: POC 1755.0, value 1742 to 1764; Initial Balance 1737.7 to 1806.9, extension down; single prints -; excess high, poor low
 
-## NUVOCO · close 348.8
-- Volume profile (derived): POC 349.25, value 348.0 to 351.5; high-volume [350.75], low-volume -
-- VWAP 350.92 (bands 348.27 to 353.58); price is -0.8 sd from VWAP, state: below for 374 min
-- Delta (estimate): cumulative -26670, buy share 0.401
-- Yesterday's value 356.0 to 362.5, POC 361.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 361.25, value 352.0 to 365.5
-- TPO: POC 351.25, value 348.0 to 355.5; Initial Balance 355.05 to 360.25, extension down; single prints -; excess high, poor low
+## NUVOCO · close 350.7
+- Volume profile (derived): POC 353.25, value 351.0 to 353.5; high-volume [351.25], low-volume -
+- VWAP 352.33 (bands 351.4 to 353.26); price is -1.75 sd from VWAP, state: lost for 30 min
+- Delta (estimate): cumulative -17253, buy share 0.403
+- Yesterday's value 348.0 to 351.5, POC 349.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 353.25, value 348.0 to 358.5
+- TPO: POC 353.25, value 350.0 to 353.5; Initial Balance 348.25 to 353.35, extension up; single prints -; poor high, excess low
 
-## NYKAA · close 362.95
-- Volume profile (derived): POC 363.25, value 362.0 to 366.5; high-volume [366.25], low-volume -
-- VWAP 363.75 (bands 361.86 to 365.64); price is -0.42 sd from VWAP, state: below for 121 min
-- Delta (estimate): cumulative 399923, buy share 0.573
-- Yesterday's value 356.0 to 358.5, POC 358.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 360.25, value 357.0 to 363.5
-- TPO: POC 363.25, value 362.0 to 366.5; Initial Balance 357.4 to 365.55, extension up; single prints -; poor high, excess low
+## NYKAA · close 368.9
+- Volume profile (derived): POC 367.75, value 366.5 to 370.0; high-volume -, low-volume -
+- VWAP 368.09 (bands 366.69 to 369.5); price is 0.57 sd from VWAP, state: reclaimed for 5 min
+- Delta (estimate): cumulative 380353, buy share 0.539
+- Yesterday's value 362.0 to 366.5, POC 363.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 367.75, value 359.5 to 370.0
+- TPO: POC 368.25, value 367.0 to 370.5; Initial Balance 362.7 to 370.45, extension up; single prints -; excess high, excess low
 
-## Nifty 50 · close 25921.2
-- Volume profile (derived): POC 25875.0, value 25850 to 26000; high-volume -, low-volume -
-- VWAP 25908.72 (bands 25854.99 to 25962.46); price is 1.61 sd from VWAP, state: above for 72 min
-- Delta (estimate): cumulative -72242, buy share 0.483
-- Yesterday's value 25700 to 25950, POC 25825.0. Open was inside value: breakout above yesterday's value
+## Nifty 50 · close 25935.35
+- Volume profile (derived): POC 26175.0, value 26050 to 26300; high-volume -, low-volume -
+- VWAP 26172.51 (bands 26101.97 to 26243.04); price is -1.1 sd from VWAP, state: below for 136 min
+- Delta (estimate): cumulative 157507, buy share 0.522
+- Yesterday's value 25850 to 26000, POC 25875.0. Open was above value: acceptance above yesterday's value
 - 5-day composite: POC 25775.0, value 25650 to 26000
-- TPO: POC 25775.0, value 25650 to 25800; Initial Balance 25688.4 to 25796.45, extension both; single prints -; excess high, poor low
+- TPO: POC 25975.0, value 25850 to 26100; Initial Balance 25873.95 to 26006.0, extension up; single prints -; poor high, poor low
 - index: VWAP, volume profile and delta from the NIFTY-Dec2026-FUT future (the index has no volume); market profile from the index
 
-## Nifty Bank · close 64265.6
-- Volume profile (derived): POC 64250.0, value 64200 to 64500; high-volume -, low-volume -
-- VWAP 64314.91 (bands 64205.97 to 64423.85); price is 1.32 sd from VWAP, state: above for 58 min
-- Delta (estimate): cumulative -10756, buy share 0.487
-- Yesterday's value 63700 to 64700, POC 64550.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 64550.0, value 63700 to 64800
-- TPO: POC 63950.0, value 63700 to 64200; Initial Balance 63842.65 to 64277.0, extension down; single prints -; poor high, poor low
+## Nifty Bank · close 64155.65
+- Volume profile (derived): POC 64850.0, value 64400 to 64900; high-volume -, low-volume -
+- VWAP 64729.19 (bands 64592.23 to 64866.15); price is -1.45 sd from VWAP, state: below for 248 min
+- Delta (estimate): cumulative -17434, buy share 0.483
+- Yesterday's value 64200 to 64500, POC 64250.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 64550.0, value 63500 to 64800
+- TPO: POC 64150.0, value 64100 to 64600; Initial Balance 64239.45 to 64668.9, extension both; single prints -; poor high, poor low
 - index: VWAP, volume profile and delta from the BANKNIFTY-Dec2026-FUT future (the index has no volume); market profile from the index
 
-## OBEROIRLTY · close 1896.0
-- Volume profile (derived): POC 1893.0, value 1888 to 1902; high-volume -, low-volume -
-- VWAP 1896.13 (bands 1889.75 to 1902.51); price is -0.02 sd from VWAP, state: lost for 7 min
-- Delta (estimate): cumulative 51764, buy share 0.542
-- Yesterday's value 1886 to 1924, POC 1911.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1957.0, value 1900 to 1998
-- TPO: POC 1897.0, value 1888 to 1906; Initial Balance 1880.0 to 1924.1, extension none; single prints -; excess high, excess low
+## OBEROIRLTY · close 1944.0
+- Volume profile (derived): POC 1943.0, value 1938 to 1952; high-volume -, low-volume -
+- VWAP 1942.22 (bands 1933.78 to 1950.66); price is 0.21 sd from VWAP, state: above for 39 min
+- Delta (estimate): cumulative 31467, buy share 0.543
+- Yesterday's value 1888 to 1902, POC 1893.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1893.0, value 1880 to 1950
+- TPO: POC 1943.0, value 1930 to 1956; Initial Balance 1895.1 to 1947.1, extension up; single prints -; poor high, excess low
 
-## OFSS · close 9720.0
-- Volume profile (derived): POC 9735.0, value 9610 to 9760; high-volume [9625.0], low-volume [9695.0]
-- VWAP 9671.82 (bands 9610.26 to 9733.38); price is 0.78 sd from VWAP, state: above for 250 min
-- Delta (estimate): cumulative 8258, buy share 0.528
-- Yesterday's value 9380 to 9510, POC 9425.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 9685.0, value 9580 to 9750
-- TPO: POC 9725.0, value 9600 to 9770; Initial Balance 9455.0 to 9665.0, extension up; single prints -; poor high, excess low
+## OFSS · close 9700.0
+- Volume profile (derived): POC 9695.0, value 9670 to 9840; high-volume [9735.0], low-volume -
+- VWAP 9712.99 (bands 9646.89 to 9779.09); price is -0.2 sd from VWAP, state: below for 135 min
+- Delta (estimate): cumulative 2398, buy share 0.509
+- Yesterday's value 9610 to 9760, POC 9735.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 9685.0, value 9560 to 9750
+- TPO: POC 9705.0, value 9680 to 9830; Initial Balance 9577.0 to 9740.0, extension up; single prints -; poor high, excess low
 
-## OIL · close 432.35
-- Volume profile (derived): POC 433.25, value 432.0 to 436.5; high-volume [435.75], low-volume -
-- VWAP 434.03 (bands 432.22 to 435.83); price is -0.93 sd from VWAP, state: below for 56 min
-- Delta (estimate): cumulative 63525, buy share 0.543
-- Yesterday's value 427.5 to 432.0, POC 428.75. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 436.25, value 428.0 to 441.5
-- TPO: POC 435.75, value 431.5 to 437.0; Initial Balance 426.8 to 434.4, extension up; single prints -; poor high, excess low
+## OIL · close 434.7
+- Volume profile (derived): POC 434.25, value 433.0 to 435.5; high-volume -, low-volume -
+- VWAP 433.82 (bands 432.91 to 434.73); price is 0.97 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 54752, buy share 0.554
+- Yesterday's value 432.0 to 436.5, POC 433.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 436.25, value 431.0 to 437.5
+- TPO: POC 434.25, value 433.0 to 435.5; Initial Balance 430.35 to 433.4, extension up; single prints -; poor high, excess low
 
-## OLAELEC · close 32.35
-- Volume profile (derived): POC 32.27, value 32.05 to 32.5; high-volume [32.62], low-volume -
-- VWAP 32.33 (bands 32.07 to 32.58); price is 0.09 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative -8403436, buy share 0.478
-- Yesterday's value 32.2 to 34.65, POC 32.62. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 32.27, value 31.45 to 34.65
-- TPO: POC 32.23, value 32.0 to 32.65; Initial Balance 31.89 to 33.51, extension down; single prints -; excess high, excess low
+## OLAELEC · close 31.27
+- Volume profile (derived): POC 31.53, value 31.2 to 32.45; high-volume -, low-volume [32.08]
+- VWAP 32.05 (bands 31.4 to 32.7); price is -1.2 sd from VWAP, state: below for 367 min
+- Delta (estimate): cumulative -8284433, buy share 0.471; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 32.05 to 32.5, POC 32.27. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 32.27, value 31.25 to 34.3
+- TPO: POC 31.58, value 31.25 to 32.4; Initial Balance 31.57 to 33.54, extension down; single prints [[31.9, 32.1]]; excess high, excess low
 
-## OLECTRA · close 1027.95
-- Volume profile (derived): POC 1027.0, value 1002 to 1040; high-volume [989.0, 1011.0, 1017.0, 1041.0], low-volume -
-- VWAP 1018.52 (bands 1002.66 to 1034.37); price is 0.6 sd from VWAP, state: above for 74 min
-- Delta (estimate): cumulative 25449, buy share 0.51
-- Yesterday's value 982 to 988, POC 987.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 989.0, value 984 to 1026
-- TPO: POC 989.0, value 984 to 1022; Initial Balance 982.5 to 994.2, extension up; single prints [[996, 1000]]; excess high, poor low
+## OLECTRA · close 1013.45
+- Volume profile (derived): POC 1015.0, value 1014 to 1024; high-volume -, low-volume -
+- VWAP 1018.06 (bands 1014.54 to 1021.59); price is -1.31 sd from VWAP, state: lost for 27 min
+- Delta (estimate): cumulative -20666, buy share 0.462
+- Yesterday's value 1002 to 1040, POC 1027.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 991.0, value 982 to 1024
+- TPO: POC 1015.0, value 1014 to 1024; Initial Balance 1013.8 to 1024.75, extension both; single prints -; poor high, poor low
 
-## ONESOURCE · close 1440.0
-- Volume profile (derived): POC 1405.0, value 1356 to 1422; high-volume [1385.0], low-volume [1371.0, 1391.0]
-- VWAP 1395.61 (bands 1367.89 to 1423.32); price is 1.6 sd from VWAP, state: above for 278 min
-- Delta (estimate): cumulative 79103, buy share 0.534
-- Yesterday's value 1446 to 1460, POC 1455.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1405.0, value 1336 to 1498
-- TPO: POC 1413.0, value 1388 to 1450; Initial Balance 1362.4 to 1450.0, extension both; single prints -; poor high, excess low
+## ONESOURCE · close 1451.5
+- Volume profile (derived): POC 1447.0, value 1442 to 1456; high-volume -, low-volume -
+- VWAP 1446.56 (bands 1440.69 to 1452.43); price is 0.84 sd from VWAP, state: reclaimed for 3 min
+- Delta (estimate): cumulative -18077, buy share 0.422
+- Yesterday's value 1356 to 1422, POC 1405.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1405.0, value 1340 to 1458
+- TPO: POC 1445.0, value 1440 to 1458; Initial Balance 1426.1 to 1462.0, extension none; single prints -; poor high, poor low
 
-## ONGC · close 225.49
-- Volume profile (derived): POC 225.12, value 224.5 to 225.75; high-volume -, low-volume -
-- VWAP 224.61 (bands 223.68 to 225.54); price is 0.95 sd from VWAP, state: above for 287 min
-- Delta (estimate): cumulative 329735, buy share 0.521
-- Yesterday's value 221.0 to 222.25, POC 222.12. Open was inside value: breakout above yesterday's value
+## ONGC · close 224.81
+- Volume profile (derived): POC 225.88, value 224.25 to 226.0; high-volume [224.62], low-volume -
+- VWAP 225.07 (bands 224.42 to 225.72); price is -0.4 sd from VWAP, state: below for 39 min
+- Delta (estimate): cumulative 9581, buy share 0.501
+- Yesterday's value 224.5 to 225.75, POC 225.12. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 221.12, value 220.5 to 224.75
-- TPO: POC 225.12, value 223.0 to 225.75; Initial Balance 221.51 to 223.5, extension up; single prints [[223.75, 224.25]]; poor high, excess low
+- TPO: POC 225.88, value 224.25 to 226.0; Initial Balance 223.69 to 225.4, extension up; single prints -; poor high, poor low
 
-## PAGEIND · close 31545.0
-- Volume profile (derived): POC 31475.0, value 31150 to 31600; high-volume -, low-volume [31375.0]
-- VWAP 31359.2 (bands 31170.29 to 31548.11); price is 0.98 sd from VWAP, state: above for 232 min
-- Delta (estimate): cumulative 4006, buy share 0.568
-- Yesterday's value 31100 to 31450, POC 31125.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 31475.0, value 31150 to 31800
-- TPO: POC 31475.0, value 31150 to 31600; Initial Balance 31030.0 to 31360.0, extension both; single prints -; poor high, poor low
+## PAGEIND · close 31730.0
+- Volume profile (derived): POC 31925.0, value 31800 to 32050; high-volume -, low-volume -
+- VWAP 31866.58 (bands 31770.96 to 31962.2); price is -1.43 sd from VWAP, state: below for 52 min
+- Delta (estimate): cumulative 2368, buy share 0.58
+- Yesterday's value 31150 to 31600, POC 31475.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 31475.0, value 31050 to 31600
+- TPO: POC 31875.0, value 31750 to 32000; Initial Balance 31505.0 to 32075.0, extension none; single prints -; poor high, poor low
 
 ## PARADEEP · close 140.0
-- Volume profile (derived): POC 140.12, value 139.5 to 140.25; high-volume -, low-volume -
-- VWAP 139.75 (bands 139.14 to 140.35); price is 0.42 sd from VWAP, state: above for 119 min
-- Delta (estimate): cumulative 299055, buy share 0.639
-- Yesterday's value 136.25 to 137.5, POC 136.88. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 137.88, value 136.75 to 139.5
-- TPO: POC 139.88, value 138.75 to 140.5; Initial Balance 136.01 to 140.6, extension none; single prints -; poor high, excess low
+- Volume profile (derived): POC 140.12, value 139.0 to 140.25; high-volume [139.12], low-volume [139.62]
+- VWAP 139.61 (bands 139.01 to 140.22); price is 0.64 sd from VWAP, state: above for 146 min
+- Delta (estimate): cumulative 224356, buy share 0.582
+- Yesterday's value 139.5 to 140.25, POC 140.12. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 140.12, value 137.5 to 140.25
+- TPO: POC 140.12, value 138.5 to 140.25; Initial Balance 137.75 to 139.69, extension both; single prints -; poor high, poor low
 
-## PATANJALI · close 400.9
-- Volume profile (derived): POC 394.25, value 394.0 to 399.5; high-volume [396.25, 398.75], low-volume -
-- VWAP 396.5 (bands 394.32 to 398.68); price is 2.02 sd from VWAP, state: above for 45 min
-- Delta (estimate): cumulative 97124, buy share 0.536; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 398.0 to 407.5, POC 401.25. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 397.25, value 394.0 to 402.5
-- TPO: POC 394.75, value 393.5 to 399.0; Initial Balance 388.25 to 397.1, extension up; single prints -; poor high, excess low
+## PATANJALI · close 399.2
+- Volume profile (derived): POC 400.25, value 399.0 to 400.5; high-volume -, low-volume -
+- VWAP 400.17 (bands 399.62 to 400.73); price is -1.75 sd from VWAP, state: lost for 5 min
+- Delta (estimate): cumulative -1465, buy share 0.5; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 394.0 to 399.5, POC 394.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 400.25, value 396.0 to 402.5
+- TPO: POC 400.25, value 399.0 to 401.5; Initial Balance 399.35 to 402.45, extension both; single prints -; poor high, poor low
 
-## PAYTM · close 1728.9
-- Volume profile (derived): POC 1729.0, value 1724 to 1738; high-volume -, low-volume -
-- VWAP 1735.87 (bands 1724.59 to 1747.15); price is -0.62 sd from VWAP, state: below for 341 min
-- Delta (estimate): cumulative 92015, buy share 0.528
-- Yesterday's value 1704 to 1742, POC 1717.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1751.0, value 1714 to 1756
-- TPO: POC 1731.0, value 1722 to 1740; Initial Balance 1733.2 to 1764.5, extension down; single prints -; excess high, poor low
+## PAYTM · close 1752.3
+- Volume profile (derived): POC 1761.0, value 1748 to 1766; high-volume [1753.0], low-volume -
+- VWAP 1759.57 (bands 1750.99 to 1768.15); price is -0.85 sd from VWAP, state: below for 159 min
+- Delta (estimate): cumulative 141765, buy share 0.525
+- Yesterday's value 1724 to 1738, POC 1729.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1751.0, value 1726 to 1760
+- TPO: POC 1759.0, value 1750 to 1768; Initial Balance 1726.7 to 1784.4, extension none; single prints -; excess high, excess low
 
-## PCBL · close 274.0
-- Volume profile (derived): POC 276.75, value 272.5 to 282.0; high-volume [273.75, 280.75], low-volume -
-- VWAP 276.09 (bands 271.26 to 280.92); price is -0.43 sd from VWAP, state: lost for 14 min
-- Delta (estimate): cumulative 291882, buy share 0.54
-- Yesterday's value 258.5 to 261.0, POC 259.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 271.25, value 267.0 to 283.5
-- TPO: POC 263.75, value 262.5 to 277.0; Initial Balance 259.95 to 265.2, extension up; single prints [[265.5, 268.0]]; poor high, excess low
+## PCBL · close 280.8
+- Volume profile (derived): POC 281.25, value 279.0 to 286.5; high-volume [284.25], low-volume -
+- VWAP 281.11 (bands 277.63 to 284.58); price is -0.09 sd from VWAP, state: lost for 5 min
+- Delta (estimate): cumulative 139366, buy share 0.538
+- Yesterday's value 272.5 to 282.0, POC 276.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 276.75, value 270.5 to 286.0
+- TPO: POC 280.25, value 277.0 to 285.5; Initial Balance 272.0 to 277.45, extension up; single prints -; poor high, excess low
 
-## PERSISTENT · close 6439.0
-- Volume profile (derived): POC 6435.0, value 6330 to 6460; high-volume [6355.0, 6395.0], low-volume -
-- VWAP 6374.55 (bands 6319.83 to 6429.27); price is 1.18 sd from VWAP, state: above for 280 min
-- Delta (estimate): cumulative 79002, buy share 0.542; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 6160 to 6210, POC 6165.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 6175.0, value 6150 to 6360
-- TPO: POC 6395.0, value 6310 to 6440; Initial Balance 6191.0 to 6365.5, extension up; single prints -; poor high, excess low
+## PERSISTENT · close 6403.0
+- Volume profile (derived): POC 6445.0, value 6380 to 6470; high-volume [6405.0], low-volume -
+- VWAP 6408.76 (bands 6368.39 to 6449.13); price is -0.14 sd from VWAP, state: below for 94 min
+- Delta (estimate): cumulative 8835, buy share 0.51
+- Yesterday's value 6330 to 6460, POC 6435.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 6445.0, value 6200 to 6470
+- TPO: POC 6435.0, value 6390 to 6460; Initial Balance 6300.0 to 6435.0, extension up; single prints -; poor high, excess low
 
-## PETRONET · close 336.0
-- Volume profile (derived): POC 336.75, value 335.5 to 340.0; high-volume [339.25], low-volume [337.75]
-- VWAP 337.59 (bands 336.1 to 339.08); price is -1.07 sd from VWAP, state: below for 257 min
-- Delta (estimate): cumulative 106564, buy share 0.51
-- Yesterday's value 334.5 to 339.0, POC 336.75. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 336.75, value 331.5 to 340.0
-- TPO: POC 336.75, value 335.5 to 340.0; Initial Balance 336.7 to 343.6, extension down; single prints -; excess high, poor low
+## PETRONET · close 341.0
+- Volume profile (derived): POC 340.25, value 339.0 to 341.5; high-volume -, low-volume -
+- VWAP 340.25 (bands 339.58 to 340.93); price is 1.11 sd from VWAP, state: reclaimed for 3 min
+- Delta (estimate): cumulative 547967, buy share 0.621
+- Yesterday's value 335.5 to 340.0, POC 336.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 336.75, value 334.5 to 343.0
+- TPO: POC 340.25, value 339.0 to 341.5; Initial Balance 337.45 to 340.7, extension up; single prints -; poor high, excess low
 
-## PFC · close 323.95
-- Volume profile (derived): POC 323.25, value 322.0 to 324.5; high-volume -, low-volume -
-- VWAP 322.75 (bands 321.88 to 323.63); price is 1.37 sd from VWAP, state: above for 57 min
-- Delta (estimate): cumulative 1035656, buy share 0.619
-- Yesterday's value 321.5 to 325.0, POC 323.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 322.25, value 321.0 to 326.5
-- TPO: POC 322.25, value 321.0 to 323.5; Initial Balance 320.9 to 324.2, extension both; single prints -; poor high, poor low
+## PFC · close 322.0
+- Volume profile (derived): POC 324.75, value 321.5 to 326.0; high-volume [323.25], low-volume -
+- VWAP 324.53 (bands 322.63 to 326.42); price is -1.33 sd from VWAP, state: below for 346 min
+- Delta (estimate): cumulative 190040, buy share 0.514; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 322.0 to 324.5, POC 323.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 322.25, value 321.0 to 325.5
+- TPO: POC 324.25, value 323.0 to 326.5; Initial Balance 324.0 to 330.2, extension down; single prints -; excess high, poor low
 
-## PFOCUS · close 233.39
-- Volume profile (derived): POC 235.38, value 232.25 to 236.5; high-volume [232.88, 234.38, 237.62], low-volume [236.38]
-- VWAP 235.12 (bands 233.36 to 236.89); price is -0.98 sd from VWAP, state: below for 168 min
-- Delta (estimate): cumulative 591307, buy share 0.587
-- Yesterday's value 232.5 to 235.75, POC 233.62. Open was inside value: balance: opened and stayed in yesterday's value
+## PFOCUS · close 245.2
+- Volume profile (derived): POC 250.12, value 244.5 to 251.75; high-volume [236.12, 246.12, 247.12], low-volume [248.88]
+- VWAP 244.82 (bands 239.15 to 250.49); price is 0.07 sd from VWAP, state: above for 266 min
+- Delta (estimate): cumulative 71290, buy share 0.507
+- Yesterday's value 232.25 to 236.5, POC 235.38. Open was inside value: breakout above yesterday's value
 - 5-day composite: POC 235.38, value 229.75 to 239.5
-- TPO: POC 236.12, value 233.0 to 238.25; Initial Balance 234.15 to 237.61, extension both; single prints -; excess high, excess low
+- TPO: POC 245.62, value 236.5 to 252.25; Initial Balance 232.6 to 236.97, extension up; single prints [[237.0, 242.0]]; excess high, poor low
 
-## PGEL · close 562.25
-- Volume profile (derived): POC 562.5, value 558 to 565; high-volume -, low-volume -
-- VWAP 561.34 (bands 559.23 to 563.45); price is 0.43 sd from VWAP, state: above for 43 min
-- Delta (estimate): cumulative 1169, buy share 0.501
-- Yesterday's value 566 to 573, POC 572.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 575.5, value 567 to 586
-- TPO: POC 561.5, value 557 to 564; Initial Balance 556.25 to 569.95, extension down; single prints -; excess high, poor low
+## PGEL · close 578.0
+- Volume profile (derived): POC 578.5, value 576 to 583; high-volume -, low-volume -
+- VWAP 578.94 (bands 576.08 to 581.79); price is -0.33 sd from VWAP, state: below for 36 min
+- Delta (estimate): cumulative 37402, buy share 0.516
+- Yesterday's value 558 to 565, POC 562.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 579.5, value 569 to 588
+- TPO: POC 578.5, value 576 to 583; Initial Balance 563.7 to 580.85, extension up; single prints -; poor high, excess low
 
-## PHOENIXLTD · close 2178.6
-- Volume profile (derived): POC 2187.5, value 2175 to 2200; high-volume -, low-volume -
-- VWAP 2193.2 (bands 2181.48 to 2204.91); price is -1.25 sd from VWAP, state: below for 249 min
-- Delta (estimate): cumulative -85804, buy share 0.433
-- Yesterday's value 2215 to 2240, POC 2237.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 2247.5, value 2185 to 2280
-- TPO: POC 2187.5, value 2175 to 2210; Initial Balance 2189.8 to 2235.5, extension down; single prints -; excess high, poor low
+## PHOENIXLTD · close 2250.0
+- Volume profile (derived): POC 2247.5, value 2235 to 2260; high-volume -, low-volume -
+- VWAP 2244.6 (bands 2234.68 to 2254.53); price is 0.54 sd from VWAP, state: above for 124 min
+- Delta (estimate): cumulative -33053, buy share 0.46
+- Yesterday's value 2175 to 2200, POC 2187.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 2247.5, value 2195 to 2260
+- TPO: POC 2247.5, value 2225 to 2260; Initial Balance 2192.3 to 2249.1, extension up; single prints -; poor high, excess low
 
-## PIDILITIND · close 1544.9
-- Volume profile (derived): POC 1543.0, value 1534 to 1548; high-volume -, low-volume -
-- VWAP 1543.1 (bands 1537.14 to 1549.07); price is 0.3 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative -166831, buy share 0.432
-- Yesterday's value 1558 to 1576, POC 1563.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1585.0, value 1548 to 1606
-- TPO: POC 1545.0, value 1536 to 1550; Initial Balance 1544.2 to 1562.9, extension down; single prints -; excess high, poor low
+## PIDILITIND · close 1575.6
+- Volume profile (derived): POC 1579.0, value 1570 to 1592; high-volume [1595.0], low-volume -
+- VWAP 1582.01 (bands 1572.94 to 1591.08); price is -0.71 sd from VWAP, state: below for 211 min
+- Delta (estimate): cumulative 46501, buy share 0.53
+- Yesterday's value 1534 to 1548, POC 1543.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1579.0, value 1550 to 1600
+- TPO: POC 1579.0, value 1574 to 1596; Initial Balance 1557.2 to 1586.9, extension up; single prints -; poor high, excess low
 
-## PIIND · close 1621.3
-- Volume profile (derived): POC 1631.0, value 1622 to 1636; high-volume [1621.0], low-volume -
-- VWAP 1628.29 (bands 1622.18 to 1634.4); price is -1.14 sd from VWAP, state: below for 41 min
-- Delta (estimate): cumulative -42001, buy share 0.474
-- Yesterday's value 1622 to 1644, POC 1631.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1631.0, value 1618 to 1652
-- TPO: POC 1631.0, value 1618 to 1636; Initial Balance 1613.2 to 1634.7, extension up; single prints -; excess high, excess low
+## PIIND · close 1657.0
+- Volume profile (derived): POC 1649.0, value 1636 to 1662; high-volume [1639.0, 1663.0], low-volume -
+- VWAP 1650.15 (bands 1639.4 to 1660.89); price is 0.64 sd from VWAP, state: reclaimed for 5 min
+- Delta (estimate): cumulative -10857, buy share 0.496
+- Yesterday's value 1622 to 1636, POC 1631.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1631.0, value 1622 to 1648
+- TPO: POC 1645.0, value 1636 to 1658; Initial Balance 1615.9 to 1655.5, extension up; single prints -; excess high, excess low
 
-## PINELABS · close 173.2
-- Volume profile (derived): POC 173.88, value 172.75 to 175.0; high-volume -, low-volume -
-- VWAP 174.5 (bands 173.08 to 175.93); price is -0.92 sd from VWAP, state: below for 106 min
-- Delta (estimate): cumulative 59437, buy share 0.504
-- Yesterday's value 173.0 to 174.25, POC 174.12. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 173.62, value 170.5 to 174.25
-- TPO: POC 173.62, value 173.0 to 174.75; Initial Balance 173.11 to 178.28, extension down; single prints -; excess high, excess low
+## PINELABS · close 169.19
+- Volume profile (derived): POC 170.12, value 168.5 to 171.75; high-volume [169.12], low-volume -
+- VWAP 171.01 (bands 169.39 to 172.63); price is -1.12 sd from VWAP, state: below for 344 min
+- Delta (estimate): cumulative -75271, buy share 0.492
+- Yesterday's value 172.75 to 175.0, POC 173.88. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 173.62, value 170.5 to 174.75
+- TPO: POC 170.38, value 169.25 to 172.0; Initial Balance 172.57 to 174.57, extension down; single prints [[171.75, 172.5]]; excess high, excess low
 
-## PIRAMALFIN · close 1827.0
-- Volume profile (derived): POC 1823.0, value 1818 to 1828; high-volume -, low-volume -
-- VWAP 1822.84 (bands 1818.07 to 1827.62); price is 0.87 sd from VWAP, state: reclaimed for 30 min
-- Delta (estimate): cumulative -11828, buy share 0.46
-- Yesterday's value 1832 to 1850, POC 1841.0. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 1881.0, value 1828 to 1890
-- TPO: POC 1823.0, value 1814 to 1828; Initial Balance 1815.9 to 1857.2, extension down; single prints -; excess high, poor low
+## PIRAMALFIN · close 1875.1
+- Volume profile (derived): POC 1875.0, value 1850 to 1876; high-volume [1851.0], low-volume -
+- VWAP 1860.9 (bands 1847.46 to 1874.34); price is 1.06 sd from VWAP, state: above for 306 min
+- Delta (estimate): cumulative 29937, buy share 0.551
+- Yesterday's value 1818 to 1828, POC 1823.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1875.0, value 1830 to 1888
+- TPO: POC 1853.0, value 1840 to 1878; Initial Balance 1822.2 to 1849.1, extension both; single prints -; poor high, poor low
 
-## PNB · close 151.4
-- Volume profile (derived): POC 151.38, value 149.75 to 151.5; high-volume -, low-volume -
-- VWAP 150.68 (bands 149.93 to 151.43); price is 0.96 sd from VWAP, state: above for 227 min
-- Delta (estimate): cumulative -1616032, buy share 0.468
-- Yesterday's value 148.5 to 150.75, POC 149.12. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 151.12, value 148.0 to 152.25
-- TPO: POC 151.12, value 150.0 to 151.75; Initial Balance 148.74 to 150.88, extension up; single prints -; poor high, excess low
+## PNB · close 150.39
+- Volume profile (derived): POC 150.88, value 150.25 to 153.0; high-volume [152.12, 153.88], low-volume [151.38]
+- VWAP 152.17 (bands 150.91 to 153.42); price is -1.41 sd from VWAP, state: below for 346 min
+- Delta (estimate): cumulative 380318, buy share 0.51; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 149.75 to 151.5, POC 151.38. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 149.12, value 147.0 to 151.75
+- TPO: POC 150.88, value 150.25 to 153.0; Initial Balance 151.7 to 154.74, extension down; single prints -; excess high, poor low
 
-## PNBHOUSING · close 1147.0
-- Volume profile (derived): POC 1145.0, value 1140 to 1154; high-volume -, low-volume [1153.0]
-- VWAP 1147.17 (bands 1141.62 to 1152.73); price is -0.03 sd from VWAP, state: lost for 5 min
-- Delta (estimate): cumulative 23526, buy share 0.557
-- Yesterday's value 1164 to 1182, POC 1177.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1175.0, value 1158 to 1188
-- TPO: POC 1143.0, value 1138 to 1152; Initial Balance 1149.7 to 1164.1, extension down; single prints -; excess high, poor low
+## PNBHOUSING · close 1149.9
+- Volume profile (derived): POC 1151.0, value 1142 to 1152; high-volume -, low-volume -
+- VWAP 1148.41 (bands 1143.69 to 1153.14); price is 0.32 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -83705, buy share 0.422
+- Yesterday's value 1140 to 1154, POC 1145.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1151.0, value 1142 to 1180
+- TPO: POC 1149.0, value 1140 to 1154; Initial Balance 1144.7 to 1161.7, extension down; single prints -; excess high, poor low
 
-## POLICYBZR · close 1200.0
-- Volume profile (derived): POC 1201.0, value 1192 to 1206; high-volume -, low-volume -
-- VWAP 1199.68 (bands 1193.07 to 1206.29); price is 0.05 sd from VWAP, state: reclaimed for 5 min
-- Delta (estimate): cumulative 163558, buy share 0.57
-- Yesterday's value 1186 to 1212, POC 1207.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1177.0, value 1164 to 1198
-- TPO: POC 1197.0, value 1192 to 1206; Initial Balance 1197.0 to 1218.8, extension down; single prints -; excess high, poor low
+## POLICYBZR · close 1192.6
+- Volume profile (derived): POC 1201.0, value 1196 to 1206; high-volume -, low-volume -
+- VWAP 1199.34 (bands 1194.71 to 1203.97); price is -1.46 sd from VWAP, state: below for 107 min
+- Delta (estimate): cumulative 130538, buy share 0.566; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1192 to 1206, POC 1201.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1199.0, value 1174 to 1208
+- TPO: POC 1199.0, value 1194 to 1208; Initial Balance 1198.1 to 1218.0, extension down; single prints -; excess high, poor low
 
-## POLYCAB · close 7299.0
-- Volume profile (derived): POC 7295.0, value 7290 to 7340; high-volume -, low-volume -
-- VWAP 7309.89 (bands 7288.02 to 7331.77); price is -0.5 sd from VWAP, state: below for 149 min
-- Delta (estimate): cumulative 9395, buy share 0.515
-- Yesterday's value 7310 to 7420, POC 7335.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 7475.0, value 7270 to 7540
-- TPO: POC 7305.0, value 7280 to 7350; Initial Balance 7271.0 to 7384.0, extension down; single prints -; excess high, poor low
+## POLYCAB · close 7610.0
+- Volume profile (derived): POC 7595.0, value 7490 to 7620; high-volume [7425.0], low-volume [7525.0]
+- VWAP 7537.1 (bands 7457.95 to 7616.26); price is 0.92 sd from VWAP, state: above for 335 min
+- Delta (estimate): cumulative -4960, buy share 0.496
+- Yesterday's value 7290 to 7340, POC 7295.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 7475.0, value 7290 to 7540
+- TPO: POC 7595.0, value 7430 to 7620; Initial Balance 7317.0 to 7439.0, extension up; single prints [[7490, 7550]]; poor high, excess low
 
-## POLYMED · close 1630.0
-- Volume profile (derived): POC 1643.0, value 1614 to 1652; high-volume [1615.0], low-volume [1629.0]
-- VWAP 1627.52 (bands 1610.39 to 1644.66); price is 0.14 sd from VWAP, state: above for 358 min
-- Delta (estimate): cumulative 15461, buy share 0.56
-- Yesterday's value 1556 to 1574, POC 1557.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1569.0, value 1548 to 1614
-- TPO: POC 1615.0, value 1606 to 1648; Initial Balance 1568.6 to 1619.9, extension up; single prints -; poor high, excess low
+## POLYMED · close 1600.6
+- Volume profile (derived): POC 1601.0, value 1596 to 1630; high-volume [1613.0, 1627.0], low-volume [1623.0]
+- VWAP 1615.39 (bands 1601.55 to 1629.24); price is -1.07 sd from VWAP, state: below for 348 min
+- Delta (estimate): cumulative -4058, buy share 0.446
+- Yesterday's value 1614 to 1652, POC 1643.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1569.0, value 1548 to 1622
+- TPO: POC 1613.0, value 1608 to 1638; Initial Balance 1629.0 to 1644.8, extension down; single prints -; excess high, poor low
 
-## POONAWALLA · close 507.0
-- Volume profile (derived): POC 505.5, value 499 to 508; high-volume -, low-volume [499.5, 502.5]
-- VWAP 503.01 (bands 498.94 to 507.08); price is 0.98 sd from VWAP, state: above for 238 min
-- Delta (estimate): cumulative -68832, buy share 0.466; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 492 to 497, POC 494.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 505.5, value 497 to 516
-- TPO: POC 505.5, value 495 to 508; Initial Balance 493.05 to 499.7, extension up; single prints -; poor high, poor low
+## POONAWALLA · close 505.45
+- Volume profile (derived): POC 503.5, value 501 to 506; high-volume -, low-volume -
+- VWAP 503.53 (bands 502.18 to 504.88); price is 1.42 sd from VWAP, state: above for 45 min
+- Delta (estimate): cumulative -209314, buy share 0.418
+- Yesterday's value 499 to 508, POC 505.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 503.5, value 495 to 508
+- TPO: POC 503.5, value 501 to 506; Initial Balance 500.0 to 508.75, extension none; single prints -; poor high, poor low
 
-## POWERGRID · close 264.65
-- Volume profile (derived): POC 263.25, value 263.0 to 264.5; high-volume -, low-volume -
-- VWAP 263.35 (bands 262.75 to 263.95); price is 2.16 sd from VWAP, state: above for 42 min
-- Delta (estimate): cumulative 1751689, buy share 0.656
-- Yesterday's value 263.0 to 265.5, POC 264.25. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 272.25, value 264.0 to 273.5
-- TPO: POC 263.25, value 262.0 to 264.5; Initial Balance 261.1 to 263.65, extension up; single prints -; poor high, excess low
+## POWERGRID · close 264.0
+- Volume profile (derived): POC 263.75, value 263.5 to 265.0; high-volume -, low-volume -
+- VWAP 264.05 (bands 263.55 to 264.54); price is -0.1 sd from VWAP, state: lost for 30 min
+- Delta (estimate): cumulative 744990, buy share 0.543
+- Yesterday's value 263.0 to 264.5, POC 263.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 263.75, value 262.5 to 267.0
+- TPO: POC 264.25, value 263.0 to 265.5; Initial Balance 262.75 to 265.2, extension up; single prints -; poor high, poor low
 
-## POWERINDIA · close 31230.0
-- Volume profile (derived): POC 31275.0, value 31150 to 31700; high-volume [31625.0], low-volume -
-- VWAP 31450.49 (bands 31184.51 to 31716.48); price is -0.83 sd from VWAP, state: below for 337 min
-- Delta (estimate): cumulative 6606, buy share 0.533
-- Yesterday's value 31850 to 32200, POC 32075.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 32625.0, value 31800 to 33250
-- TPO: POC 31275.0, value 31150 to 31800; Initial Balance 31550.0 to 32155.0, extension down; single prints -; poor high, poor low
+## POWERINDIA · close 31605.0
+- Volume profile (derived): POC 31375.0, value 31250 to 31800; high-volume [31825.0], low-volume -
+- VWAP 31606.57 (bands 31377.84 to 31835.29); price is -0.01 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 11636, buy share 0.557
+- Yesterday's value 31150 to 31700, POC 31275.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 32575.0, value 31550 to 32800
+- TPO: POC 31775.0, value 31350 to 31900; Initial Balance 31200.0 to 31630.0, extension up; single prints -; excess high, poor low
 
-## PPLPHARMA · close 255.3
-- Volume profile (derived): POC 255.25, value 250.0 to 256.5; high-volume [249.75], low-volume [251.25]
-- VWAP 252.79 (bands 250.27 to 255.31); price is 0.99 sd from VWAP, state: above for 347 min
-- Delta (estimate): cumulative 85606, buy share 0.509
-- Yesterday's value 248.5 to 251.0, POC 248.75. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 249.25, value 242.0 to 253.5
-- TPO: POC 254.75, value 249.5 to 256.0; Initial Balance 247.1 to 250.51, extension up; single prints -; poor high, poor low
+## PPLPHARMA · close 257.0
+- Volume profile (derived): POC 252.25, value 251.0 to 254.5; high-volume [255.25], low-volume [253.75]
+- VWAP 253.05 (bands 251.56 to 254.55); price is 2.64 sd from VWAP, state: reclaimed for 20 min
+- Delta (estimate): cumulative 783005, buy share 0.569
+- Yesterday's value 250.0 to 256.5, POC 255.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 255.25, value 249.0 to 255.5
+- TPO: POC 251.75, value 250.5 to 254.0; Initial Balance 250.5 to 256.8, extension both; single prints -; poor high, poor low
 
-## PREMIERENE · close 820.0
-- Volume profile (derived): POC 820.5, value 818 to 823; high-volume -, low-volume -
-- VWAP 817.93 (bands 813.25 to 822.62); price is 0.44 sd from VWAP, state: above for 269 min
-- Delta (estimate): cumulative 34930, buy share 0.512
-- Yesterday's value 812 to 821, POC 814.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 821.5, value 817 to 830
-- TPO: POC 819.5, value 811 to 824; Initial Balance 806.25 to 819.85, extension both; single prints -; poor high, poor low
+## PREMIERENE · close 841.0
+- Volume profile (derived): POC 845.5, value 841 to 852; high-volume [850.5], low-volume -
+- VWAP 843.71 (bands 837.09 to 850.32); price is -0.41 sd from VWAP, state: lost for 13 min
+- Delta (estimate): cumulative -136593, buy share 0.449
+- Yesterday's value 818 to 823, POC 820.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 821.5, value 809 to 828
+- TPO: POC 844.5, value 830 to 853; Initial Balance 821.05 to 832.0, extension up; single prints [[838, 840]]; poor high, excess low
 
-## PRESTIGE · close 1745.0
-- Volume profile (derived): POC 1743.0, value 1734 to 1756; high-volume [1751.0], low-volume -
-- VWAP 1751.06 (bands 1736.87 to 1765.24); price is -0.43 sd from VWAP, state: below for 370 min
-- Delta (estimate): cumulative -17192, buy share 0.489
-- Yesterday's value 1776 to 1814, POC 1809.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1803.0, value 1770 to 1828
-- TPO: POC 1747.0, value 1738 to 1768; Initial Balance 1743.2 to 1814.9, extension down; single prints [[1766, 1770]]; excess high, poor low
+## PRESTIGE · close 1782.0
+- Volume profile (derived): POC 1785.0, value 1776 to 1790; high-volume -, low-volume -
+- VWAP 1782.0 (bands 1773.49 to 1790.52); price is -0.0 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 47584, buy share 0.545
+- Yesterday's value 1734 to 1756, POC 1743.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1785.0, value 1764 to 1814
+- TPO: POC 1783.0, value 1770 to 1796; Initial Balance 1746.2 to 1784.8, extension up; single prints -; poor high, excess low
 
-## PRIVISCL · close 3887.0
-- Volume profile (derived): POC 3892.5, value 3810 to 3905; high-volume [3812.5], low-volume [3832.5]
-- VWAP 3844.2 (bands 3802.5 to 3885.89); price is 1.03 sd from VWAP, state: above for 359 min
-- Delta (estimate): cumulative 11805, buy share 0.513; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 3720 to 3775, POC 3742.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 3892.5, value 3730 to 3905
-- TPO: POC 3882.5, value 3800 to 3895; Initial Balance 3720.0 to 3811.0, extension up; single prints -; poor high, excess low
+## PRIVISCL · close 3878.9
+- Volume profile (derived): POC 3877.5, value 3855 to 3890; high-volume -, low-volume -
+- VWAP 3879.38 (bands 3865.04 to 3893.72); price is -0.03 sd from VWAP, state: lost for 7 min
+- Delta (estimate): cumulative 22271, buy share 0.591
+- Yesterday's value 3810 to 3905, POC 3892.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 3877.5, value 3745 to 3910
+- TPO: POC 3877.5, value 3855 to 3890; Initial Balance 3865.4 to 3925.0, extension down; single prints -; excess high, poor low
 
-## PTCIL · close 26495.0
-- Volume profile (derived): POC 26925.0, value 26800 to 27750; high-volume [26575.0, 27525.0], low-volume -
-- VWAP 27125.3 (bands 26740.73 to 27509.87); price is -1.64 sd from VWAP, state: below for 208 min
-- Delta (estimate): cumulative -2237, buy share 0.46
-- Yesterday's value 27450 to 27700, POC 27575.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 27425.0, value 26400 to 27750
-- TPO: POC 27525.0, value 26900 to 27750; Initial Balance 27365.0 to 27890.0, extension down; single prints -; excess high, excess low
+## PTCIL · close 24915.0
+- Volume profile (derived): POC 24962.5, value 24425 to 25825; high-volume [24762.5, 26562.5, 26887.5], low-volume [25037.5, 25062.5, 25087.5, 25112.5, 25137.5]
+- VWAP 25385.1 (bands 24606.62 to 26163.57); price is -0.6 sd from VWAP, state: below for 162 min
+- Delta (estimate): cumulative 3372, buy share 0.52
+- Yesterday's value 26825 to 27700, POC 27537.5. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 27412.5, value 25500 to 27825
+- TPO: POC 26887.5, value 25225 to 27100; Initial Balance 26550.0 to 27110.0, extension down; single prints [[25025, 25450], [25625, 26400]]; excess high, excess low
 
-## PVRINOX · close 1694.0
-- Volume profile (derived): POC 1701.0, value 1676 to 1710; high-volume [1677.0], low-volume [1685.0]
-- VWAP 1695.3 (bands 1681.75 to 1708.85); price is -0.1 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative -44775, buy share 0.468
-- Yesterday's value 1668 to 1690, POC 1677.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1669.0, value 1656 to 1698
-- TPO: POC 1695.0, value 1674 to 1708; Initial Balance 1668.4 to 1706.0, extension up; single prints -; poor high, excess low
+## PVRINOX · close 1669.4
+- Volume profile (derived): POC 1669.0, value 1664 to 1694; high-volume [1691.0], low-volume [1673.0, 1675.0, 1677.0]
+- VWAP 1686.52 (bands 1675.44 to 1697.61); price is -1.54 sd from VWAP, state: below for 121 min
+- Delta (estimate): cumulative 54701, buy share 0.559; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1676 to 1710, POC 1701.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1669.0, value 1664 to 1698
+- TPO: POC 1693.0, value 1684 to 1702; Initial Balance 1678.0 to 1702.7, extension both; single prints [[1670, 1678]]; poor high, poor low
 
-## PWL · close 138.15
-- Volume profile (derived): POC 138.38, value 137.75 to 139.0; high-volume -, low-volume -
-- VWAP 138.19 (bands 137.81 to 138.58); price is -0.11 sd from VWAP, state: lost for 3 min
-- Delta (estimate): cumulative 396882, buy share 0.574
-- Yesterday's value 138.0 to 139.75, POC 139.12. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 139.12, value 136.5 to 140.25
-- TPO: POC 138.38, value 137.75 to 139.0; Initial Balance 137.1 to 139.47, extension none; single prints -; excess high, poor low
+## PWL · close 138.2
+- Volume profile (derived): POC 137.88, value 137.25 to 138.5; high-volume -, low-volume -
+- VWAP 137.8 (bands 137.39 to 138.22); price is 0.95 sd from VWAP, state: reclaimed for 19 min
+- Delta (estimate): cumulative 970358, buy share 0.642
+- Yesterday's value 137.75 to 139.0, POC 138.38. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 138.38, value 136.75 to 139.5
+- TPO: POC 137.88, value 137.25 to 138.5; Initial Balance 137.21 to 138.69, extension both; single prints -; excess high, poor low
 
-## RADICO · close 4644.8
-- Volume profile (derived): POC 4652.5, value 4640 to 4665; high-volume -, low-volume -
-- VWAP 4652.15 (bands 4640.33 to 4663.97); price is -0.62 sd from VWAP, state: below for 82 min
-- Delta (estimate): cumulative -12856, buy share 0.476
-- Yesterday's value 4535 to 4590, POC 4547.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 4587.5, value 4545 to 4630
-- TPO: POC 4652.5, value 4640 to 4665; Initial Balance 4593.5 to 4675.6, extension up; single prints -; excess high, excess low
+## RADICO · close 4710.0
+- Volume profile (derived): POC 4717.5, value 4705 to 4740; high-volume [4737.5], low-volume -
+- VWAP 4717.46 (bands 4696.53 to 4738.39); price is -0.36 sd from VWAP, state: below for 122 min
+- Delta (estimate): cumulative -49352, buy share 0.445
+- Yesterday's value 4640 to 4665, POC 4652.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 4587.5, value 4545 to 4660
+- TPO: POC 4717.5, value 4695 to 4750; Initial Balance 4642.8 to 4753.2, extension none; single prints -; excess high, poor low
 
-## RAILTEL · close 241.6
-- Volume profile (derived): POC 241.12, value 240.5 to 241.75; high-volume -, low-volume -
-- VWAP 241.46 (bands 240.89 to 242.02); price is 0.25 sd from VWAP, state: reclaimed for 5 min
-- Delta (estimate): cumulative -7888, buy share 0.49
-- Yesterday's value 237.5 to 240.25, POC 238.12. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 241.12, value 237.5 to 246.25
-- TPO: POC 241.38, value 240.75 to 242.0; Initial Balance 240.01 to 243.46, extension none; single prints -; excess high, poor low
+## RAILTEL · close 239.5
+- Volume profile (derived): POC 241.88, value 239.75 to 243.0; high-volume [240.38], low-volume [239.88]
+- VWAP 242.08 (bands 240.42 to 243.73); price is -1.56 sd from VWAP, state: below for 365 min
+- Delta (estimate): cumulative 7347, buy share 0.509; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 240.5 to 241.75, POC 241.12. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 241.12, value 239.0 to 243.25
+- TPO: POC 242.12, value 240.0 to 242.75; Initial Balance 241.68 to 245.95, extension down; single prints -; excess high, excess low
 
-## RAINBOW · close 1332.4
-- Volume profile (derived): POC 1321.0, value 1320 to 1334; high-volume [1333.0], low-volume -
-- VWAP 1324.66 (bands 1319.57 to 1329.75); price is 1.52 sd from VWAP, state: above for 35 min
-- Delta (estimate): cumulative 13493, buy share 0.581
-- Yesterday's value 1328 to 1350, POC 1341.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1333.0, value 1272 to 1362
-- TPO: POC 1321.0, value 1316 to 1330; Initial Balance 1318.0 to 1340.8, extension down; single prints -; excess high, poor low
+## RAINBOW · close 1337.6
+- Volume profile (derived): POC 1339.0, value 1338 to 1348; high-volume -, low-volume -
+- VWAP 1341.17 (bands 1336.81 to 1345.52); price is -0.82 sd from VWAP, state: lost for 19 min
+- Delta (estimate): cumulative 85009, buy share 0.743
+- Yesterday's value 1320 to 1334, POC 1321.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1341.0, value 1316 to 1354
+- TPO: POC 1335.0, value 1330 to 1344; Initial Balance 1331.2 to 1347.5, extension both; single prints -; excess high, poor low
 
-## RAMCOCEM · close 783.5
-- Volume profile (derived): POC 790.5, value 790 to 797; high-volume [794.5], low-volume -
-- VWAP 791.89 (bands 788.38 to 795.4); price is -2.39 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative -1841, buy share 0.49
-- Yesterday's value 797 to 802, POC 799.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 801.5, value 789 to 820
-- TPO: POC 791.5, value 789 to 798; Initial Balance 789.0 to 799.7, extension down; single prints -; poor high, poor low
+## RAMCOCEM · close 802.95
+- Volume profile (derived): POC 802.5, value 796 to 805; high-volume [807.5], low-volume -
+- VWAP 801.67 (bands 798.36 to 804.97); price is 0.39 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 1013, buy share 0.504; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 790 to 797, POC 790.5. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 801.5, value 795 to 812
+- TPO: POC 804.5, value 798 to 809; Initial Balance 789.0 to 809.75, extension up; single prints -; poor high, excess low
 
-## RBLBANK · close 416.75
-- Volume profile (derived): POC 417.25, value 416.0 to 422.5; high-volume [420.25, 422.25], low-volume -
-- VWAP 419.23 (bands 416.39 to 422.07); price is -0.87 sd from VWAP, state: below for 209 min
-- Delta (estimate): cumulative 353903, buy share 0.525
-- Yesterday's value 399.0 to 410.5, POC 409.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 392.25, value 386.0 to 409.5
-- TPO: POC 416.75, value 415.5 to 423.0; Initial Balance 407.6 to 425.9, extension none; single prints -; poor high, excess low
+## RBLBANK · close 410.9
+- Volume profile (derived): POC 412.25, value 410.0 to 415.5; high-volume -, low-volume [414.25]
+- VWAP 413.41 (bands 411.25 to 415.57); price is -1.16 sd from VWAP, state: below for 276 min
+- Delta (estimate): cumulative 442301, buy share 0.588; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 416.0 to 422.5, POC 417.25. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 417.25, value 398.0 to 425.5
+- TPO: POC 412.25, value 410.0 to 416.5; Initial Balance 414.7 to 418.7, extension down; single prints [[413.5, 414.5]]; poor high, poor low
 
-## RECLTD · close 296.9
-- Volume profile (derived): POC 295.75, value 294.5 to 297.0; high-volume -, low-volume -
-- VWAP 295.91 (bands 294.95 to 296.87); price is 1.04 sd from VWAP, state: above for 192 min
-- Delta (estimate): cumulative 185814, buy share 0.57
-- Yesterday's value 293.0 to 295.5, POC 295.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 294.75, value 293.5 to 300.0
-- TPO: POC 296.25, value 295.0 to 297.5; Initial Balance 293.9 to 297.25, extension both; single prints -; poor high, poor low
+## RECLTD · close 294.95
+- Volume profile (derived): POC 296.75, value 294.5 to 301.0; high-volume -, low-volume [296.25, 299.75]
+- VWAP 298.88 (bands 296.23 to 301.54); price is -1.48 sd from VWAP, state: below for 348 min
+- Delta (estimate): cumulative 332087, buy share 0.553; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 294.5 to 297.0, POC 295.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 295.25, value 294.0 to 298.5
+- TPO: POC 298.25, value 296.0 to 300.5; Initial Balance 296.4 to 303.9, extension down; single prints -; excess high, poor low
 
-## REDINGTON · close 323.65
-- Volume profile (derived): POC 325.75, value 323.5 to 329.0; high-volume [328.75], low-volume -
-- VWAP 326.02 (bands 323.83 to 328.21); price is -1.08 sd from VWAP, state: below for 49 min
-- Delta (estimate): cumulative 553277, buy share 0.52
-- Yesterday's value 307.5 to 312.0, POC 308.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 325.75, value 319.5 to 330.0
-- TPO: POC 325.25, value 323.0 to 329.5; Initial Balance 312.0 to 330.3, extension up; single prints -; excess high, excess low
+## REDINGTON · close 315.85
+- Volume profile (derived): POC 315.25, value 311.0 to 317.5; high-volume [310.75, 312.75], low-volume [313.25]
+- VWAP 314.29 (bands 311.7 to 316.89); price is 0.6 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -126694, buy share 0.488
+- Yesterday's value 323.5 to 329.0, POC 325.75. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 325.75, value 315.5 to 330.0
+- TPO: POC 315.75, value 310.5 to 317.0; Initial Balance 315.85 to 323.2, extension down; single prints -; excess high, poor low
 
-## RELIANCE · close 1333.3
+## RELIANCE · close 1322.1
 - Volume profile (derived): POC 1333.0, value 1324 to 1338; high-volume -, low-volume -
-- VWAP 1332.86 (bands 1327.34 to 1338.39); price is 0.08 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 861790, buy share 0.525
-- Yesterday's value 1328 to 1342, POC 1337.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1337.0, value 1324 to 1350
-- TPO: POC 1331.0, value 1326 to 1340; Initial Balance 1319.3 to 1339.7, extension up; single prints -; excess high, poor low
+- VWAP 1330.44 (bands 1325.71 to 1335.17); price is -1.76 sd from VWAP, state: below for 123 min
+- Delta (estimate): cumulative -2269064, buy share 0.447
+- Yesterday's value 1324 to 1338, POC 1333.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1333.0, value 1328 to 1346
+- TPO: POC 1333.0, value 1328 to 1338; Initial Balance 1329.9 to 1337.8, extension both; single prints -; excess high, poor low
 
-## RHIM · close 351.85
-- Volume profile (derived): POC 352.25, value 351.0 to 354.5; high-volume [354.25], low-volume -
-- VWAP 352.68 (bands 351.49 to 353.87); price is -0.7 sd from VWAP, state: lost for 7 min
-- Delta (estimate): cumulative 666, buy share 0.503
-- Yesterday's value 351.5 to 355.0, POC 353.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 361.25, value 354.0 to 362.5
-- TPO: POC 352.25, value 351.0 to 354.5; Initial Balance 351.7 to 356.0, extension down; single prints -; excess high, poor low
+## RHIM · close 352.45
+- Volume profile (derived): POC 354.25, value 352.0 to 355.5; high-volume -, low-volume [352.25]
+- VWAP 353.43 (bands 352.03 to 354.82); price is -0.7 sd from VWAP, state: below for 81 min
+- Delta (estimate): cumulative 5077, buy share 0.522; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 351.0 to 354.5, POC 352.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 354.25, value 351.0 to 360.5
+- TPO: POC 354.25, value 352.0 to 355.5; Initial Balance 353.15 to 355.75, extension down; single prints -; poor high, poor low
 
-## RITES · close 183.0
-- Volume profile (derived): POC 182.88, value 182.75 to 185.0; high-volume [184.62], low-volume [183.88]
-- VWAP 183.6 (bands 182.81 to 184.4); price is -0.76 sd from VWAP, state: below for 214 min
-- Delta (estimate): cumulative -27252, buy share 0.466; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 183.25 to 186.0, POC 183.38. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 184.88, value 182.75 to 186.5
-- TPO: POC 184.62, value 183.0 to 185.25; Initial Balance 184.1 to 185.35, extension down; single prints [[183.5, 184.0]]; poor high, poor low
+## RITES · close 183.2
+- Volume profile (derived): POC 182.88, value 182.75 to 183.5; high-volume -, low-volume -
+- VWAP 183.35 (bands 182.69 to 184.0); price is -0.23 sd from VWAP, state: below for 360 min
+- Delta (estimate): cumulative 117347, buy share 0.642
+- Yesterday's value 182.75 to 185.0, POC 182.88. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 182.88, value 182.75 to 185.5
+- TPO: POC 183.12, value 182.5 to 184.25; Initial Balance 183.15 to 185.35, extension down; single prints -; excess high, poor low
 
-## RKFORGE · close 825.0
-- Volume profile (derived): POC 811.5, value 807 to 822; high-volume [817.5], low-volume -
-- VWAP 810.43 (bands 800.45 to 820.41); price is 1.46 sd from VWAP, state: above for 370 min
-- Delta (estimate): cumulative 6925, buy share 0.505; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 799 to 806, POC 803.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 809.5, value 803 to 816
-- TPO: POC 813.5, value 807 to 826; Initial Balance 782.0 to 811.9, extension up; single prints -; excess high, excess low
+## RKFORGE · close 815.0
+- Volume profile (derived): POC 815.5, value 811 to 820; high-volume -, low-volume -
+- VWAP 815.66 (bands 812.37 to 818.96); price is -0.2 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative 18095, buy share 0.517
+- Yesterday's value 807 to 822, POC 811.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 815.5, value 803 to 818
+- TPO: POC 815.5, value 811 to 820; Initial Balance 808.7 to 828.0, extension none; single prints -; excess high, poor low
 
-## RPOWER · close 17.4
-- Volume profile (derived): POC 17.43, value 17.4 to 17.55; high-volume -, low-volume -
-- VWAP 17.47 (bands 17.43 to 17.51); price is -1.6 sd from VWAP, state: below for 109 min
-- Delta (estimate): cumulative -427938, buy share 0.476
-- Yesterday's value 17.1 to 17.45, POC 17.43. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 17.62, value 17.3 to 17.95
-- TPO: POC 17.43, value 17.4 to 17.55; Initial Balance 17.33 to 17.61, extension none; single prints -; poor high, poor low
+## RPOWER · close 17.12
+- Volume profile (derived): POC 17.18, value 17.05 to 17.3; high-volume -, low-volume -
+- VWAP 17.23 (bands 17.11 to 17.35); price is -0.92 sd from VWAP, state: below for 362 min
+- Delta (estimate): cumulative 491791, buy share 0.519; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 17.4 to 17.55, POC 17.43. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 17.43, value 17.2 to 17.55
+- TPO: POC 17.18, value 17.05 to 17.3; Initial Balance 17.24 to 17.57, extension down; single prints -; excess high, poor low
 
-## RRKABEL · close 1655.1
-- Volume profile (derived): POC 1653.0, value 1648 to 1666; high-volume [1661.0, 1669.0], low-volume -
-- VWAP 1658.91 (bands 1651.34 to 1666.48); price is -0.5 sd from VWAP, state: below for 156 min
-- Delta (estimate): cumulative 17661, buy share 0.534
-- Yesterday's value 1654 to 1684, POC 1659.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1709.0, value 1660 to 1746
-- TPO: POC 1653.0, value 1648 to 1666; Initial Balance 1644.0 to 1673.0, extension up; single prints -; excess high, poor low
+## RRKABEL · close 1780.0
+- Volume profile (derived): POC 1785.0, value 1752 to 1806; high-volume [1753.0, 1763.0, 1773.0], low-volume -
+- VWAP 1764.77 (bands 1733.79 to 1795.75); price is 0.49 sd from VWAP, state: above for 312 min
+- Delta (estimate): cumulative 152686, buy share 0.548
+- Yesterday's value 1648 to 1666, POC 1653.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1709.0, value 1680 to 1786
+- TPO: POC 1777.0, value 1716 to 1810; Initial Balance 1656.2 to 1702.9, extension up; single prints [[1738, 1754], [1758, 1762]]; excess high, excess low
 
-## RUBICON · close 1965.0
-- Volume profile (derived): POC 1971.0, value 1950 to 1996; high-volume [1949.0, 1985.0], low-volume [1959.0]
-- VWAP 1977.19 (bands 1958.05 to 1996.32); price is -0.64 sd from VWAP, state: below for 65 min
-- Delta (estimate): cumulative -9307, buy share 0.482
-- Yesterday's value 1956 to 1986, POC 1981.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1949.0, value 1924 to 1986
-- TPO: POC 1981.0, value 1948 to 1994; Initial Balance 1965.8 to 2011.9, extension both; single prints -; excess high, excess low
+## RUBICON · close 1950.0
+- Volume profile (derived): POC 1949.0, value 1944 to 1954; high-volume -, low-volume [1953.0]
+- VWAP 1949.12 (bands 1942.94 to 1955.29); price is 0.14 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 19979, buy share 0.591
+- Yesterday's value 1950 to 1996, POC 1971.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1949.0, value 1936 to 1986
+- TPO: POC 1947.0, value 1938 to 1960; Initial Balance 1952.1 to 1979.6, extension down; single prints -; excess high, excess low
 
-## RVNL · close 186.74
-- Volume profile (derived): POC 186.12, value 185.5 to 186.75; high-volume -, low-volume -
-- VWAP 186.0 (bands 185.58 to 186.41); price is 1.78 sd from VWAP, state: above for 37 min
-- Delta (estimate): cumulative 155255, buy share 0.531
-- Yesterday's value 184.75 to 186.5, POC 185.88. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 187.38, value 184.25 to 191.5
-- TPO: POC 185.88, value 185.25 to 186.5; Initial Balance 184.8 to 187.0, extension none; single prints -; poor high, excess low
+## RVNL · close 187.61
+- Volume profile (derived): POC 187.62, value 187.0 to 188.25; high-volume -, low-volume -
+- VWAP 187.97 (bands 187.31 to 188.62); price is -0.55 sd from VWAP, state: below for 132 min
+- Delta (estimate): cumulative -109483, buy share 0.483
+- Yesterday's value 185.5 to 186.75, POC 186.12. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 187.38, value 185.25 to 188.5
+- TPO: POC 187.62, value 187.0 to 188.25; Initial Balance 186.54 to 189.8, extension none; single prints -; excess high, poor low
 
-## SAGILITY · close 46.83
-- Volume profile (derived): POC 46.88, value 46.25 to 47.2; high-volume [46.03, 46.28, 47.12], low-volume [46.58]
-- VWAP 46.58 (bands 46.14 to 47.02); price is 0.56 sd from VWAP, state: above for 323 min
-- Delta (estimate): cumulative -1932470, buy share 0.478
-- Yesterday's value 43.85 to 44.8, POC 44.38. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 46.88, value 43.95 to 47.3
-- TPO: POC 46.83, value 46.0 to 47.05; Initial Balance 44.92 to 46.23, extension up; single prints -; excess high, excess low
+## SAGILITY · close 46.89
+- Volume profile (derived): POC 46.88, value 46.65 to 47.0; high-volume -, low-volume -
+- VWAP 46.82 (bands 46.68 to 46.97); price is 0.47 sd from VWAP, state: reclaimed for 8 min
+- Delta (estimate): cumulative 26352, buy share 0.501
+- Yesterday's value 46.25 to 47.2, POC 46.88. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 46.88, value 44.05 to 47.35
+- TPO: POC 46.78, value 46.65 to 47.0; Initial Balance 46.43 to 47.19, extension none; single prints -; excess high, poor low
 
-## SAIL · close 161.4
-- Volume profile (derived): POC 161.62, value 160.5 to 162.25; high-volume -, low-volume -
-- VWAP 161.42 (bands 160.83 to 162.01); price is -0.04 sd from VWAP, state: lost for 2 min
-- Delta (estimate): cumulative 1123929, buy share 0.592
-- Yesterday's value 157.75 to 159.5, POC 158.88. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 161.62, value 158.5 to 163.75
-- TPO: POC 161.38, value 160.25 to 162.0; Initial Balance 158.81 to 161.42, extension up; single prints -; poor high, excess low
+## SAIL · close 161.75
+- Volume profile (derived): POC 163.12, value 162.0 to 163.75; high-volume [162.38], low-volume -
+- VWAP 162.7 (bands 162.06 to 163.34); price is -1.48 sd from VWAP, state: below for 190 min
+- Delta (estimate): cumulative -645779, buy share 0.449
+- Yesterday's value 160.5 to 162.25, POC 161.62. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 161.38, value 158.25 to 162.5
+- TPO: POC 163.12, value 162.0 to 163.75; Initial Balance 162.3 to 163.6, extension both; single prints -; poor high, excess low
 
-## SAILIFE · close 1984.1
-- Volume profile (derived): POC 1985.0, value 1948 to 1994; high-volume [1935.0, 1961.0, 1973.0], low-volume -
-- VWAP 1960.2 (bands 1933.72 to 1986.69); price is 0.9 sd from VWAP, state: above for 371 min
-- Delta (estimate): cumulative 175177, buy share 0.549
-- Yesterday's value 1850 to 1884, POC 1863.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1851.0, value 1838 to 1956
-- TPO: POC 1975.0, value 1930 to 1996; Initial Balance 1865.8 to 1939.9, extension up; single prints [[1920, 1932], [1944, 1952], [1956, 1960]]; excess high, excess low
+## SAILIFE · close 2009.0
+- Volume profile (derived): POC 2007.5, value 1975 to 2020; high-volume -, low-volume [1987.5]
+- VWAP 1991.34 (bands 1972.58 to 2010.1); price is 0.94 sd from VWAP, state: above for 296 min
+- Delta (estimate): cumulative 100433, buy share 0.562
+- Yesterday's value 1940 to 1995, POC 1982.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1982.5, value 1870 to 2015
+- TPO: POC 2002.5, value 1970 to 2015; Initial Balance 1951.0 to 1992.9, extension up; single prints -; poor high, poor low
 
-## SAMMAANCAP · close 119.5
-- Volume profile (derived): POC 119.62, value 119.5 to 121.75; high-volume [121.12], low-volume -
-- VWAP 120.8 (bands 119.55 to 122.04); price is -1.04 sd from VWAP, state: below for 361 min
-- Delta (estimate): cumulative -174624, buy share 0.476
-- Yesterday's value 120.75 to 123.5, POC 121.88. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 120.12, value 118.5 to 123.25
-- TPO: POC 119.88, value 119.25 to 121.5; Initial Balance 121.01 to 123.89, extension down; single prints -; excess high, poor low
+## SAMMAANCAP · close 118.81
+- Volume profile (derived): POC 119.12, value 119.0 to 120.25; high-volume -, low-volume -
+- VWAP 119.48 (bands 119.01 to 119.95); price is -1.42 sd from VWAP, state: below for 364 min
+- Delta (estimate): cumulative 226720, buy share 0.544; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 119.5 to 121.75, POC 119.62. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 119.12, value 118.5 to 123.75
+- TPO: POC 119.38, value 118.75 to 120.0; Initial Balance 119.43 to 120.85, extension down; single prints -; excess high, poor low
 
-## SANSERA · close 5125.0
-- Volume profile (derived): POC 5115.0, value 5090 to 5140; high-volume -, low-volume -
-- VWAP 5114.29 (bands 5090.7 to 5137.89); price is 0.45 sd from VWAP, state: above for 104 min
-- Delta (estimate): cumulative 7814, buy share 0.535
-- Yesterday's value 5080 to 5150, POC 5105.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 5085.0, value 4960 to 5150
-- TPO: POC 5115.0, value 5090 to 5140; Initial Balance 5022.7 to 5147.0, extension none; single prints -; poor high, excess low
+## SANSERA · close 5172.0
+- Volume profile (derived): POC 5275.0, value 5190 to 5280; high-volume [5195.0], low-volume -
+- VWAP 5236.83 (bands 5199.45 to 5274.2); price is -1.73 sd from VWAP, state: below for 69 min
+- Delta (estimate): cumulative -11197, buy share 0.47
+- Yesterday's value 5090 to 5140, POC 5115.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 5085.0, value 4940 to 5150
+- TPO: POC 5265.0, value 5180 to 5290; Initial Balance 5114.4 to 5283.0, extension up; single prints -; poor high, excess low
 
-## SARDAEN · close 457.75
-- Volume profile (derived): POC 460.25, value 459.0 to 461.5; high-volume -, low-volume -
-- VWAP 459.91 (bands 459.16 to 460.65); price is -2.89 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 2965, buy share 0.521; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 458.0 to 462.5, POC 458.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 475.25, value 465.0 to 475.5
-- TPO: POC 460.25, value 459.0 to 461.5; Initial Balance 457.0 to 461.95, extension none; single prints -; poor high, poor low
+## SARDAEN · close 462.3
+- Volume profile (derived): POC 461.75, value 459.5 to 462.0; high-volume -, low-volume -
+- VWAP 461.11 (bands 460.25 to 461.97); price is 1.38 sd from VWAP, state: reclaimed for 7 min
+- Delta (estimate): cumulative 26314, buy share 0.601
+- Yesterday's value 459.0 to 461.5, POC 460.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 460.25, value 457.0 to 470.5
+- TPO: POC 461.75, value 459.5 to 463.0; Initial Balance 459.65 to 463.75, extension down; single prints -; poor high, poor low
 
-## SBICARD · close 562.5
-- Volume profile (derived): POC 558.5, value 556 to 561; high-volume -, low-volume -
-- VWAP 558.83 (bands 557.28 to 560.38); price is 2.37 sd from VWAP, state: above for 77 min
-- Delta (estimate): cumulative 93186, buy share 0.565; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 555 to 558, POC 555.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 555.5, value 553 to 572
-- TPO: POC 559.5, value 555 to 560; Initial Balance 554.3 to 559.8, extension up; single prints -; excess high, poor low
+## SBICARD · close 570.0
+- Volume profile (derived): POC 568.5, value 566 to 573; high-volume [572.5], low-volume [571.5]
+- VWAP 568.42 (bands 565.62 to 571.22); price is 0.56 sd from VWAP, state: reclaimed for 19 min
+- Delta (estimate): cumulative -182687, buy share 0.435
+- Yesterday's value 556 to 561, POC 558.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 555.5, value 555 to 570
+- TPO: POC 568.5, value 564 to 571; Initial Balance 561.85 to 568.3, extension up; single prints -; excess high, poor low
 
-## SBILIFE · close 1822.0
-- Volume profile (derived): POC 1825.0, value 1812 to 1842; high-volume [1803.0, 1817.0, 1833.0], low-volume [1813.0]
-- VWAP 1820.42 (bands 1807.19 to 1833.65); price is 0.12 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 89601, buy share 0.533
-- Yesterday's value 1830 to 1848, POC 1843.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1885.0, value 1828 to 1916
-- TPO: POC 1803.0, value 1798 to 1828; Initial Balance 1816.8 to 1841.9, extension down; single prints -; poor high, poor low
+## SBILIFE · close 1827.5
+- Volume profile (derived): POC 1821.0, value 1812 to 1826; high-volume [1815.0], low-volume -
+- VWAP 1821.2 (bands 1816.86 to 1825.54); price is 1.45 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 144057, buy share 0.57
+- Yesterday's value 1812 to 1842, POC 1825.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1821.0, value 1816 to 1846
+- TPO: POC 1823.0, value 1814 to 1828; Initial Balance 1809.9 to 1835.2, extension none; single prints -; excess high, poor low
 
-## SBIN · close 1126.9
-- Volume profile (derived): POC 1123.0, value 1118 to 1128; high-volume -, low-volume -
-- VWAP 1124.03 (bands 1121.43 to 1126.63); price is 1.1 sd from VWAP, state: reclaimed for 23 min
-- Delta (estimate): cumulative 238285, buy share 0.518
-- Yesterday's value 1118 to 1136, POC 1127.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1127.0, value 1114 to 1132
-- TPO: POC 1123.0, value 1118 to 1128; Initial Balance 1120.0 to 1131.6, extension down; single prints -; poor high, poor low
+## SBIN · close 1127.5
+- Volume profile (derived): POC 1129.0, value 1128 to 1138; high-volume -, low-volume -
+- VWAP 1131.84 (bands 1127.73 to 1135.95); price is -1.06 sd from VWAP, state: below for 278 min
+- Delta (estimate): cumulative 266560, buy share 0.512
+- Yesterday's value 1118 to 1128, POC 1123.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1129.0, value 1120 to 1134
+- TPO: POC 1129.0, value 1124 to 1138; Initial Balance 1129.0 to 1144.6, extension down; single prints -; excess high, poor low
 
-## SCHAEFFLER · close 3673.7
-- Volume profile (derived): POC 3662.5, value 3650 to 3685; high-volume -, low-volume -
-- VWAP 3662.44 (bands 3647.18 to 3677.69); price is 0.74 sd from VWAP, state: above for 225 min
-- Delta (estimate): cumulative -13518, buy share 0.439; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 3625 to 3660, POC 3637.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 3892.5, value 3740 to 3945
-- TPO: POC 3657.5, value 3635 to 3680; Initial Balance 3624.6 to 3667.3, extension both; single prints -; excess high, poor low
+## SCHAEFFLER · close 3683.0
+- Volume profile (derived): POC 3722.5, value 3690 to 3725; high-volume [3692.5], low-volume -
+- VWAP 3701.76 (bands 3687.25 to 3716.26); price is -1.29 sd from VWAP, state: below for 233 min
+- Delta (estimate): cumulative 14320, buy share 0.596
+- Yesterday's value 3650 to 3685, POC 3662.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 3662.5, value 3630 to 3725
+- TPO: POC 3692.5, value 3680 to 3715; Initial Balance 3666.3 to 3698.0, extension up; single prints -; poor high, excess low
 
-## SCHNEIDER · close 1129.8
-- Volume profile (derived): POC 1119.0, value 1106 to 1124; high-volume -, low-volume [1109.0]
-- VWAP 1115.72 (bands 1108.17 to 1123.28); price is 1.86 sd from VWAP, state: above for 49 min
-- Delta (estimate): cumulative 8355, buy share 0.524; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 1114 to 1124, POC 1119.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1119.0, value 1102 to 1132
-- TPO: POC 1119.0, value 1106 to 1124; Initial Balance 1097.4 to 1121.5, extension up; single prints -; excess high, excess low
+## SCHNEIDER · close 1135.4
+- Volume profile (derived): POC 1133.0, value 1132 to 1142; high-volume -, low-volume -
+- VWAP 1135.34 (bands 1132.04 to 1138.65); price is 0.02 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -4728, buy share 0.481
+- Yesterday's value 1106 to 1124, POC 1119.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1119.0, value 1114 to 1140
+- TPO: POC 1135.0, value 1130 to 1140; Initial Balance 1122.8 to 1141.6, extension up; single prints -; poor high, poor low
 
-## SCI · close 248.0
-- Volume profile (derived): POC 248.88, value 248.25 to 249.5; high-volume -, low-volume -
-- VWAP 249.09 (bands 248.55 to 249.63); price is -2.01 sd from VWAP, state: below for 174 min
-- Delta (estimate): cumulative 14274, buy share 0.513; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 249.5 to 251.25, POC 250.12. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 249.62, value 248.5 to 251.75
-- TPO: POC 248.88, value 248.25 to 249.5; Initial Balance 248.75 to 250.7, extension down; single prints -; excess high, poor low
+## SCI · close 247.89
+- Volume profile (derived): POC 247.62, value 247.5 to 250.25; high-volume [248.88, 250.12], low-volume -
+- VWAP 249.3 (bands 247.89 to 250.72); price is -1.0 sd from VWAP, state: below for 361 min
+- Delta (estimate): cumulative -7089, buy share 0.496
+- Yesterday's value 248.25 to 249.5, POC 248.88. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 249.12, value 248.5 to 250.75
+- TPO: POC 249.88, value 247.75 to 250.5; Initial Balance 249.0 to 252.67, extension down; single prints -; excess high, poor low
 
-## SHREECEM · close 23910.0
-- Volume profile (derived): POC 23937.5, value 23875 to 24050; high-volume -, low-volume -
-- VWAP 23966.58 (bands 23912.23 to 24020.94); price is -1.04 sd from VWAP, state: lost for 3 min
-- Delta (estimate): cumulative 828, buy share 0.538
-- Yesterday's value 23975 to 24400, POC 24187.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 24962.5, value 23950 to 25075
-- TPO: POC 23962.5, value 23850 to 24025; Initial Balance 23905.0 to 24185.0, extension down; single prints -; excess high, poor low
+## SHREECEM · close 24000.0
+- Volume profile (derived): POC 24012.5, value 23950 to 24075; high-volume -, low-volume -
+- VWAP 24013.8 (bands 23972.13 to 24055.48); price is -0.33 sd from VWAP, state: below for 44 min
+- Delta (estimate): cumulative -7271, buy share 0.381
+- Yesterday's value 23875 to 24050, POC 23937.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 24012.5, value 23850 to 24625
+- TPO: POC 24012.5, value 24000 to 24125; Initial Balance 23950.0 to 24120.0, extension both; single prints -; excess high, poor low
 
-## SHRIPISTON · close 4198.0
-- Volume profile (derived): POC 4197.5, value 4185 to 4220; high-volume -, low-volume -
-- VWAP 4206.41 (bands 4195.21 to 4217.6); price is -0.75 sd from VWAP, state: below for 242 min
-- Delta (estimate): cumulative 1523, buy share 0.538; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 4200 to 4245, POC 4212.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 4297.5, value 4275 to 4380
-- TPO: POC 4207.5, value 4185 to 4220; Initial Balance 4200.0 to 4240.0, extension down; single prints -; poor high, poor low
+## SHRIPISTON · close 4188.9
+- Volume profile (derived): POC 4172.5, value 4170 to 4215; high-volume [4197.5], low-volume -
+- VWAP 4192.61 (bands 4174.87 to 4210.34); price is -0.21 sd from VWAP, state: below for 299 min
+- Delta (estimate): cumulative 1006, buy share 0.523; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 4185 to 4220, POC 4197.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 4297.5, value 4205 to 4330
+- TPO: POC 4192.5, value 4170 to 4215; Initial Balance 4192.1 to 4244.1, extension down; single prints -; poor high, poor low
 
-## SHRIRAMFIN · close 897.15
-- Volume profile (derived): POC 893.5, value 891 to 900; high-volume [898.5], low-volume -
-- VWAP 897.11 (bands 892.67 to 901.56); price is 0.01 sd from VWAP, state: reclaimed for 3 min
-- Delta (estimate): cumulative 216201, buy share 0.518
-- Yesterday's value 898 to 907, POC 900.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 900.5, value 896 to 923
-- TPO: POC 898.5, value 892 to 903; Initial Balance 895.35 to 912.0, extension down; single prints -; excess high, excess low
+## SHRIRAMFIN · close 909.4
+- Volume profile (derived): POC 915.5, value 913 to 928; high-volume [910.5, 922.5], low-volume -
+- VWAP 919.38 (bands 913.21 to 925.56); price is -1.62 sd from VWAP, state: below for 241 min
+- Delta (estimate): cumulative 560883, buy share 0.533; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 891 to 900, POC 893.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 900.5, value 896 to 919
+- TPO: POC 915.5, value 909 to 924; Initial Balance 905.5 to 933.9, extension none; single prints -; poor high, excess low
 
-## SHYAMMETL · close 1358.0
-- Volume profile (derived): POC 1353.0, value 1336 to 1358; high-volume [1339.0], low-volume [1343.0]
-- VWAP 1349.78 (bands 1339.92 to 1359.64); price is 0.83 sd from VWAP, state: above for 64 min
-- Delta (estimate): cumulative 13248, buy share 0.534
-- Yesterday's value 1342 to 1352, POC 1351.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 1365.0, value 1328 to 1390
-- TPO: POC 1351.0, value 1338 to 1360; Initial Balance 1322.3 to 1359.3, extension up; single prints -; poor high, excess low
+## SHYAMMETL · close 1366.0
+- Volume profile (derived): POC 1381.0, value 1368 to 1394; high-volume [1369.0], low-volume [1385.0]
+- VWAP 1379.85 (bands 1369.85 to 1389.85); price is -1.39 sd from VWAP, state: below for 38 min
+- Delta (estimate): cumulative 56292, buy share 0.597
+- Yesterday's value 1336 to 1358, POC 1353.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1365.0, value 1344 to 1374
+- TPO: POC 1379.0, value 1370 to 1392; Initial Balance 1360.6 to 1391.5, extension up; single prints -; excess high, excess low
 
-## SIEMENS · close 3663.0
-- Volume profile (derived): POC 3652.5, value 3640 to 3665; high-volume -, low-volume -
-- VWAP 3651.08 (bands 3644.4 to 3657.75); price is 1.79 sd from VWAP, state: above for 102 min
-- Delta (estimate): cumulative -21429, buy share 0.378; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 3665 to 3690, POC 3677.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 3677.5, value 3665 to 3750
-- TPO: POC 3652.5, value 3640 to 3665; Initial Balance 3628.3 to 3674.8, extension none; single prints -; excess high, poor low
+## SIEMENS · close 3684.0
+- Volume profile (derived): POC 3682.5, value 3660 to 3695; high-volume -, low-volume -
+- VWAP 3679.7 (bands 3668.59 to 3690.8); price is 0.39 sd from VWAP, state: reclaimed for 9 min
+- Delta (estimate): cumulative -20758, buy share 0.413
+- Yesterday's value 3640 to 3665, POC 3652.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 3677.5, value 3645 to 3750
+- TPO: POC 3682.5, value 3660 to 3695; Initial Balance 3655.3 to 3683.7, extension up; single prints -; poor high, poor low
 
-## SIGNATURE · close 861.75
-- Volume profile (derived): POC 859.5, value 857 to 864; high-volume -, low-volume -
-- VWAP 861.3 (bands 858.3 to 864.31); price is 0.15 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 27104, buy share 0.565
-- Yesterday's value 851 to 862, POC 855.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 863.5, value 859 to 870
-- TPO: POC 860.5, value 860 to 869; Initial Balance 860.0 to 873.25, extension down; single prints -; excess high, poor low
+## SIGNATURE · close 897.0
+- Volume profile (derived): POC 898.5, value 892 to 905; high-volume [902.5], low-volume -
+- VWAP 896.68 (bands 890.47 to 902.88); price is 0.05 sd from VWAP, state: above for 116 min
+- Delta (estimate): cumulative 40605, buy share 0.53
+- Yesterday's value 857 to 864, POC 859.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 863.5, value 849 to 886
+- TPO: POC 897.5, value 891 to 906; Initial Balance 874.7 to 907.95, extension up; single prints -; excess high, excess low
 
-## SJVN · close 54.35
-- Volume profile (derived): POC 54.25, value 53.8 to 54.5; high-volume -, low-volume -
-- VWAP 54.11 (bands 53.91 to 54.32); price is 1.14 sd from VWAP, state: above for 295 min
-- Delta (estimate): cumulative 73232, buy share 0.526
-- Yesterday's value 53.8 to 54.3, POC 54.05. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 54.25, value 53.8 to 55.1
-- TPO: POC 54.15, value 53.9 to 54.4; Initial Balance 53.7 to 54.48, extension up; single prints -; poor high, poor low
+## SJVN · close 53.84
+- Volume profile (derived): POC 54.15, value 53.7 to 54.2; high-volume -, low-volume -
+- VWAP 54.1 (bands 53.91 to 54.28); price is -1.4 sd from VWAP, state: below for 364 min
+- Delta (estimate): cumulative -155540, buy share 0.449; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 53.8 to 54.5, POC 54.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 54.15, value 53.9 to 54.6
+- TPO: POC 54.15, value 53.9 to 54.4; Initial Balance 54.01 to 54.73, extension down; single prints -; excess high, poor low
 
-## SOBHA · close 1319.9
-- Volume profile (derived): POC 1297.0, value 1292 to 1306; high-volume [1305.0], low-volume -
-- VWAP 1299.97 (bands 1294.41 to 1305.52); price is 3.59 sd from VWAP, state: reclaimed for 14 min
-- Delta (estimate): cumulative 4933, buy share 0.527; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 1306 to 1328, POC 1315.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1361.0, value 1328 to 1370
-- TPO: POC 1297.0, value 1292 to 1310; Initial Balance 1290.1 to 1321.5, extension down; single prints -; poor high, excess low
+## SOBHA · close 1303.6
+- Volume profile (derived): POC 1317.0, value 1308 to 1326; high-volume [1327.0], low-volume -
+- VWAP 1319.47 (bands 1311.67 to 1327.28); price is -2.03 sd from VWAP, state: below for 281 min
+- Delta (estimate): cumulative 4241, buy share 0.526; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 1292 to 1306, POC 1297.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1315.0, value 1306 to 1360
+- TPO: POC 1313.0, value 1308 to 1326; Initial Balance 1309.1 to 1338.8, extension down; single prints -; excess high, excess low
 
-## SOLARINDS · close 19760.0
-- Volume profile (derived): POC 19862.5, value 19800 to 20025; high-volume [19937.5], low-volume -
-- VWAP 19915.36 (bands 19836.76 to 19993.96); price is -1.98 sd from VWAP, state: below for 164 min
-- Delta (estimate): cumulative 7130, buy share 0.561; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 19850 to 20275, POC 19962.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 20312.5, value 19900 to 20425
-- TPO: POC 19937.5, value 19825 to 20000; Initial Balance 19885.0 to 20140.0, extension down; single prints -; excess high, poor low
+## SOLARINDS · close 20040.0
+- Volume profile (derived): POC 20087.5, value 19975 to 20300; high-volume [20212.5, 20312.5], low-volume -
+- VWAP 20140.65 (bands 20010.08 to 20271.22); price is -0.77 sd from VWAP, state: below for 76 min
+- Delta (estimate): cumulative 6332, buy share 0.532
+- Yesterday's value 19800 to 20025, POC 19862.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 19962.5, value 19850 to 20375
+- TPO: POC 20112.5, value 20050 to 20375; Initial Balance 19810.0 to 20175.0, extension up; single prints -; poor high, excess low
 
-## SONACOMS · close 975.0
-- Volume profile (derived): POC 981.5, value 973 to 988; high-volume [971.5, 976.5, 987.5], low-volume -
-- VWAP 979.93 (bands 972.78 to 987.08); price is -0.69 sd from VWAP, state: below for 88 min
-- Delta (estimate): cumulative -102520, buy share 0.477
-- Yesterday's value 955 to 966, POC 957.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 940.5, value 930 to 969
-- TPO: POC 978.5, value 974 to 991; Initial Balance 950.6 to 986.0, extension up; single prints -; excess high, excess low
+## SONACOMS · close 973.85
+- Volume profile (derived): POC 974.5, value 972 to 983; high-volume [978.5], low-volume [982.5]
+- VWAP 977.83 (bands 973.24 to 982.42); price is -0.87 sd from VWAP, state: below for 307 min
+- Delta (estimate): cumulative -46854, buy share 0.479
+- Yesterday's value 973 to 988, POC 981.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 933.5, value 931 to 976
+- TPO: POC 974.5, value 972 to 981; Initial Balance 974.15 to 988.85, extension down; single prints -; excess high, poor low
 
-## SRF · close 2629.1
-- Volume profile (derived): POC 2632.5, value 2610 to 2635; high-volume -, low-volume -
-- VWAP 2626.23 (bands 2618.06 to 2634.4); price is 0.35 sd from VWAP, state: above for 87 min
-- Delta (estimate): cumulative 39903, buy share 0.619
-- Yesterday's value 2580 to 2625, POC 2592.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 2632.5, value 2580 to 2645
-- TPO: POC 2627.5, value 2615 to 2640; Initial Balance 2601.9 to 2638.0, extension none; single prints -; poor high, poor low
+## SRF · close 2711.7
+- Volume profile (derived): POC 2737.5, value 2715 to 2780; high-volume [2697.5, 2767.5], low-volume -
+- VWAP 2729.91 (bands 2702.65 to 2757.17); price is -0.67 sd from VWAP, state: below for 38 min
+- Delta (estimate): cumulative 2923, buy share 0.501
+- Yesterday's value 2610 to 2635, POC 2632.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 2737.5, value 2615 to 2780
+- TPO: POC 2727.5, value 2685 to 2750; Initial Balance 2629.2 to 2708.5, extension up; single prints -; poor high, excess low
 
-## STARHEALTH · close 604.75
-- Volume profile (derived): POC 604.5, value 602 to 609; high-volume -, low-volume -
-- VWAP 603.39 (bands 599.88 to 606.89); price is 0.39 sd from VWAP, state: reclaimed for 30 min
-- Delta (estimate): cumulative 3051, buy share 0.503
-- Yesterday's value 570 to 591, POC 586.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 577.5, value 565 to 592
-- TPO: POC 602.5, value 598 to 609; Initial Balance 583.7 to 607.0, extension up; single prints -; excess high, excess low
+## STARHEALTH · close 630.0
+- Volume profile (derived): POC 630.5, value 622 to 633; high-volume [626.5], low-volume -
+- VWAP 624.82 (bands 618.01 to 631.63); price is 0.76 sd from VWAP, state: above for 91 min
+- Delta (estimate): cumulative 136821, buy share 0.543
+- Yesterday's value 602 to 609, POC 604.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 630.5, value 586 to 635
+- TPO: POC 629.5, value 615 to 634; Initial Balance 602.15 to 619.9, extension up; single prints [[620, 622]]; poor high, excess low
 
-## STLTECH · close 604.35
-- Volume profile (derived): POC 604.5, value 604 to 613; high-volume [610.5], low-volume -
-- VWAP 610.04 (bands 603.9 to 616.18); price is -0.93 sd from VWAP, state: lost for 17 min
-- Delta (estimate): cumulative -275705, buy share 0.43
-- Yesterday's value 636 to 641, POC 636.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 636.5, value 630 to 677
-- TPO: POC 611.5, value 605 to 622; Initial Balance 606.9 to 633.0, extension down; single prints -; excess high, poor low
+## STLTECH · close 588.0
+- Volume profile (derived): POC 582.5, value 580 to 591; high-volume [587.5, 594.5], low-volume -
+- VWAP 587.41 (bands 582.87 to 591.95); price is 0.13 sd from VWAP, state: reclaimed for 17 min
+- Delta (estimate): cumulative 164696, buy share 0.539
+- Yesterday's value 604 to 613, POC 604.5. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 636.5, value 606 to 687
+- TPO: POC 588.5, value 584 to 595; Initial Balance 579.05 to 598.0, extension none; single prints -; excess high, poor low
 
-## SUMICHEM · close 360.5
-- Volume profile (derived): POC 360.25, value 355.0 to 361.5; high-volume [354.75], low-volume [361.25]
-- VWAP 358.54 (bands 355.97 to 361.1); price is 0.76 sd from VWAP, state: above for 46 min
-- Delta (estimate): cumulative 5714, buy share 0.508
-- Yesterday's value 351.0 to 361.5, POC 360.25. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 360.25, value 345.0 to 361.5
-- TPO: POC 355.25, value 354.0 to 360.5; Initial Balance 355.1 to 365.05, extension down; single prints -; excess high, poor low
+## SUMICHEM · close 354.8
+- Volume profile (derived): POC 357.25, value 353.0 to 358.5; high-volume [353.75, 355.75], low-volume -
+- VWAP 356.52 (bands 354.4 to 358.64); price is -0.81 sd from VWAP, state: lost for 19 min
+- Delta (estimate): cumulative -33544, buy share 0.442
+- Yesterday's value 355.0 to 361.5, POC 360.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 360.25, value 347.0 to 361.5
+- TPO: POC 358.75, value 354.5 to 360.0; Initial Balance 358.0 to 362.4, extension down; single prints -; excess high, excess low
 
-## SUNDARMFIN · close 4110.0
-- Volume profile (derived): POC 4117.5, value 4105 to 4130; high-volume -, low-volume -
-- VWAP 4118.59 (bands 4106.96 to 4130.22); price is -0.74 sd from VWAP, state: lost for 18 min
-- Delta (estimate): cumulative -7108, buy share 0.427; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 4105 to 4150, POC 4147.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 4122.5, value 4090 to 4195
-- TPO: POC 4117.5, value 4105 to 4140; Initial Balance 4105.0 to 4153.0, extension both; single prints -; poor high, excess low
+## SUNDARMFIN · close 4131.6
+- Volume profile (derived): POC 4137.5, value 4125 to 4150; high-volume -, low-volume -
+- VWAP 4139.79 (bands 4125.21 to 4154.37); price is -0.56 sd from VWAP, state: lost for 16 min
+- Delta (estimate): cumulative -1435, buy share 0.483
+- Yesterday's value 4105 to 4130, POC 4117.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 4122.5, value 4090 to 4165
+- TPO: POC 4132.5, value 4120 to 4155; Initial Balance 4110.0 to 4190.0, extension none; single prints -; excess high, poor low
 
-## SUNPHARMA · close 1911.3
-- Volume profile (derived): POC 1907.0, value 1902 to 1912; high-volume -, low-volume -
-- VWAP 1907.27 (bands 1904.14 to 1910.41); price is 1.29 sd from VWAP, state: above for 100 min
-- Delta (estimate): cumulative 564440, buy share 0.665
-- Yesterday's value 1886 to 1912, POC 1903.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 1907.0, value 1890 to 1916
-- TPO: POC 1909.0, value 1904 to 1914; Initial Balance 1883.7 to 1911.9, extension up; single prints -; poor high, excess low
+## SUNPHARMA · close 1920.0
+- Volume profile (derived): POC 1927.0, value 1918 to 1936; high-volume [1933.0], low-volume -
+- VWAP 1928.49 (bands 1920.76 to 1936.23); price is -1.1 sd from VWAP, state: below for 128 min
+- Delta (estimate): cumulative 35627, buy share 0.511
+- Yesterday's value 1902 to 1912, POC 1907.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1891.0, value 1886 to 1912
+- TPO: POC 1931.0, value 1918 to 1940; Initial Balance 1905.0 to 1925.5, extension up; single prints -; poor high, excess low
 
-## SUNTV · close 655.0
-- Volume profile (derived): POC 656.5, value 654 to 663; high-volume [660.5], low-volume -
-- VWAP 657.98 (bands 653.85 to 662.11); price is -0.72 sd from VWAP, state: lost for 5 min
-- Delta (estimate): cumulative 12936, buy share 0.53
-- Yesterday's value 642 to 647, POC 646.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 650.5, value 646 to 657
-- TPO: POC 656.5, value 654 to 663; Initial Balance 642.1 to 665.0, extension none; single prints -; poor high, excess low
+## SUNTV · close 635.0
+- Volume profile (derived): POC 635.5, value 634 to 640; high-volume -, low-volume -
+- VWAP 638.34 (bands 633.96 to 642.72); price is -0.76 sd from VWAP, state: below for 375 min
+- Delta (estimate): cumulative -95373, buy share 0.378
+- Yesterday's value 654 to 663, POC 656.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 635.5, value 634 to 652
+- TPO: POC 638.5, value 634 to 643; Initial Balance 640.6 to 657.55, extension down; single prints [[642, 645]]; excess high, poor low
 
-## SUPREMEIND · close 3141.5
-- Volume profile (derived): POC 3142.5, value 3140 to 3155; high-volume -, low-volume -
-- VWAP 3144.99 (bands 3139.58 to 3150.41); price is -0.64 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative -22608, buy share 0.388
-- Yesterday's value 3135 to 3170, POC 3147.5. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 3142.5, value 3130 to 3215
-- TPO: POC 3147.5, value 3135 to 3160; Initial Balance 3131.0 to 3180.3, extension none; single prints -; excess high, poor low
+## SUPREMEIND · close 3148.0
+- Volume profile (derived): POC 3157.5, value 3135 to 3170; high-volume -, low-volume -
+- VWAP 3160.51 (bands 3144.28 to 3176.73); price is -0.77 sd from VWAP, state: below for 356 min
+- Delta (estimate): cumulative -8574, buy share 0.481
+- Yesterday's value 3140 to 3155, POC 3142.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 3142.5, value 3130 to 3185
+- TPO: POC 3152.5, value 3140 to 3175; Initial Balance 3150.0 to 3205.0, extension down; single prints -; excess high, poor low
 
-## SUZLON · close 34.82
-- Volume profile (derived): POC 34.77, value 34.75 to 34.9; high-volume -, low-volume -
-- VWAP 34.85 (bands 34.77 to 34.93); price is -0.38 sd from VWAP, state: lost for 15 min
-- Delta (estimate): cumulative 4704520, buy share 0.57
-- Yesterday's value 34.8 to 35.15, POC 35.02. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 35.02, value 34.6 to 35.85
-- TPO: POC 34.88, value 34.75 to 35.0; Initial Balance 34.75 to 35.2, extension down; single prints -; excess high, poor low
+## SUZLON · close 34.68
+- Volume profile (derived): POC 34.62, value 34.5 to 34.85; high-volume -, low-volume [34.77]
+- VWAP 34.74 (bands 34.56 to 34.93); price is -0.33 sd from VWAP, state: below for 364 min
+- Delta (estimate): cumulative 7929051, buy share 0.587
+- Yesterday's value 34.75 to 34.9, POC 34.77. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 35.02, value 34.6 to 35.35
+- TPO: POC 34.62, value 34.5 to 34.85; Initial Balance 34.8 to 35.29, extension down; single prints -; excess high, poor low
 
-## SWANCORP · close 252.7
-- Volume profile (derived): POC 257.25, value 252.0 to 260.5; high-volume -, low-volume -
-- VWAP 253.5 (bands 248.27 to 258.73); price is -0.15 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 711895, buy share 0.539
-- Yesterday's value 234.0 to 241.5, POC 238.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 257.25, value 238.0 to 260.5
-- TPO: POC 255.25, value 244.0 to 259.5; Initial Balance 236.21 to 242.99, extension up; single prints -; excess high, poor low
+## SWANCORP · close 259.05
+- Volume profile (derived): POC 259.25, value 258.0 to 265.5; high-volume [261.75], low-volume -
+- VWAP 262.79 (bands 259.51 to 266.07); price is -1.14 sd from VWAP, state: below for 230 min
+- Delta (estimate): cumulative -6145, buy share 0.499; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 252.0 to 260.5, POC 257.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 257.25, value 240.0 to 268.5
+- TPO: POC 261.25, value 258.0 to 264.5; Initial Balance 255.01 to 271.24, extension none; single prints -; excess high, excess low
 
-## SWIGGY · close 176.99
-- Volume profile (derived): POC 177.62, value 176.5 to 178.75; high-volume -, low-volume [178.62]
-- VWAP 177.85 (bands 176.85 to 178.86); price is -0.86 sd from VWAP, state: below for 335 min
-- Delta (estimate): cumulative 1003971, buy share 0.537
-- Yesterday's value 176.0 to 179.75, POC 178.12. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 193.88, value 180.25 to 195.5
-- TPO: POC 177.12, value 176.5 to 178.25; Initial Balance 177.01 to 180.25, extension down; single prints -; poor high, poor low
+## SWIGGY · close 174.89
+- Volume profile (derived): POC 178.12, value 175.0 to 178.75; high-volume [175.38], low-volume [177.12]
+- VWAP 176.81 (bands 175.49 to 178.13); price is -1.46 sd from VWAP, state: below for 222 min
+- Delta (estimate): cumulative 505196, buy share 0.519; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 176.5 to 178.75, POC 177.62. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 177.62, value 174.0 to 188.75
+- TPO: POC 177.88, value 175.75 to 179.0; Initial Balance 177.21 to 179.37, extension down; single prints -; excess high, poor low
 
-## SYNGENE · close 466.5
-- Volume profile (derived): POC 467.25, value 464.0 to 469.5; high-volume [461.25, 462.75], low-volume -
-- VWAP 465.16 (bands 461.51 to 468.81); price is 0.37 sd from VWAP, state: above for 66 min
-- Delta (estimate): cumulative -76516, buy share 0.481
-- Yesterday's value 444.5 to 449.0, POC 447.75. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 467.25, value 452.0 to 470.5
-- TPO: POC 465.75, value 462.5 to 470.0; Initial Balance 446.6 to 464.0, extension up; single prints [[457.0, 460.0]]; poor high, excess low
+## SYNGENE · close 462.15
+- Volume profile (derived): POC 460.25, value 460.0 to 465.5; high-volume [458.75, 462.75, 465.25], low-volume -
+- VWAP 462.01 (bands 459.32 to 464.69); price is 0.05 sd from VWAP, state: reclaimed for 29 min
+- Delta (estimate): cumulative 20812, buy share 0.509
+- Yesterday's value 464.0 to 469.5, POC 467.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 467.25, value 458.0 to 470.5
+- TPO: POC 460.25, value 457.0 to 465.5; Initial Balance 460.7 to 472.0, extension down; single prints -; excess high, poor low
 
-## SYRMA · close 1654.0
-- Volume profile (derived): POC 1655.0, value 1638 to 1692; high-volume [1615.0, 1667.0, 1677.0], low-volume [1645.0, 1647.0]
-- VWAP 1650.62 (bands 1624.91 to 1676.34); price is 0.13 sd from VWAP, state: above for 253 min
-- Delta (estimate): cumulative 147746, buy share 0.539
-- Yesterday's value 1568 to 1606, POC 1581.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1617.0, value 1576 to 1630
-- TPO: POC 1613.0, value 1600 to 1662; Initial Balance 1592.0 to 1631.5, extension up; single prints [[1642, 1650]]; excess high, excess low
+## SYRMA · close 1671.2
+- Volume profile (derived): POC 1667.0, value 1654 to 1672; high-volume -, low-volume -
+- VWAP 1659.63 (bands 1648.04 to 1671.22); price is 1.0 sd from VWAP, state: above for 198 min
+- Delta (estimate): cumulative 66446, buy share 0.53
+- Yesterday's value 1638 to 1692, POC 1655.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1667.0, value 1606 to 1688
+- TPO: POC 1669.0, value 1644 to 1674; Initial Balance 1632.2 to 1669.7, extension both; single prints -; excess high, poor low
 
-## TARIL · close 295.5
-- Volume profile (derived): POC 295.25, value 294.0 to 296.5; high-volume -, low-volume -
-- VWAP 295.73 (bands 294.74 to 296.73); price is -0.23 sd from VWAP, state: below for 369 min
-- Delta (estimate): cumulative 23672, buy share 0.52
-- Yesterday's value 297.0 to 299.5, POC 299.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 299.25, value 298.0 to 305.5
-- TPO: POC 295.25, value 294.0 to 296.5; Initial Balance 295.55 to 298.7, extension down; single prints -; excess high, poor low
+## TARIL · close 298.9
+- Volume profile (derived): POC 296.25, value 293.0 to 297.5; high-volume [294.75], low-volume -
+- VWAP 295.8 (bands 294.2 to 297.39); price is 1.95 sd from VWAP, state: reclaimed for 20 min
+- Delta (estimate): cumulative 53925, buy share 0.533
+- Yesterday's value 294.0 to 296.5, POC 295.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 295.25, value 294.0 to 304.5
+- TPO: POC 294.75, value 293.5 to 297.0; Initial Balance 294.35 to 298.65, extension both; single prints -; excess high, poor low
 
-## TATACAP · close 334.3
-- Volume profile (derived): POC 331.75, value 331.5 to 335.0; high-volume -, low-volume -
-- VWAP 332.72 (bands 331.29 to 334.16); price is 1.1 sd from VWAP, state: above for 90 min
-- Delta (estimate): cumulative 441420, buy share 0.742
-- Yesterday's value 336.5 to 340.0, POC 337.75. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 340.25, value 339.0 to 344.5
-- TPO: POC 333.25, value 331.0 to 334.5; Initial Balance 332.1 to 337.35, extension down; single prints -; excess high, poor low
+## TATACAP · close 338.0
+- Volume profile (derived): POC 338.25, value 336.0 to 338.5; high-volume -, low-volume -
+- VWAP 337.08 (bands 336.16 to 338.0); price is 1.0 sd from VWAP, state: above for 127 min
+- Delta (estimate): cumulative -46288, buy share 0.452
+- Yesterday's value 331.5 to 335.0, POC 331.75. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 342.25, value 336.0 to 343.5
+- TPO: POC 336.25, value 335.0 to 338.5; Initial Balance 332.05 to 338.95, extension none; single prints -; poor high, excess low
 
-## TATACHEM · close 694.0
-- Volume profile (derived): POC 696.5, value 692 to 705; high-volume [704.5], low-volume [698.5]
-- VWAP 700.88 (bands 695.12 to 706.63); price is -1.2 sd from VWAP, state: below for 292 min
-- Delta (estimate): cumulative 49983, buy share 0.515; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 693 to 714, POC 703.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 712.5, value 694 to 723
-- TPO: POC 695.5, value 693 to 704; Initial Balance 691.0 to 714.7, extension none; single prints -; excess high, poor low
+## TATACHEM · close 697.7
+- Volume profile (derived): POC 704.5, value 700 to 713; high-volume [712.5], low-volume [700.5]
+- VWAP 708.18 (bands 701.94 to 714.41); price is -1.68 sd from VWAP, state: below for 327 min
+- Delta (estimate): cumulative -94913, buy share 0.481; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 692 to 705, POC 696.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 703.5, value 689 to 716
+- TPO: POC 703.5, value 701 to 712; Initial Balance 700.2 to 724.25, extension down; single prints -; excess high, excess low
 
-## TATACOMM · close 1759.0
-- Volume profile (derived): POC 1751.0, value 1738 to 1756; high-volume [1743.0], low-volume -
-- VWAP 1750.02 (bands 1743.29 to 1756.75); price is 1.33 sd from VWAP, state: above for 82 min
-- Delta (estimate): cumulative -6617, buy share 0.467; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 1748 to 1762, POC 1761.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1761.0, value 1728 to 1770
-- TPO: POC 1743.0, value 1738 to 1756; Initial Balance 1739.3 to 1755.9, extension both; single prints -; poor high, poor low
+## TATACOMM · close 1750.0
+- Volume profile (derived): POC 1757.0, value 1752 to 1762; high-volume -, low-volume -
+- VWAP 1754.77 (bands 1751.05 to 1758.5); price is -1.28 sd from VWAP, state: lost for 4 min
+- Delta (estimate): cumulative -15856, buy share 0.391
+- Yesterday's value 1738 to 1756, POC 1751.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1761.0, value 1740 to 1774
+- TPO: POC 1757.0, value 1752 to 1762; Initial Balance 1744.1 to 1764.0, extension none; single prints -; poor high, poor low
 
-## TATACONSUM · close 1138.0
-- Volume profile (derived): POC 1121.0, value 1116 to 1130; high-volume [1129.0], low-volume [1125.0]
-- VWAP 1124.89 (bands 1119.16 to 1130.63); price is 2.28 sd from VWAP, state: above for 187 min
-- Delta (estimate): cumulative 60751, buy share 0.55
-- Yesterday's value 1118 to 1128, POC 1119.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 1129.0, value 1116 to 1130
-- TPO: POC 1121.0, value 1114 to 1126; Initial Balance 1114.5 to 1124.3, extension both; single prints -; excess high, poor low
+## TATACONSUM · close 1152.0
+- Volume profile (derived): POC 1151.0, value 1150 to 1160; high-volume -, low-volume -
+- VWAP 1154.16 (bands 1149.26 to 1159.05); price is -0.44 sd from VWAP, state: below for 59 min
+- Delta (estimate): cumulative -101403, buy share 0.458
+- Yesterday's value 1116 to 1130, POC 1121.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1123.0, value 1108 to 1132
+- TPO: POC 1153.0, value 1148 to 1162; Initial Balance 1136.0 to 1156.9, extension up; single prints -; poor high, excess low
 
-## TATAELXSI · close 4071.6
-- Volume profile (derived): POC 4122.5, value 4050 to 4135; high-volume [4042.5, 4062.5, 4082.5], low-volume -
-- VWAP 4079.04 (bands 4028.79 to 4129.3); price is -0.15 sd from VWAP, state: below for 79 min
-- Delta (estimate): cumulative 148003, buy share 0.522
-- Yesterday's value 3795 to 3870, POC 3857.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 4122.5, value 4010 to 4155
-- TPO: POC 4112.5, value 4030 to 4145; Initial Balance 3812.0 to 4148.9, extension up; single prints -; excess high, excess low
+## TATAELXSI · close 3928.0
+- Volume profile (derived): POC 3927.5, value 3895 to 3950; high-volume [3897.5, 3957.5], low-volume -
+- VWAP 3928.91 (bands 3906.82 to 3951.01); price is -0.04 sd from VWAP, state: lost for 8 min
+- Delta (estimate): cumulative -52444, buy share 0.477
+- Yesterday's value 4050 to 4135, POC 4122.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 4122.5, value 3930 to 4155
+- TPO: POC 3937.5, value 3895 to 3970; Initial Balance 3888.0 to 4070.0, extension none; single prints -; excess high, poor low
 
-## TATAINVEST · close 628.0
-- Volume profile (derived): POC 631.5, value 627 to 634; high-volume -, low-volume -
-- VWAP 631.17 (bands 628.47 to 633.87); price is -1.17 sd from VWAP, state: below for 367 min
-- Delta (estimate): cumulative -1821, buy share 0.497; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 626 to 647, POC 640.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 644.5, value 640 to 661
-- TPO: POC 630.5, value 626 to 633; Initial Balance 630.55 to 639.1, extension down; single prints -; excess high, excess low
+## TATAINVEST · close 629.4
+- Volume profile (derived): POC 635.5, value 633 to 646; high-volume [640.5], low-volume -
+- VWAP 640.4 (bands 634.59 to 646.2); price is -1.89 sd from VWAP, state: below for 331 min
+- Delta (estimate): cumulative 57381, buy share 0.529; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 627 to 634, POC 631.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 640.5, value 628 to 649
+- TPO: POC 635.5, value 633 to 646; Initial Balance 637.15 to 653.05, extension down; single prints -; excess high, excess low
 
-## TATAPOWER · close 326.9
-- Volume profile (derived): POC 327.75, value 325.5 to 328.0; high-volume -, low-volume -
-- VWAP 326.38 (bands 325.0 to 327.75); price is 0.38 sd from VWAP, state: above for 295 min
-- Delta (estimate): cumulative 525636, buy share 0.561
-- Yesterday's value 323.0 to 325.5, POC 324.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 327.25, value 324.0 to 330.5
-- TPO: POC 327.25, value 325.0 to 328.5; Initial Balance 322.8 to 325.75, extension up; single prints -; poor high, poor low
+## TATAPOWER · close 327.5
+- Volume profile (derived): POC 327.25, value 326.0 to 328.5; high-volume -, low-volume -
+- VWAP 326.86 (bands 326.25 to 327.47); price is 1.05 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 278903, buy share 0.528
+- Yesterday's value 325.5 to 328.0, POC 327.75. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 327.25, value 324.0 to 328.5
+- TPO: POC 326.75, value 325.5 to 328.0; Initial Balance 324.85 to 328.75, extension none; single prints -; poor high, poor low
 
-## TATASTEEL · close 162.09
-- Volume profile (derived): POC 162.12, value 161.5 to 162.25; high-volume -, low-volume -
-- VWAP 162.0 (bands 161.72 to 162.29); price is 0.3 sd from VWAP, state: reclaimed for 7 min
-- Delta (estimate): cumulative 2331809, buy share 0.568
-- Yesterday's value 159.5 to 161.25, POC 160.12. Open was above value: acceptance above yesterday's value
+## TATASTEEL · close 165.35
+- Volume profile (derived): POC 165.62, value 164.5 to 166.25; high-volume [164.62], low-volume [164.88]
+- VWAP 165.07 (bands 164.19 to 165.95); price is 0.32 sd from VWAP, state: above for 353 min
+- Delta (estimate): cumulative 3331157, buy share 0.549
+- Yesterday's value 161.5 to 162.25, POC 162.12. Open was inside value: breakout above yesterday's value
 - 5-day composite: POC 161.38, value 159.75 to 162.5
-- TPO: POC 161.88, value 161.25 to 162.5; Initial Balance 160.7 to 162.24, extension up; single prints -; poor high, excess low
+- TPO: POC 165.62, value 164.0 to 166.25; Initial Balance 162.01 to 164.72, extension up; single prints -; poor high, excess low
 
-## TATATECH · close 704.0
-- Volume profile (derived): POC 710.5, value 706 to 719; high-volume [715.5], low-volume -
-- VWAP 713.37 (bands 707.74 to 719.0); price is -1.66 sd from VWAP, state: below for 367 min
-- Delta (estimate): cumulative 22622, buy share 0.507; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 704 to 711, POC 708.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 710.5, value 704 to 717
-- TPO: POC 710.5, value 704 to 715; Initial Balance 710.15 to 729.6, extension down; single prints -; excess high, poor low
+## TATATECH · close 707.7
+- Volume profile (derived): POC 707.5, value 707 to 712; high-volume -, low-volume -
+- VWAP 709.16 (bands 706.83 to 711.49); price is -0.63 sd from VWAP, state: lost for 28 min
+- Delta (estimate): cumulative -30338, buy share 0.469
+- Yesterday's value 706 to 719, POC 710.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 708.5, value 704 to 717
+- TPO: POC 708.5, value 706 to 711; Initial Balance 707.7 to 716.9, extension down; single prints -; excess high, poor low
 
-## TBOTEK · close 1520.0
-- Volume profile (derived): POC 1519.0, value 1514 to 1524; high-volume -, low-volume -
-- VWAP 1518.01 (bands 1515.08 to 1520.94); price is 0.68 sd from VWAP, state: reclaimed for 3 min
-- Delta (estimate): cumulative 2027, buy share 0.545
-- Yesterday's value 1498 to 1508, POC 1503.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1503.0, value 1498 to 1568
-- TPO: POC 1517.0, value 1512 to 1526; Initial Balance 1498.3 to 1527.8, extension none; single prints -; poor high, excess low
+## TBOTEK · close 1510.0
+- Volume profile (derived): POC 1511.0, value 1502 to 1516; high-volume [1491.0], low-volume -
+- VWAP 1506.35 (bands 1499.95 to 1512.76); price is 0.57 sd from VWAP, state: above for 279 min
+- Delta (estimate): cumulative -2631, buy share 0.475
+- Yesterday's value 1514 to 1524, POC 1519.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1503.0, value 1494 to 1528
+- TPO: POC 1511.0, value 1486 to 1520; Initial Balance 1493.1 to 1568.0, extension down; single prints -; excess high, poor low
 
-## TCS · close 2658.1
-- Volume profile (derived): POC 2657.5, value 2615 to 2670; high-volume [2617.5], low-volume -
-- VWAP 2638.04 (bands 2616.92 to 2659.17); price is 0.95 sd from VWAP, state: above for 354 min
-- Delta (estimate): cumulative 829566, buy share 0.566
-- Yesterday's value 2530 to 2555, POC 2542.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 2547.5, value 2495 to 2620
-- TPO: POC 2647.5, value 2615 to 2670; Initial Balance 2555.5 to 2626.0, extension up; single prints -; poor high, excess low
+## TCS · close 2672.0
+- Volume profile (derived): POC 2677.5, value 2665 to 2700; high-volume -, low-volume -
+- VWAP 2670.34 (bands 2647.81 to 2692.87); price is 0.07 sd from VWAP, state: reclaimed for 2 min
+- Delta (estimate): cumulative 202983, buy share 0.527
+- Yesterday's value 2615 to 2670, POC 2657.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 2657.5, value 2535 to 2700
+- TPO: POC 2677.5, value 2645 to 2700; Initial Balance 2609.0 to 2658.3, extension up; single prints -; poor high, excess low
 
-## TDPOWERSYS · close 683.3
-- Volume profile (derived): POC 682.5, value 680 to 689; high-volume -, low-volume -
-- VWAP 683.68 (bands 679.4 to 687.95); price is -0.09 sd from VWAP, state: lost for 29 min
-- Delta (estimate): cumulative 170117, buy share 0.534
-- Yesterday's value 667 to 684, POC 675.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 675.5, value 663 to 688
-- TPO: POC 684.5, value 680 to 689; Initial Balance 670.85 to 689.9, extension up; single prints -; excess high, excess low
+## TDPOWERSYS · close 690.0
+- Volume profile (derived): POC 684.5, value 682 to 697; high-volume [689.5, 695.5], low-volume -
+- VWAP 688.52 (bands 682.09 to 694.94); price is 0.23 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative -138678, buy share 0.474
+- Yesterday's value 680 to 689, POC 682.5. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 683.5, value 669 to 690
+- TPO: POC 683.5, value 679 to 694; Initial Balance 674.1 to 686.2, extension up; single prints -; excess high, poor low
 
-## TECHM · close 962.0
-- Volume profile (derived): POC 959.5, value 951 to 964; high-volume -, low-volume -
-- VWAP 953.53 (bands 945.37 to 961.68); price is 1.04 sd from VWAP, state: above for 289 min
-- Delta (estimate): cumulative 1886830, buy share 0.588
-- Yesterday's value 911 to 922, POC 915.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 918.5, value 886 to 949
-- TPO: POC 957.5, value 945 to 964; Initial Balance 917.0 to 955.55, extension up; single prints -; poor high, excess low
+## TECHM · close 958.0
+- Volume profile (derived): POC 956.5, value 940 to 959; high-volume [940.5], low-volume [944.5]
+- VWAP 947.92 (bands 938.61 to 957.23); price is 1.08 sd from VWAP, state: above for 360 min
+- Delta (estimate): cumulative 670141, buy share 0.53
+- Yesterday's value 951 to 964, POC 959.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 956.5, value 918 to 965
+- TPO: POC 955.5, value 945 to 960; Initial Balance 923.8 to 954.0, extension up; single prints -; poor high, excess low
 
-## TECHNOE · close 965.0
-- Volume profile (derived): POC 964.5, value 960 to 969; high-volume [970.5], low-volume -
-- VWAP 965.19 (bands 962.03 to 968.35); price is -0.06 sd from VWAP, state: below for 264 min
-- Delta (estimate): cumulative -5728, buy share 0.477
-- Yesterday's value 964 to 977, POC 970.5. Open was inside value: balance: opened and stayed in yesterday's value
+## TECHNOE · close 951.55
+- Volume profile (derived): POC 964.5, value 952 to 973; high-volume [950.5], low-volume [957.5]
+- VWAP 959.81 (bands 952.96 to 966.65); price is -1.21 sd from VWAP, state: below for 88 min
+- Delta (estimate): cumulative 9509, buy share 0.542; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 960 to 969, POC 964.5. Open was inside value: breakdown below yesterday's value
 - 5-day composite: POC 978.5, value 958 to 995
-- TPO: POC 962.5, value 960 to 969; Initial Balance 966.0 to 978.3, extension down; single prints -; excess high, poor low
+- TPO: POC 964.5, value 958 to 969; Initial Balance 960.55 to 975.15, extension down; single prints [[954, 958]]; excess high, poor low
 
-## TEGA · close 1569.8
-- Volume profile (derived): POC 1569.0, value 1560 to 1574; high-volume [1563.0], low-volume -
-- VWAP 1568.29 (bands 1560.05 to 1576.52); price is 0.18 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 1999, buy share 0.515
-- Yesterday's value 1586 to 1600, POC 1591.0. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 1629.0, value 1592 to 1634
-- TPO: POC 1569.0, value 1556 to 1574; Initial Balance 1565.0 to 1596.7, extension down; single prints [[1576, 1582]]; excess high, poor low
+## TEGA · close 1568.0
+- Volume profile (derived): POC 1577.0, value 1568 to 1586; high-volume -, low-volume -
+- VWAP 1578.78 (bands 1572.17 to 1585.38); price is -1.63 sd from VWAP, state: lost for 26 min
+- Delta (estimate): cumulative 9716, buy share 0.568
+- Yesterday's value 1560 to 1574, POC 1569.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1591.0, value 1582 to 1632
+- TPO: POC 1575.0, value 1570 to 1584; Initial Balance 1570.0 to 1595.0, extension down; single prints -; poor high, excess low
 
-## TEJASNET · close 412.45
-- Volume profile (derived): POC 411.25, value 408.0 to 420.5; high-volume [414.75, 419.75, 424.75], low-volume [415.75, 416.25, 416.75]
-- VWAP 416.06 (bands 410.57 to 421.55); price is -0.66 sd from VWAP, state: below for 337 min
-- Delta (estimate): cumulative -106315, buy share 0.46
-- Yesterday's value 425.0 to 430.5, POC 427.25. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 461.75, value 443.5 to 469.0
-- TPO: POC 418.75, value 413.5 to 431.0; Initial Balance 422.7 to 430.7, extension down; single prints [[415.5, 417.0]]; excess high, excess low
+## TEJASNET · close 410.0
+- Volume profile (derived): POC 409.75, value 408.5 to 416.0; high-volume [415.25], low-volume [413.75]
+- VWAP 412.61 (bands 409.95 to 415.27); price is -0.98 sd from VWAP, state: below for 105 min
+- Delta (estimate): cumulative -12843, buy share 0.493; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 408.0 to 420.5, POC 411.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 439.25, value 426.0 to 450.5
+- TPO: POC 412.25, value 410.0 to 416.5; Initial Balance 412.0 to 418.25, extension down; single prints -; excess high, poor low
 
-## TENNIND · close 450.0
-- Volume profile (derived): POC 449.75, value 448.5 to 451.0; high-volume [453.25], low-volume -
-- VWAP 451.17 (bands 448.48 to 453.87); price is -0.44 sd from VWAP, state: lost for 1 min
-- Delta (estimate): cumulative 1390563, buy share 0.735
-- Yesterday's value 446.5 to 453.0, POC 451.75. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 450.25, value 444.0 to 455.5
-- TPO: POC 453.75, value 449.5 to 459.0; Initial Balance 453.15 to 464.25, extension down; single prints -; excess high, poor low
+## TENNIND · close 469.0
+- Volume profile (derived): POC 464.25, value 462.0 to 466.5; high-volume -, low-volume -
+- VWAP 465.06 (bands 462.93 to 467.18); price is 1.85 sd from VWAP, state: reclaimed for 30 min
+- Delta (estimate): cumulative -21131, buy share 0.495; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 448.5 to 451.0, POC 449.75. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 450.25, value 442.0 to 454.5
+- TPO: POC 463.75, value 461.5 to 468.0; Initial Balance 451.5 to 468.0, extension up; single prints -; poor high, excess low
 
-## THANGAMAYL · close 3660.0
-- Volume profile (derived): POC 3652.5, value 3650 to 3705; high-volume [3697.5], low-volume [3672.5]
-- VWAP 3682.8 (bands 3650.78 to 3714.82); price is -0.71 sd from VWAP, state: below for 290 min
-- Delta (estimate): cumulative 759, buy share 0.504
-- Yesterday's value 3690 to 3715, POC 3702.5. Open was above value: rejection: opened above value, closed back inside or below
+## THANGAMAYL · close 3776.0
+- Volume profile (derived): POC 3662.5, value 3650 to 3805; high-volume [3717.5, 3737.5, 3792.5, 3837.5], low-volume [3687.5]
+- VWAP 3749.02 (bands 3685.42 to 3812.63); price is 0.42 sd from VWAP, state: above for 252 min
+- Delta (estimate): cumulative 1436, buy share 0.507
+- Yesterday's value 3650 to 3705, POC 3652.5. Open was below value: rejection: opened below value, closed back inside or above
 - 5-day composite: POC 3652.5, value 3650 to 3775
-- TPO: POC 3692.5, value 3660 to 3755; Initial Balance 3670.0 to 3763.6, extension down; single prints -; poor high, poor low
+- TPO: POC 3667.5, value 3645 to 3800; Initial Balance 3636.1 to 3683.9, extension up; single prints [[3685, 3710]]; excess high, excess low
 
-## THERMAX · close 2750.0
-- Volume profile (derived): POC 2732.5, value 2720 to 2745; high-volume -, low-volume -
-- VWAP 2735.42 (bands 2725.46 to 2745.37); price is 1.46 sd from VWAP, state: above for 37 min
-- Delta (estimate): cumulative 5343, buy share 0.517
-- Yesterday's value 2745 to 2780, POC 2757.5. Open was inside value: balance: opened and stayed in yesterday's value
+## THERMAX · close 2769.0
+- Volume profile (derived): POC 2767.5, value 2755 to 2800; high-volume [2782.5], low-volume -
+- VWAP 2782.62 (bands 2766.14 to 2799.11); price is -0.83 sd from VWAP, state: below for 288 min
+- Delta (estimate): cumulative 5103, buy share 0.512
+- Yesterday's value 2720 to 2745, POC 2732.5. Open was above value: acceptance above yesterday's value
 - 5-day composite: POC 2867.5, value 2815 to 2940
-- TPO: POC 2727.5, value 2715 to 2740; Initial Balance 2721.0 to 2764.0, extension down; single prints -; poor high, poor low
+- TPO: POC 2777.5, value 2755 to 2790; Initial Balance 2759.5 to 2824.0, extension down; single prints -; excess high, poor low
 
-## TIINDIA · close 2238.4
-- Volume profile (derived): POC 2227.5, value 2215 to 2230; high-volume -, low-volume -
-- VWAP 2226.09 (bands 2220.0 to 2232.18); price is 2.02 sd from VWAP, state: above for 112 min
-- Delta (estimate): cumulative -196, buy share 0.5
-- Yesterday's value 2235 to 2260, POC 2247.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2247.5, value 2215 to 2270
-- TPO: POC 2227.5, value 2215 to 2240; Initial Balance 2218.5 to 2253.4, extension down; single prints -; poor high, poor low
+## TIINDIA · close 2262.9
+- Volume profile (derived): POC 2262.5, value 2250 to 2265; high-volume -, low-volume -
+- VWAP 2257.53 (bands 2252.27 to 2262.79); price is 1.02 sd from VWAP, state: above for 96 min
+- Delta (estimate): cumulative -13869, buy share 0.457
+- Yesterday's value 2215 to 2230, POC 2227.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 2247.5, value 2225 to 2260
+- TPO: POC 2252.5, value 2240 to 2265; Initial Balance 2235.9 to 2259.2, extension up; single prints -; poor high, poor low
 
-## TIMKEN · close 2980.2
-- Volume profile (derived): POC 2962.5, value 2960 to 2985; high-volume -, low-volume -
-- VWAP 2971.31 (bands 2963.34 to 2979.28); price is 1.12 sd from VWAP, state: above for 44 min
-- Delta (estimate): cumulative -3995, buy share 0.419
-- Yesterday's value 2990 to 3015, POC 2992.5. Open was below value: acceptance below yesterday's value
+## TIMKEN · close 2977.0
+- Volume profile (derived): POC 2987.5, value 2975 to 3000; high-volume -, low-volume -
+- VWAP 2983.81 (bands 2975.77 to 2991.84); price is -0.85 sd from VWAP, state: below for 73 min
+- Delta (estimate): cumulative 2858, buy share 0.589; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 2960 to 2985, POC 2962.5. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 2992.5, value 2980 to 3015
-- TPO: POC 2967.5, value 2955 to 2980; Initial Balance 2936.6 to 2983.9, extension up; single prints -; poor high, excess low
+- TPO: POC 2982.5, value 2970 to 2995; Initial Balance 2976.0 to 2993.7, extension both; single prints -; poor high, poor low
 
-## TITAGARH · close 732.0
-- Volume profile (derived): POC 730.5, value 728 to 735; high-volume [734.5], low-volume -
-- VWAP 732.6 (bands 729.61 to 735.59); price is -0.2 sd from VWAP, state: below for 330 min
-- Delta (estimate): cumulative -106247, buy share 0.376
-- Yesterday's value 739 to 748, POC 739.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 768.5, value 752 to 777
-- TPO: POC 731.5, value 729 to 736; Initial Balance 731.0 to 743.65, extension down; single prints -; excess high, poor low
+## TITAGARH · close 723.25
+- Volume profile (derived): POC 733.5, value 723 to 736; high-volume [725.5, 728.5], low-volume [727.5]
+- VWAP 731.54 (bands 725.39 to 737.7); price is -1.35 sd from VWAP, state: below for 365 min
+- Delta (estimate): cumulative -32505, buy share 0.459
+- Yesterday's value 728 to 735, POC 730.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 730.5, value 728 to 767
+- TPO: POC 733.5, value 725 to 738; Initial Balance 731.35 to 745.9, extension down; single prints -; excess high, poor low
 
-## TITAN · close 4645.5
-- Volume profile (derived): POC 4622.5, value 4610 to 4645; high-volume [4642.5], low-volume -
-- VWAP 4633.42 (bands 4615.2 to 4651.64); price is 0.66 sd from VWAP, state: above for 45 min
-- Delta (estimate): cumulative 56556, buy share 0.536
-- Yesterday's value 4565 to 4590, POC 4577.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 4607.5, value 4565 to 4650
-- TPO: POC 4622.5, value 4600 to 4655; Initial Balance 4555.3 to 4684.0, extension none; single prints -; poor high, excess low
+## TITAN · close 4818.0
+- Volume profile (derived): POC 4827.5, value 4785 to 4840; high-volume [4757.5], low-volume -
+- VWAP 4798.89 (bands 4763.04 to 4834.74); price is 0.53 sd from VWAP, state: above for 364 min
+- Delta (estimate): cumulative 9344, buy share 0.502
+- Yesterday's value 4610 to 4645, POC 4622.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 4607.5, value 4535 to 4760
+- TPO: POC 4822.5, value 4760 to 4845; Initial Balance 4661.2 to 4790.0, extension up; single prints -; poor high, excess low
 
-## TMCV · close 424.5
-- Volume profile (derived): POC 422.25, value 421.0 to 425.5; high-volume [424.75], low-volume -
-- VWAP 423.71 (bands 421.33 to 426.09); price is 0.33 sd from VWAP, state: above for 42 min
-- Delta (estimate): cumulative -30274, buy share 0.498
-- Yesterday's value 413.0 to 429.5, POC 419.25. Open was above value: rejection: opened above value, closed back inside or below
-- 5-day composite: POC 420.25, value 418.0 to 435.5
-- TPO: POC 422.75, value 420.5 to 428.0; Initial Balance 424.2 to 433.55, extension down; single prints -; excess high, poor low
+## TMCV · close 420.0
+- Volume profile (derived): POC 419.25, value 418.5 to 425.5; high-volume [425.25, 427.25], low-volume [422.75]
+- VWAP 422.51 (bands 419.03 to 425.99); price is -0.72 sd from VWAP, state: below for 314 min
+- Delta (estimate): cumulative -408807, buy share 0.468
+- Yesterday's value 421.0 to 425.5, POC 422.25. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 420.25, value 418.0 to 427.5
+- TPO: POC 419.75, value 418.5 to 427.0; Initial Balance 424.4 to 431.8, extension down; single prints [[421.5, 423.5]]; excess high, poor low
 
-## TMPV · close 259.35
-- Volume profile (derived): POC 258.75, value 257.5 to 260.0; high-volume -, low-volume -
-- VWAP 259.02 (bands 258.25 to 259.79); price is 0.43 sd from VWAP, state: above for 42 min
-- Delta (estimate): cumulative 136217, buy share 0.513
-- Yesterday's value 256.0 to 258.5, POC 257.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 272.25, value 259.0 to 274.0
-- TPO: POC 258.75, value 257.5 to 260.0; Initial Balance 257.4 to 259.6, extension both; single prints -; poor high, poor low
+## TMPV · close 261.45
+- Volume profile (derived): POC 262.25, value 261.0 to 263.5; high-volume -, low-volume -
+- VWAP 262.37 (bands 261.33 to 263.41); price is -0.89 sd from VWAP, state: below for 133 min
+- Delta (estimate): cumulative 563823, buy share 0.547
+- Yesterday's value 257.5 to 260.0, POC 258.75. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 259.75, value 256.5 to 264.0
+- TPO: POC 262.25, value 261.0 to 263.5; Initial Balance 259.9 to 263.75, extension up; single prints -; excess high, excess low
 
-## TORNTPHARM · close 4970.0
-- Volume profile (derived): POC 4967.5, value 4945 to 4980; high-volume [4952.5], low-volume [4947.5]
-- VWAP 4973.07 (bands 4954.2 to 4991.93); price is -0.16 sd from VWAP, state: lost for 8 min
-- Delta (estimate): cumulative -9739, buy share 0.46
-- Yesterday's value 5000 to 5035, POC 5022.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 5062.5, value 5000 to 5075
-- TPO: POC 4972.5, value 4950 to 5005; Initial Balance 4987.0 to 5038.0, extension down; single prints -; excess high, excess low
+## TORNTPHARM · close 4940.5
+- Volume profile (derived): POC 5002.5, value 4950 to 5015; high-volume [4947.5], low-volume -
+- VWAP 4976.23 (bands 4953.48 to 4998.97); price is -1.57 sd from VWAP, state: below for 159 min
+- Delta (estimate): cumulative -41939, buy share 0.445
+- Yesterday's value 4945 to 4980, POC 4967.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 5002.5, value 4990 to 5085
+- TPO: POC 4962.5, value 4950 to 5005; Initial Balance 4930.5 to 4995.5, extension up; single prints -; poor high, poor low
 
-## TORNTPOWER · close 1169.6
-- Volume profile (derived): POC 1169.0, value 1164 to 1174; high-volume -, low-volume -
-- VWAP 1168.57 (bands 1166.24 to 1170.9); price is 0.44 sd from VWAP, state: above for 68 min
-- Delta (estimate): cumulative 14694, buy share 0.571
-- Yesterday's value 1164 to 1168, POC 1167.0. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 1173.0, value 1168 to 1182
-- TPO: POC 1167.0, value 1162 to 1172; Initial Balance 1160.8 to 1170.0, extension up; single prints -; poor high, poor low
+## TORNTPOWER · close 1200.0
+- Volume profile (derived): POC 1197.0, value 1188 to 1206; high-volume -, low-volume -
+- VWAP 1191.67 (bands 1182.16 to 1201.19); price is 0.88 sd from VWAP, state: reclaimed for 30 min
+- Delta (estimate): cumulative 52144, buy share 0.597
+- Yesterday's value 1164 to 1174, POC 1169.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1173.0, value 1164 to 1186
+- TPO: POC 1175.0, value 1170 to 1200; Initial Balance 1169.0 to 1183.0, extension up; single prints [[1184, 1188]]; poor high, poor low
 
-## TRENT · close 3305.0
-- Volume profile (derived): POC 3327.5, value 3305 to 3340; high-volume [3307.5], low-volume -
-- VWAP 3325.37 (bands 3308.86 to 3341.87); price is -1.23 sd from VWAP, state: below for 330 min
-- Delta (estimate): cumulative 60946, buy share 0.555; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 3315 to 3380, POC 3337.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 3322.5, value 3300 to 3435
-- TPO: POC 3327.5, value 3305 to 3350; Initial Balance 3324.1 to 3373.3, extension down; single prints -; poor high, poor low
+## TRENT · close 3285.0
+- Volume profile (derived): POC 3277.5, value 3275 to 3320; high-volume [3312.5], low-volume -
+- VWAP 3296.76 (bands 3280.41 to 3313.1); price is -0.72 sd from VWAP, state: below for 220 min
+- Delta (estimate): cumulative -28870, buy share 0.478
+- Yesterday's value 3305 to 3340, POC 3327.5. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 3437.5, value 3325 to 3460
+- TPO: POC 3302.5, value 3270 to 3315; Initial Balance 3291.4 to 3340.6, extension down; single prints -; excess high, poor low
 
-## TRIDENT · close 24.01
-- Volume profile (derived): POC 24.18, value 24.05 to 24.5; high-volume -, low-volume -
-- VWAP 24.32 (bands 24.16 to 24.49); price is -1.9 sd from VWAP, state: below for 341 min
-- Delta (estimate): cumulative -32593, buy share 0.497
-- Yesterday's value 24.0 to 24.15, POC 24.03. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 24.18, value 23.95 to 24.3
-- TPO: POC 24.18, value 24.05 to 24.4; Initial Balance 23.91 to 24.79, extension none; single prints -; excess high, excess low
+## TRIDENT · close 24.46
+- Volume profile (derived): POC 24.43, value 24.3 to 24.55; high-volume -, low-volume -
+- VWAP 24.39 (bands 24.31 to 24.48); price is 0.77 sd from VWAP, state: reclaimed for 28 min
+- Delta (estimate): cumulative 925616, buy share 0.574
+- Yesterday's value 24.05 to 24.5, POC 24.18. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 24.18, value 23.95 to 24.4
+- TPO: POC 24.38, value 24.25 to 24.5; Initial Balance 24.09 to 24.51, extension up; single prints -; poor high, poor low
 
-## TRITURBINE · close 459.95
-- Volume profile (derived): POC 460.25, value 459.0 to 463.5; high-volume [464.75], low-volume -
-- VWAP 461.77 (bands 458.94 to 464.59); price is -0.64 sd from VWAP, state: below for 372 min
-- Delta (estimate): cumulative 2911, buy share 0.502; divergence bullish: price at the low, estimated selling is not
-- Yesterday's value 479.5 to 492.0, POC 483.75. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 477.75, value 471.5 to 494.0
-- TPO: POC 460.25, value 458.0 to 466.5; Initial Balance 463.65 to 476.3, extension down; single prints [[461.5, 463.0]]; excess high, excess low
+## TRITURBINE · close 454.3
+- Volume profile (derived): POC 454.25, value 453.0 to 455.5; high-volume [459.75], low-volume -
+- VWAP 455.52 (bands 453.2 to 457.85); price is -0.53 sd from VWAP, state: below for 359 min
+- Delta (estimate): cumulative -121978, buy share 0.381
+- Yesterday's value 459.0 to 463.5, POC 460.25. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 477.75, value 471.5 to 493.0
+- TPO: POC 454.75, value 452.5 to 458.0; Initial Balance 459.05 to 463.8, extension down; single prints [[456.0, 459.0]]; excess high, poor low
 
-## TTML · close 32.5
-- Volume profile (derived): POC 32.58, value 32.45 to 33.1; high-volume [32.77, 33.02], low-volume -
-- VWAP 32.75 (bands 32.51 to 32.98); price is -1.05 sd from VWAP, state: lost for 15 min
-- Delta (estimate): cumulative 24274, buy share 0.502
-- Yesterday's value 32.05 to 32.8, POC 32.38. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 32.77, value 32.15 to 33.0
-- TPO: POC 32.62, value 32.5 to 32.95; Initial Balance 32.06 to 33.3, extension none; single prints -; poor high, excess low
+## TTML · close 32.25
+- Volume profile (derived): POC 32.27, value 32.15 to 32.6; high-volume [32.52], low-volume [32.43]
+- VWAP 32.38 (bands 32.23 to 32.54); price is -0.85 sd from VWAP, state: below for 361 min
+- Delta (estimate): cumulative 7570, buy share 0.501
+- Yesterday's value 32.45 to 33.1, POC 32.58. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 32.27, value 32.05 to 32.7
+- TPO: POC 32.27, value 32.15 to 32.5; Initial Balance 32.45 to 32.73, extension down; single prints -; excess high, poor low
 
-## TVSMOTOR · close 4332.6
-- Volume profile (derived): POC 4352.5, value 4320 to 4375; high-volume -, low-volume [4327.5]
-- VWAP 4346.61 (bands 4325.64 to 4367.59); price is -0.67 sd from VWAP, state: below for 277 min
-- Delta (estimate): cumulative -115346, buy share 0.402
-- Yesterday's value 4355 to 4390, POC 4367.5. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 4382.5, value 4350 to 4435
-- TPO: POC 4352.5, value 4330 to 4385; Initial Balance 4344.0 to 4404.4, extension down; single prints -; excess high, poor low
+## TVSMOTOR · close 4355.0
+- Volume profile (derived): POC 4362.5, value 4350 to 4395; high-volume [4382.5], low-volume -
+- VWAP 4379.9 (bands 4358.24 to 4401.57); price is -1.15 sd from VWAP, state: below for 275 min
+- Delta (estimate): cumulative -58793, buy share 0.454
+- Yesterday's value 4320 to 4375, POC 4352.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 4382.5, value 4360 to 4435
+- TPO: POC 4382.5, value 4360 to 4405; Initial Balance 4345.0 to 4435.9, extension none; single prints -; excess high, poor low
 
-## UBL · close 1275.0
-- Volume profile (derived): POC 1285.0, value 1276 to 1290; high-volume [1277.0], low-volume -
-- VWAP 1281.6 (bands 1275.82 to 1287.39); price is -1.14 sd from VWAP, state: below for 33 min
-- Delta (estimate): cumulative -21116, buy share 0.426
-- Yesterday's value 1268 to 1274, POC 1273.0. Open was above value: acceptance above yesterday's value
+## UBL · close 1278.0
+- Volume profile (derived): POC 1279.0, value 1274 to 1284; high-volume -, low-volume -
+- VWAP 1278.14 (bands 1273.89 to 1282.38); price is -0.03 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -41316, buy share 0.344
+- Yesterday's value 1276 to 1290, POC 1285.0. Open was below value: rejection: opened below value, closed back inside or above
 - 5-day composite: POC 1273.0, value 1268 to 1286
-- TPO: POC 1285.0, value 1272 to 1290; Initial Balance 1262.0 to 1277.7, extension up; single prints -; excess high, excess low
+- TPO: POC 1279.0, value 1274 to 1288; Initial Balance 1268.1 to 1284.5, extension both; single prints -; poor high, poor low
 
-## UCOBANK · close 23.99
-- Volume profile (derived): POC 24.18, value 24.05 to 24.2; high-volume -, low-volume -
-- VWAP 24.13 (bands 24.05 to 24.2); price is -1.86 sd from VWAP, state: below for 349 min
-- Delta (estimate): cumulative -115905, buy share 0.483
-- Yesterday's value 24.15 to 24.4, POC 24.38. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 24.18, value 24.05 to 24.7
-- TPO: POC 24.12, value 24.1 to 24.25; Initial Balance 24.12 to 24.31, extension down; single prints -; excess high, excess low
+## UCOBANK · close 23.92
+- Volume profile (derived): POC 23.93, value 23.9 to 24.45; high-volume [24.08, 24.38], low-volume [24.28]
+- VWAP 24.17 (bands 23.95 to 24.39); price is -1.14 sd from VWAP, state: below for 349 min
+- Delta (estimate): cumulative 2542, buy share 0.5; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 24.05 to 24.2, POC 24.18. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 24.38, value 23.95 to 24.5
+- TPO: POC 23.93, value 23.9 to 24.35; Initial Balance 24.02 to 24.66, extension down; single prints -; excess high, poor low
 
-## ULTRACEMCO · close 12007.0
-- Volume profile (derived): POC 11962.5, value 11900 to 12025; high-volume -, low-volume -
-- VWAP 11954.61 (bands 11918.18 to 11991.05); price is 1.44 sd from VWAP, state: above for 45 min
-- Delta (estimate): cumulative -5802, buy share 0.472; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 11950 to 12125, POC 12062.5. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 12112.5, value 11850 to 12325
-- TPO: POC 11937.5, value 11875 to 12000; Initial Balance 11876.0 to 11998.0, extension both; single prints -; poor high, poor low
+## ULTRACEMCO · close 12258.0
+- Volume profile (derived): POC 12237.5, value 12175 to 12300; high-volume -, low-volume -
+- VWAP 12227.36 (bands 12192.82 to 12261.9); price is 0.89 sd from VWAP, state: above for 65 min
+- Delta (estimate): cumulative 4641, buy share 0.511
+- Yesterday's value 11900 to 12025, POC 11962.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 12137.5, value 12025 to 12350
+- TPO: POC 12237.5, value 12175 to 12300; Initial Balance 12090.0 to 12192.0, extension up; single prints -; poor high, excess low
 
-## UNIONBANK · close 210.98
-- Volume profile (derived): POC 211.12, value 210.0 to 211.75; high-volume [209.88], low-volume -
-- VWAP 210.6 (bands 209.79 to 211.41); price is 0.47 sd from VWAP, state: above for 190 min
-- Delta (estimate): cumulative -1929979, buy share 0.449
-- Yesterday's value 206.5 to 210.25, POC 208.12. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 211.12, value 207.0 to 212.25
-- TPO: POC 210.88, value 209.75 to 211.5; Initial Balance 209.12 to 212.99, extension down; single prints -; excess high, poor low
+## UNIONBANK · close 211.94
+- Volume profile (derived): POC 211.88, value 210.75 to 215.5; high-volume [212.88, 214.12, 217.12], low-volume [213.38]
+- VWAP 213.92 (bands 211.78 to 216.06); price is -0.92 sd from VWAP, state: below for 343 min
+- Delta (estimate): cumulative 197428, buy share 0.507
+- Yesterday's value 210.0 to 211.75, POC 211.12. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 211.12, value 207.5 to 212.25
+- TPO: POC 211.62, value 211.0 to 215.25; Initial Balance 212.5 to 218.33, extension down; single prints -; excess high, poor low
 
-## UNITDSPR · close 1477.0
-- Volume profile (derived): POC 1477.0, value 1468 to 1478; high-volume -, low-volume -
-- VWAP 1474.79 (bands 1470.91 to 1478.67); price is 0.57 sd from VWAP, state: reclaimed for 28 min
-- Delta (estimate): cumulative 44091, buy share 0.548
-- Yesterday's value 1466 to 1476, POC 1471.0. Open was below value: rejection: opened below value, closed back inside or above
-- 5-day composite: POC 1467.0, value 1454 to 1480
-- TPO: POC 1471.0, value 1466 to 1484; Initial Balance 1452.7 to 1484.2, extension none; single prints -; poor high, excess low
+## UNITDSPR · close 1477.4
+- Volume profile (derived): POC 1477.0, value 1476 to 1486; high-volume -, low-volume -
+- VWAP 1479.93 (bands 1475.61 to 1484.26); price is -0.59 sd from VWAP, state: below for 121 min
+- Delta (estimate): cumulative 35514, buy share 0.536
+- Yesterday's value 1468 to 1478, POC 1477.0. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 1477.0, value 1452 to 1482
+- TPO: POC 1479.0, value 1474 to 1484; Initial Balance 1469.7 to 1490.5, extension none; single prints -; poor high, poor low
 
-## UNOMINDA · close 1417.0
-- Volume profile (derived): POC 1415.0, value 1402 to 1420; high-volume [1403.0], low-volume -
-- VWAP 1412.93 (bands 1404.53 to 1421.32); price is 0.49 sd from VWAP, state: reclaimed for 12 min
-- Delta (estimate): cumulative 180327, buy share 0.609
-- Yesterday's value 1406 to 1424, POC 1415.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1423.0, value 1410 to 1444
-- TPO: POC 1415.0, value 1402 to 1424; Initial Balance 1391.9 to 1425.0, extension up; single prints -; excess high, excess low
+## UNOMINDA · close 1440.0
+- Volume profile (derived): POC 1435.0, value 1422 to 1444; high-volume -, low-volume [1441.0]
+- VWAP 1435.9 (bands 1427.34 to 1444.47); price is 0.48 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 106107, buy share 0.559
+- Yesterday's value 1402 to 1420, POC 1415.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1429.0, value 1412 to 1442
+- TPO: POC 1433.0, value 1424 to 1442; Initial Balance 1416.0 to 1456.5, extension none; single prints -; excess high, excess low
 
-## UPL · close 559.5
-- Volume profile (derived): POC 561.5, value 557 to 562; high-volume -, low-volume -
-- VWAP 560.39 (bands 558.93 to 561.85); price is -0.61 sd from VWAP, state: lost for 5 min
-- Delta (estimate): cumulative 6476, buy share 0.503
-- Yesterday's value 561 to 568, POC 563.5. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 565.5, value 557 to 566
-- TPO: POC 561.5, value 559 to 564; Initial Balance 556.9 to 562.3, extension up; single prints -; poor high, poor low
+## UPL · close 560.0
+- Volume profile (derived): POC 564.5, value 558 to 569; high-volume [560.5], low-volume -
+- VWAP 563.34 (bands 559.13 to 567.55); price is -0.79 sd from VWAP, state: lost for 16 min
+- Delta (estimate): cumulative 263371, buy share 0.539; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 557 to 562, POC 561.5. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 560.5, value 558 to 567
+- TPO: POC 563.5, value 559 to 568; Initial Balance 558.4 to 569.7, extension both; single prints -; excess high, excess low
 
-## URBANCO · close 189.35
-- Volume profile (derived): POC 189.38, value 188.75 to 194.5; high-volume [190.12, 193.12, 197.12], low-volume [192.12, 194.38]
-- VWAP 192.41 (bands 189.43 to 195.4); price is -1.03 sd from VWAP, state: below for 344 min
-- Delta (estimate): cumulative -795625, buy share 0.425
-- Yesterday's value 194.5 to 199.75, POC 196.62. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 196.12, value 188.5 to 200.25
-- TPO: POC 193.38, value 190.25 to 198.5; Initial Balance 194.88 to 198.39, extension down; single prints [[191.25, 192.5]]; excess high, poor low
+## URBANCO · close 188.5
+- Volume profile (derived): POC 188.62, value 188.0 to 191.25; high-volume -, low-volume -
+- VWAP 189.77 (bands 188.46 to 191.08); price is -0.97 sd from VWAP, state: below for 293 min
+- Delta (estimate): cumulative 3337, buy share 0.5
+- Yesterday's value 188.75 to 194.5, POC 189.38. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 196.12, value 189.5 to 199.75
+- TPO: POC 188.88, value 188.25 to 191.0; Initial Balance 187.08 to 192.66, extension none; single prints -; poor high, excess low
 
-## USHAMART · close 449.9
-- Volume profile (derived): POC 447.25, value 446.0 to 450.5; high-volume [449.25], low-volume -
-- VWAP 448.58 (bands 446.82 to 450.34); price is 0.75 sd from VWAP, state: reclaimed for 26 min
-- Delta (estimate): cumulative 22884, buy share 0.534
-- Yesterday's value 441.0 to 448.5, POC 442.25. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 447.25, value 443.0 to 452.5
-- TPO: POC 447.75, value 446.5 to 451.0; Initial Balance 445.5 to 451.75, extension both; single prints -; excess high, poor low
+## USHAMART · close 450.95
+- Volume profile (derived): POC 452.25, value 450.0 to 453.5; high-volume [450.75], low-volume -
+- VWAP 451.66 (bands 450.38 to 452.95); price is -0.56 sd from VWAP, state: lost for 17 min
+- Delta (estimate): cumulative 77124, buy share 0.645
+- Yesterday's value 446.0 to 450.5, POC 447.25. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 449.75, value 446.5 to 453.0
+- TPO: POC 451.25, value 449.0 to 452.5; Initial Balance 448.75 to 454.65, extension up; single prints -; poor high, poor low
 
-## UTIAMC · close 842.3
-- Volume profile (derived): POC 851.5, value 847 to 852; high-volume -, low-volume -
-- VWAP 849.1 (bands 846.07 to 852.13); price is -2.24 sd from VWAP, state: below for 89 min
-- Delta (estimate): cumulative 3439, buy share 0.526
-- Yesterday's value 842 to 849, POC 842.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 842.5, value 842 to 851
-- TPO: POC 851.5, value 843 to 852; Initial Balance 842.45 to 851.45, extension both; single prints -; excess high, poor low
+## UTIAMC · close 844.2
+- Volume profile (derived): POC 844.5, value 842 to 847; high-volume -, low-volume -
+- VWAP 844.43 (bands 843.48 to 845.37); price is -0.24 sd from VWAP, state: lost for 1 min
+- Delta (estimate): cumulative -10737, buy share 0.38
+- Yesterday's value 847 to 852, POC 851.5. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 842.5, value 842 to 847
+- TPO: POC 844.5, value 842 to 847; Initial Balance 842.05 to 855.0, extension none; single prints -; excess high, poor low
 
-## VBL · close 437.25
-- Volume profile (derived): POC 435.25, value 434.0 to 436.5; high-volume -, low-volume -
-- VWAP 435.43 (bands 434.2 to 436.66); price is 1.48 sd from VWAP, state: reclaimed for 23 min
-- Delta (estimate): cumulative 469513, buy share 0.559
-- Yesterday's value 423.0 to 430.5, POC 428.25. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 431.25, value 423.0 to 432.5
-- TPO: POC 435.25, value 433.0 to 437.5; Initial Balance 428.7 to 439.35, extension none; single prints -; poor high, excess low
+## VBL · close 442.5
+- Volume profile (derived): POC 441.75, value 440.5 to 446.0; high-volume [446.25], low-volume -
+- VWAP 443.09 (bands 441.0 to 445.17); price is -0.28 sd from VWAP, state: below for 195 min
+- Delta (estimate): cumulative 509305, buy share 0.545
+- Yesterday's value 434.0 to 436.5, POC 435.25. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 424.25, value 421.0 to 437.5
+- TPO: POC 441.75, value 440.5 to 446.0; Initial Balance 436.6 to 447.4, extension none; single prints -; poor high, excess low
 
-## VEDL · close 244.5
-- Volume profile (derived): POC 245.38, value 242.75 to 246.0; high-volume [242.12, 243.62], low-volume -
-- VWAP 243.69 (bands 242.11 to 245.27); price is 0.51 sd from VWAP, state: above for 375 min
-- Delta (estimate): cumulative 1253173, buy share 0.587
-- Yesterday's value 237.25 to 239.0, POC 237.88. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 238.12, value 236.0 to 243.25
-- TPO: POC 243.38, value 241.75 to 245.5; Initial Balance 237.81 to 242.75, extension up; single prints -; excess high, excess low
+## VEDL · close 245.34
+- Volume profile (derived): POC 245.38, value 245.25 to 246.5; high-volume -, low-volume -
+- VWAP 245.67 (bands 245.15 to 246.19); price is -0.63 sd from VWAP, state: below for 90 min
+- Delta (estimate): cumulative 647082, buy share 0.535
+- Yesterday's value 242.75 to 246.0, POC 245.38. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 245.38, value 237.75 to 246.5
+- TPO: POC 245.88, value 244.75 to 246.5; Initial Balance 243.73 to 248.0, extension none; single prints -; excess high, excess low
 
-## VIJAYA · close 1638.5
-- Volume profile (derived): POC 1621.0, value 1616 to 1638; high-volume [1637.0], low-volume -
-- VWAP 1630.53 (bands 1619.99 to 1641.06); price is 0.76 sd from VWAP, state: above for 61 min
-- Delta (estimate): cumulative -4941, buy share 0.469
-- Yesterday's value 1612 to 1634, POC 1621.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1621.0, value 1568 to 1654
-- TPO: POC 1621.0, value 1616 to 1638; Initial Balance 1612.7 to 1659.7, extension none; single prints -; excess high, excess low
+## VIJAYA · close 1642.0
+- Volume profile (derived): POC 1643.0, value 1638 to 1652; high-volume [1651.0], low-volume -
+- VWAP 1645.14 (bands 1639.18 to 1651.09); price is -0.53 sd from VWAP, state: below for 265 min
+- Delta (estimate): cumulative -13286, buy share 0.433
+- Yesterday's value 1616 to 1638, POC 1621.0. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 1621.0, value 1596 to 1658
+- TPO: POC 1643.0, value 1634 to 1652; Initial Balance 1630.1 to 1658.0, extension none; single prints -; poor high, poor low
 
-## VMM · close 88.0
-- Volume profile (derived): POC 88.05, value 88.0 to 88.7; high-volume [88.35], low-volume -
-- VWAP 88.38 (bands 88.1 to 88.67); price is -1.35 sd from VWAP, state: below for 50 min
-- Delta (estimate): cumulative 769896, buy share 0.583
-- Yesterday's value 88.1 to 89.4, POC 88.75. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 97.65, value 88.8 to 98.1
-- TPO: POC 88.45, value 88.0 to 88.7; Initial Balance 88.0 to 89.19, extension down; single prints -; excess high, poor low
+## VMM · close 87.89
+- Volume profile (derived): POC 87.85, value 87.6 to 88.3; high-volume -, low-volume -
+- VWAP 88.03 (bands 87.73 to 88.32); price is -0.45 sd from VWAP, state: below for 236 min
+- Delta (estimate): cumulative 235231, buy share 0.523
+- Yesterday's value 88.0 to 88.7, POC 88.05. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 88.05, value 87.6 to 90.5
+- TPO: POC 87.95, value 87.7 to 88.4; Initial Balance 87.92 to 88.98, extension down; single prints -; excess high, poor low
 
-## VOLTAS · close 1201.0
-- Volume profile (derived): POC 1197.0, value 1188 to 1202; high-volume -, low-volume -
-- VWAP 1195.63 (bands 1190.9 to 1200.36); price is 1.14 sd from VWAP, state: reclaimed for 19 min
-- Delta (estimate): cumulative 58952, buy share 0.55
-- Yesterday's value 1202 to 1208, POC 1203.0. Open was below value: acceptance below yesterday's value
-- 5-day composite: POC 1203.0, value 1178 to 1216
-- TPO: POC 1195.0, value 1186 to 1200; Initial Balance 1184.2 to 1200.6, extension both; single prints -; poor high, poor low
+## VOLTAS · close 1245.9
+- Volume profile (derived): POC 1243.0, value 1222 to 1252; high-volume [1213.0, 1231.0], low-volume -
+- VWAP 1232.37 (bands 1217.27 to 1247.46); price is 0.9 sd from VWAP, state: above for 360 min
+- Delta (estimate): cumulative -37132, buy share 0.485
+- Yesterday's value 1188 to 1202, POC 1197.0. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 1203.0, value 1178 to 1232
+- TPO: POC 1243.0, value 1210 to 1252; Initial Balance 1191.8 to 1214.0, extension up; single prints -; excess high, excess low
 
-## VTL · close 529.0
+## VTL · close 526.1
 - Volume profile (derived): POC 528.5, value 526 to 531; high-volume -, low-volume -
-- VWAP 530.14 (bands 527.52 to 532.76); price is -0.44 sd from VWAP, state: below for 338 min
-- Delta (estimate): cumulative 17028, buy share 0.563
-- Yesterday's value 521 to 526, POC 523.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 525.5, value 523 to 532
-- TPO: POC 528.5, value 526 to 533; Initial Balance 523.95 to 537.0, extension none; single prints -; poor high, excess low
+- VWAP 528.06 (bands 526.6 to 529.51); price is -1.35 sd from VWAP, state: lost for 8 min
+- Delta (estimate): cumulative -17976, buy share 0.454
+- Yesterday's value 526 to 531, POC 528.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 528.5, value 524 to 531
+- TPO: POC 528.5, value 526 to 531; Initial Balance 527.05 to 532.1, extension down; single prints -; poor high, poor low
 
-## WAAREEENER · close 2332.0
-- Volume profile (derived): POC 2327.5, value 2315 to 2330; high-volume -, low-volume -
-- VWAP 2325.36 (bands 2319.7 to 2331.02); price is 1.17 sd from VWAP, state: reclaimed for 16 min
-- Delta (estimate): cumulative 1382, buy share 0.503
-- Yesterday's value 2325 to 2340, POC 2327.5. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 2327.5, value 2315 to 2380
-- TPO: POC 2327.5, value 2315 to 2340; Initial Balance 2312.0 to 2341.2, extension down; single prints -; poor high, poor low
+## WAAREEENER · close 2439.9
+- Volume profile (derived): POC 2442.5, value 2390 to 2455; high-volume -, low-volume [2407.5, 2422.5]
+- VWAP 2413.93 (bands 2380.42 to 2447.43); price is 0.78 sd from VWAP, state: above for 330 min
+- Delta (estimate): cumulative 207390, buy share 0.598
+- Yesterday's value 2315 to 2330, POC 2327.5. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 2327.5, value 2315 to 2400
+- TPO: POC 2357.5, value 2335 to 2440; Initial Balance 2333.1 to 2359.5, extension up; single prints [[2380, 2390], [2405, 2425]]; excess high, excess low
 
-## WELCORP · close 2391.5
-- Volume profile (derived): POC 2392.5, value 2370 to 2405; high-volume -, low-volume -
-- VWAP 2387.19 (bands 2370.79 to 2403.59); price is 0.26 sd from VWAP, state: above for 198 min
-- Delta (estimate): cumulative 54905, buy share 0.563
-- Yesterday's value 2320 to 2345, POC 2322.5. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 2362.5, value 2330 to 2415
-- TPO: POC 2392.5, value 2370 to 2405; Initial Balance 2327.8 to 2399.0, extension up; single prints -; poor high, excess low
+## WELCORP · close 2370.0
+- Volume profile (derived): POC 2362.5, value 2350 to 2385; high-volume -, low-volume -
+- VWAP 2374.34 (bands 2360.83 to 2387.85); price is -0.32 sd from VWAP, state: below for 47 min
+- Delta (estimate): cumulative 3285, buy share 0.504
+- Yesterday's value 2370 to 2405, POC 2392.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 2392.5, value 2350 to 2415
+- TPO: POC 2372.5, value 2350 to 2385; Initial Balance 2356.0 to 2408.6, extension both; single prints -; poor high, poor low
 
-## WELSPUNLIV · close 284.75
-- Volume profile (derived): POC 285.25, value 284.0 to 289.5; high-volume [286.75], low-volume [289.25]
-- VWAP 287.78 (bands 285.57 to 289.99); price is -1.37 sd from VWAP, state: below for 345 min
-- Delta (estimate): cumulative -52593, buy share 0.486
-- Yesterday's value 283.5 to 287.0, POC 284.75. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 288.75, value 284.5 to 292.0
-- TPO: POC 286.75, value 284.5 to 289.0; Initial Balance 285.0 to 292.35, extension down; single prints -; poor high, poor low
+## WELSPUNLIV · close 287.0
+- Volume profile (derived): POC 284.75, value 283.5 to 289.0; high-volume [282.75, 287.25], low-volume -
+- VWAP 285.39 (bands 283.33 to 287.45); price is 0.78 sd from VWAP, state: above for 116 min
+- Delta (estimate): cumulative -392745, buy share 0.425; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 284.0 to 289.5, POC 285.25. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 288.75, value 285.5 to 292.0
+- TPO: POC 283.25, value 282.0 to 286.5; Initial Balance 281.15 to 288.6, extension up; single prints -; poor high, poor low
 
-## WHIRLPOOL · close 819.9
-- Volume profile (derived): POC 805.5, value 803 to 824; high-volume [820.5, 827.5], low-volume [811.5, 816.5, 817.5]
-- VWAP 818.42 (bands 810.14 to 826.69); price is 0.18 sd from VWAP, state: above for 166 min
-- Delta (estimate): cumulative 27729, buy share 0.582
-- Yesterday's value 808 to 813, POC 810.5. Open was inside value: breakout above yesterday's value
+## WHIRLPOOL · close 806.55
+- Volume profile (derived): POC 813.5, value 807 to 820; high-volume [821.5], low-volume [817.5]
+- VWAP 815.58 (bands 810.8 to 820.36); price is -1.89 sd from VWAP, state: below for 351 min
+- Delta (estimate): cumulative -17478, buy share 0.369; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 803 to 824, POC 805.5. Open was inside value: balance: opened and stayed in yesterday's value
 - 5-day composite: POC 806.5, value 804 to 817
-- TPO: POC 806.5, value 804 to 821; Initial Balance 802.4 to 813.0, extension up; single prints [[816, 818]]; excess high, excess low
+- TPO: POC 812.5, value 808 to 817; Initial Balance 814.6 to 825.0, extension down; single prints -; excess high, excess low
 
-## WIPRO · close 201.2
-- Volume profile (derived): POC 201.38, value 199.75 to 202.0; high-volume -, low-volume -
-- VWAP 200.61 (bands 199.64 to 201.59); price is 0.6 sd from VWAP, state: above for 272 min
-- Delta (estimate): cumulative 164400, buy share 0.504
-- Yesterday's value 192.0 to 193.75, POC 192.62. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 201.38, value 192.25 to 202.0
-- TPO: POC 200.88, value 199.25 to 202.0; Initial Balance 195.51 to 201.1, extension up; single prints -; poor high, excess low
+## WIPRO · close 201.03
+- Volume profile (derived): POC 201.88, value 199.25 to 203.0; high-volume [200.88], low-volume [200.38]
+- VWAP 200.7 (bands 198.92 to 202.48); price is 0.18 sd from VWAP, state: reclaimed for 23 min
+- Delta (estimate): cumulative 871972, buy share 0.538
+- Yesterday's value 199.75 to 202.0, POC 201.38. Open was below value: rejection: opened below value, closed back inside or above
+- 5-day composite: POC 201.38, value 192.75 to 203.25
+- TPO: POC 201.88, value 199.75 to 203.0; Initial Balance 196.77 to 200.39, extension up; single prints -; poor high, excess low
 
-## WOCKPHARMA · close 2491.9
-- Volume profile (derived): POC 2507.5, value 2475 to 2580; high-volume [2487.5, 2527.5, 2567.5], low-volume [2547.5]
-- VWAP 2504.05 (bands 2458.19 to 2549.92); price is -0.26 sd from VWAP, state: lost for 10 min
-- Delta (estimate): cumulative 657239, buy share 0.565
-- Yesterday's value 2365 to 2410, POC 2387.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 2437.5, value 2345 to 2510
-- TPO: POC 2507.5, value 2425 to 2540; Initial Balance 2412.4 to 2469.0, extension both; single prints -; excess high, poor low
+## WOCKPHARMA · close 2401.6
+- Volume profile (derived): POC 2432.5, value 2400 to 2445; high-volume [2417.5], low-volume -
+- VWAP 2422.1 (bands 2404.5 to 2439.7); price is -1.16 sd from VWAP, state: below for 100 min
+- Delta (estimate): cumulative 131620, buy share 0.531
+- Yesterday's value 2475 to 2580, POC 2507.5. Open was below value: acceptance below yesterday's value
+- 5-day composite: POC 2507.5, value 2415 to 2590
+- TPO: POC 2447.5, value 2415 to 2460; Initial Balance 2386.0 to 2449.0, extension up; single prints -; poor high, poor low
 
-## YESBANK · close 17.57
-- Volume profile (derived): POC 17.57, value 17.45 to 17.6; high-volume -, low-volume -
-- VWAP 17.57 (bands 17.53 to 17.61); price is 0.02 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 5260587, buy share 0.556
-- Yesterday's value 17.05 to 17.5, POC 17.28. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 17.57, value 17.25 to 17.7
-- TPO: POC 17.57, value 17.55 to 17.7; Initial Balance 17.46 to 17.61, extension up; single prints -; poor high, poor low
+## YESBANK · close 17.69
+- Volume profile (derived): POC 17.62, value 17.6 to 17.75; high-volume -, low-volume -
+- VWAP 17.66 (bands 17.62 to 17.71); price is 0.64 sd from VWAP, state: above for 186 min
+- Delta (estimate): cumulative 10881337, buy share 0.602
+- Yesterday's value 17.45 to 17.6, POC 17.57. Open was above value: acceptance above yesterday's value
+- 5-day composite: POC 17.57, value 17.35 to 17.7
+- TPO: POC 17.68, value 17.55 to 17.8; Initial Balance 17.56 to 17.72, extension up; single prints -; poor high, poor low
 
-## ZEEL · close 68.9
-- Volume profile (derived): POC 69.05, value 68.6 to 69.5; high-volume -, low-volume -
-- VWAP 69.07 (bands 68.69 to 69.45); price is -0.45 sd from VWAP, state: lost for 8 min
-- Delta (estimate): cumulative -46308, buy share 0.497
-- Yesterday's value 66.9 to 68.8, POC 67.95. Open was inside value: breakout above yesterday's value
-- 5-day composite: POC 67.05, value 66.6 to 68.3
-- TPO: POC 69.05, value 68.4 to 69.3; Initial Balance 68.27 to 69.11, extension both; single prints -; excess high, poor low
+## ZEEL · close 68.82
+- Volume profile (derived): POC 69.25, value 68.2 to 69.3; high-volume [68.75], low-volume -
+- VWAP 68.81 (bands 68.44 to 69.18); price is 0.02 sd from VWAP, state: reclaimed for 1 min
+- Delta (estimate): cumulative 114230, buy share 0.51
+- Yesterday's value 68.6 to 69.5, POC 69.05. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 67.05, value 66.8 to 68.9
+- TPO: POC 68.55, value 68.1 to 69.2; Initial Balance 68.96 to 69.45, extension both; single prints -; poor high, poor low
 
-## ZENSARTECH · close 572.0
-- Volume profile (derived): POC 569.5, value 567 to 574; high-volume -, low-volume -
-- VWAP 570.39 (bands 567.58 to 573.21); price is 0.57 sd from VWAP, state: reclaimed for 2 min
-- Delta (estimate): cumulative 87882, buy share 0.539
-- Yesterday's value 552 to 559, POC 558.5. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 551.5, value 523 to 566
-- TPO: POC 568.5, value 566 to 573; Initial Balance 561.5 to 578.4, extension none; single prints -; excess high, excess low
+## ZENSARTECH · close 583.1
+- Volume profile (derived): POC 580.5, value 574 to 587; high-volume [585.5], low-volume -
+- VWAP 580.79 (bands 576.38 to 585.2); price is 0.52 sd from VWAP, state: above for 336 min
+- Delta (estimate): cumulative 176597, buy share 0.593
+- Yesterday's value 567 to 574, POC 569.5. Open was inside value: breakout above yesterday's value
+- 5-day composite: POC 551.5, value 531 to 572
+- TPO: POC 580.5, value 574 to 587; Initial Balance 565.85 to 578.0, extension up; single prints -; poor high, excess low
 
-## ZENTEC · close 1934.0
-- Volume profile (derived): POC 1929.0, value 1924 to 1934; high-volume -, low-volume -
-- VWAP 1930.57 (bands 1925.07 to 1936.08); price is 0.62 sd from VWAP, state: reclaimed for 1 min
-- Delta (estimate): cumulative 15562, buy share 0.53
-- Yesterday's value 1934 to 1976, POC 1939.0. Open was inside value: balance: opened and stayed in yesterday's value
-- 5-day composite: POC 1939.0, value 1914 to 2000
-- TPO: POC 1929.0, value 1920 to 1938; Initial Balance 1917.8 to 1965.0, extension none; single prints -; excess high, excess low
+## ZENTEC · close 1899.0
+- Volume profile (derived): POC 1919.0, value 1906 to 1936; high-volume [1895.0, 1907.0, 1933.0], low-volume -
+- VWAP 1915.57 (bands 1902.57 to 1928.57); price is -1.27 sd from VWAP, state: below for 53 min
+- Delta (estimate): cumulative -16245, buy share 0.473
+- Yesterday's value 1924 to 1934, POC 1929.0. Open was inside value: breakdown below yesterday's value
+- 5-day composite: POC 1939.0, value 1926 to 1980
+- TPO: POC 1917.0, value 1908 to 1934; Initial Balance 1902.7 to 1934.0, extension both; single prints -; excess high, excess low
 
-## ZFCVINDIA · close 2139.3
-- Volume profile (derived): POC 2097.5, value 2085 to 2100; high-volume -, low-volume -
-- VWAP 2102.78 (bands 2089.46 to 2116.1); price is 2.74 sd from VWAP, state: above for 233 min
-- Delta (estimate): cumulative 331715, buy share 0.884
-- Yesterday's value 2085 to 2110, POC 2097.5. Open was inside value: breakout above yesterday's value
+## ZFCVINDIA · close 2115.0
+- Volume profile (derived): POC 2152.5, value 2120 to 2165; high-volume -, low-volume -
+- VWAP 2147.84 (bands 2130.18 to 2165.5); price is -1.86 sd from VWAP, state: below for 289 min
+- Delta (estimate): cumulative 5657, buy share 0.547; divergence bullish: price at the low, estimated selling is not
+- Yesterday's value 2085 to 2100, POC 2097.5. Open was above value: acceptance above yesterday's value
 - 5-day composite: POC 2097.5, value 2085 to 2130
-- TPO: POC 2127.5, value 2095 to 2140; Initial Balance 2079.2 to 2112.0, extension both; single prints -; excess high, poor low
+- TPO: POC 2152.5, value 2130 to 2175; Initial Balance 2130.0 to 2185.4, extension down; single prints -; excess high, poor low
 
-## ZYDUSLIFE · close 1209.2
-- Volume profile (derived): POC 1209.0, value 1184 to 1214; high-volume [1179.0, 1185.0, 1193.0], low-volume [1203.0]
-- VWAP 1193.05 (bands 1180.96 to 1205.13); price is 1.34 sd from VWAP, state: above for 184 min
-- Delta (estimate): cumulative -13594, buy share 0.494; divergence bearish: price at the high, estimated buying is not
-- Yesterday's value 1174 to 1188, POC 1183.0. Open was above value: acceptance above yesterday's value
-- 5-day composite: POC 1195.0, value 1182 to 1200
-- TPO: POC 1181.0, value 1176 to 1202; Initial Balance 1176.7 to 1198.0, extension both; single prints [[1202, 1206]]; excess high, poor low
+## ZYDUSLIFE · close 1208.9
+- Volume profile (derived): POC 1205.0, value 1200 to 1230; high-volume [1211.0, 1227.0], low-volume [1223.0]
+- VWAP 1214.77 (bands 1203.92 to 1225.62); price is -0.54 sd from VWAP, state: below for 129 min
+- Delta (estimate): cumulative -260997, buy share 0.416
+- Yesterday's value 1184 to 1214, POC 1209.0. Open was above value: rejection: opened above value, closed back inside or below
+- 5-day composite: POC 1205.0, value 1180 to 1214
+- TPO: POC 1229.0, value 1216 to 1234; Initial Balance 1209.1 to 1234.9, extension down; single prints -; poor high, excess low
 
-## ZYDUSWELL · close 450.4
-- Volume profile (derived): POC 451.75, value 449.5 to 454.0; high-volume [453.75], low-volume -
-- VWAP 452.22 (bands 450.28 to 454.15); price is -0.94 sd from VWAP, state: below for 219 min
-- Delta (estimate): cumulative -3132, buy share 0.478
-- Yesterday's value 451.0 to 457.5, POC 455.25. Open was inside value: breakdown below yesterday's value
-- 5-day composite: POC 451.75, value 449.5 to 456.0
-- TPO: POC 451.75, value 450.5 to 456.0; Initial Balance 451.5 to 458.7, extension down; single prints -; excess high, excess low
+## ZYDUSWELL · close 454.0
+- Volume profile (derived): POC 452.25, value 450.0 to 453.5; high-volume -, low-volume -
+- VWAP 453.02 (bands 451.06 to 454.98); price is 0.5 sd from VWAP, state: reclaimed for 25 min
+- Delta (estimate): cumulative -9910, buy share 0.444; divergence bearish: price at the high, estimated buying is not
+- Yesterday's value 449.5 to 454.0, POC 451.75. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 452.25, value 449.0 to 455.5
+- TPO: POC 452.25, value 450.0 to 453.5; Initial Balance 448.55 to 453.3, extension up; single prints -; excess high, excess low
