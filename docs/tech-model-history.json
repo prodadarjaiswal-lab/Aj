@@ -291,5 +291,22 @@
    "no longer passes in rising markets: MACD crosses above its signal line while above zero",
    "now passes in weak markets: Oversold: RSI(14) under 30 (trader-scanner)"
   ]
+ },
+ {
+  "asof": "2026-12-09",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "don55",
+   "rsnew",
+   "qdrop10",
+   "qdrop",
+   "flag"
+  ],
+  "weak": [
+   "gap",
+   "os14"
+  ],
+  "changes": []
  }
 ]
