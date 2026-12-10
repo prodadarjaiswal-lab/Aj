@@ -308,5 +308,25 @@
    "os14"
   ],
   "changes": []
+ },
+ {
+  "asof": "2026-12-10",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "don55",
+   "rsnew",
+   "qdrop10",
+   "flag",
+   "downtrend"
+  ],
+  "weak": [
+   "gap",
+   "os14"
+  ],
+  "changes": [
+   "no longer passes in rising markets: Proven stock (beat the Nifty by 20%+ over 2 years) falls 15%+ within 10 days",
+   "now passes in rising markets: Downtrend: below a falling 200-day average and 50-day below 200-day (warning)"
+  ]
  }
 ]
