@@ -447,9 +447,14 @@ def play_summary(root: Path) -> dict | None:
     ev = {k: [round((r.get("out_" + mt) or {}).get("abn") or 0, 5), (r.get("out_" + mt) or {}).get("n", 0)]
           for k, r in ind.items() if (r.get("out_" + mt) or {}).get("n", 0) >= 60}
     # the trader-skill setups' lab twins, out of sample in every market type (21-day return vs the average stock)
-    tw = {"breakout_20d": "don20", "reclaim_ma20": "x_sma20", "oversold_bounce": "rsi14_x30", "rsi2_dip": "rsi2_5", "momentum70": "rsi14_x70"}
-    setups = {s: {"name": (ind.get(k) or {}).get("name"), **{t: [round((((ind.get(k) or {}).get("out_" + t) or {}).get("abn") or 0), 5),
-                                                             (((ind.get(k) or {}).get("out_" + t) or {}).get("n") or 0)] for t in ("rising", "flat", "turning", "falling")}}
+    # each entry per market type is [abn, n, t]; "v" is the lab's own verdict after the many-ideas correction, so the page
+    # shows "Proven" only when the lab says keep (ADARSH 12 Dec: grades must come from the back-test, not a page rule)
+    tw = {"breakout_20d": "don20", "reclaim_ma20": "x_sma20", "oversold_bounce": "rsi14_x30", "rsi2_dip": "rsi2_5", "momentum70": "rsi14_x70",
+          "bull_flag": "flag"}
+    oo = lambda k, t: ((ind.get(k) or {}).get("out_" + t) or {})
+    setups = {s: {"name": (ind.get(k) or {}).get("name"), "v": (ind.get(k) or {}).get("verdict"), "p": (ind.get(k) or {}).get("p_keep"),
+                  **{t: [round(oo(k, t).get("abn") or 0, 5), oo(k, t).get("n") or 0, oo(k, t).get("t_abn")]
+                     for t in ("rising", "flat", "turning", "falling")}}
               for s, k in tw.items() if k in ind}
     return {"asof": pb.get("asof"), "type": mt, "label": pb.get("label"), "since": pb.get("since"), "setups": setups,
             "use": [slim(x) for x in pb.get("use", [])[:10]], "avoid": [slim(x) for x in pb.get("avoid", [])[:6]],

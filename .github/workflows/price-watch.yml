@@ -1,0 +1,33 @@
+name: Price watch (market hours)
+
+# ADARSH 12 Dec 2026: a Telegram message whenever prices stop updating or a check fails.
+# Every 15 minutes on weekdays; price_watch.py itself only checks live prices 09:25-15:30 IST and sends each problem
+# once a day (plus once when it clears). Reads only what the terminal page reads, so it needs no Dhan login.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "*/15 3-10 * * 1-5"     # 08:30-16:15 IST
+
+permissions:
+  contents: write    # keeps the day's sent-message state in watch.json on the "watch" branch
+
+concurrency:
+  group: price-watch
+  cancel-in-progress: true
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install requests==2.32.3
+      - name: Check the terminal's prices, page data and back-test date
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          PUBLIC_LIVE_REPO: ${{ vars.PUBLIC_LIVE_REPO || 'prodadarjaiswal-lab/aj-live' }}
+        run: python scripts/dhan_refresh/price_watch.py

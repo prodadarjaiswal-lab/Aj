@@ -24,6 +24,7 @@ import flow as FL
 import dhan_guard as G
 import refresh as R
 import telegram as T
+import price_health as PH
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "live-out"
@@ -74,7 +75,7 @@ def parse(resp: dict) -> dict:
     return out
 
 
-def push(payload: dict, state: dict | None = None, extra: dict | None = None) -> None:
+def push(payload: dict, state: dict | None = None, extra: dict | None = None) -> bool | None:
     (OUT / "live.json").write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
     if state is not None:
         (OUT / "alerts.json").write_text(json.dumps(state), encoding="utf-8")
@@ -85,14 +86,14 @@ def push(payload: dict, state: dict | None = None, extra: dict | None = None) ->
     run("add", *files)
     run("commit", "-q", "--amend", "--no-edit", "--allow-empty")
     run("push", "-q", "-f", "origin", "HEAD:refs/heads/live")
-    mirror_public(payload)
+    return mirror_public(payload)
 
 
 PUB = ROOT / "live-public"
 _pub_warned = False
 
 
-def mirror_public(payload: dict) -> None:
+def mirror_public(payload: dict) -> bool | None:
     """Also write live.json alone to a public prices-only repo, so the desk can read it through the
     claude.ai GitHub connector (which cannot see the private repo). Needs repo secrets PUBLIC_LIVE_REPO
     (owner/name) and PUBLIC_LIVE_TOKEN (fine-grained token, Contents: write on that repo only).
@@ -100,7 +101,7 @@ def mirror_public(payload: dict) -> None:
     global _pub_warned
     repo, tok = os.environ.get("PUBLIC_LIVE_REPO", "").strip(), os.environ.get("PUBLIC_LIVE_TOKEN", "").strip()
     if not repo or not tok:
-        return
+        return None
     try:
         run = lambda *a: subprocess.run(["git", "-C", str(PUB), *a], check=True, capture_output=True, timeout=60)
         if not (PUB / ".git").exists():
@@ -114,10 +115,12 @@ def mirror_public(payload: dict) -> None:
         first = subprocess.run(["git", "-C", str(PUB), "rev-parse", "-q", "--verify", "HEAD"], capture_output=True).returncode != 0
         run("commit", "-q", *([] if first else ["--amend"]), "-m", "live prices")
         run("push", "-q", "-f", "origin", "HEAD:refs/heads/main")
+        return True
     except Exception as e:  # never print the token: report only the exception type
         if not _pub_warned:
             print(f"public live mirror failed: {type(e).__name__}", file=sys.stderr)
             _pub_warned = True
+        return False
 
 
 def prior_state(day: str) -> dict:
@@ -215,6 +218,8 @@ def main() -> int:
     except Exception:
         pass
     flow_out = {}
+    health = PH.Health()                                        # Telegram when prices stop, freeze or stop reaching the page
+    warn = lambda msgs: msgs and T.send("\n".join(msgs))
     n = fails = relogins = 0
     first = last_q = None
     reached_end = False
@@ -271,7 +276,8 @@ def main() -> int:
                     bot.live_flow = flow_out
                 if n % 60 == 0:
                     extra["flow-state.json"] = {"d": day, "s": {sid: f.state() for sid, f in flows.items()}}
-            push({"t": now.strftime("%Y-%m-%d %H:%M:%S"), "d": now.date().isoformat(), "q": q}, state(), extra)
+            mirrored = push({"t": now.strftime("%Y-%m-%d %H:%M:%S"), "d": now.date().isoformat(), "q": q}, state(), extra)
+            warn(health.poll_ok(q, now) + ([] if mirrored is None else health.mirror(mirrored, now)))
             n += 1
             fails = 0
             if n % 60 == 0 and G.newer_run("live-feed.yml"):      # the planned hand-over: stop so alerts are not doubled
@@ -306,6 +312,7 @@ def main() -> int:
                 continue
             fails += 1
             print(f"  {now:%H:%M:%S} poll failed ({fails}): {str(e)[:120]}")
+            warn(health.poll_failed(now, type(e).__name__))
             if fails >= 30:
                 print("too many failures; stopping")
                 return 1

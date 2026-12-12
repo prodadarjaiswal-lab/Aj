@@ -120,18 +120,21 @@ const facRow=(r,n,hz)=>{const g=GR(r.grade),o=r.out||{};return (r.picks||[]).sli
   e:p.px,st:p.stop,tg:null,q:p.qty}))};
 function mom(){const S=X.SETUPS||{},Y=window.PLAY||{},mt=Y.type||"rising",L=(Y.setups)||{},f=window.FPICK||{},R=f.rules||{},rows=[];
   let T=[];try{const seen=new Set();T=X.techPicks(30).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,6)}catch(e){}
-  T.forEach(z=>{const v=(L[z.k]||{})[mt],lab=v&&v[1]>=60?(v[0]>=0.002?["Leaning, not proven","warn"]:["Weak in this market","down"]):["No lab test, own record only","mn2"];
+  /* 12 Dec (ADARSH): the grade is the lab's own verdict. "Proven" only when the indicator lab keeps the setup's twin after the
+     correction for testing 78 ideas; otherwise "Leaning" when it beat the average stock in this kind of market, with its t-score. */
+  T.forEach(z=>{const sv=L[z.k]||{},v=sv[mt],ok=v&&v[1]>=60,lab=ok?(sv.v==="keep"&&v[0]>0?["Proven","up"]:v[0]>=0.002?["Leaning, not proven","warn"]:["Weak in this market","down"]):["No lab test, own record only","mn2"];
     rows.push({hz:"Short term · up to 15 sessions",s:z.s,rule:S[z.k]||z.k,
-      grade:`<b class="${lab[1]}">${lab[0]}</b><span class="mn2">${v&&v[1]>=60?` · ${P(v[0],2)} vs avg stock over 21 days in ${E(mt)} markets (${v[1]} cases)`:""} · Time Machine: target first ${Math.round(z.m.tf*100)}%, avg ${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}R</span>`,
+      grade:`<b class="${lab[1]}">${lab[0]}</b><span class="mn2">${ok?` · ${P(v[0],2)} vs avg stock over 21 days in ${E(mt)} markets${v[2]!=null?`, t ${Number(v[2]).toFixed(2)}`:""} (${v[1]} cases)`:""} · Time Machine: target first ${Math.round(z.m.tf*100)}%, avg ${z.m.avgR>0?"+":""}${z.m.avgR.toFixed(2)}R</span>`,
       e:z.pl.e,st:z.pl.st,tg:z.pl.tg,q:z.qty})});
   if(R.mom12_1)rows.push(...facRow(R.mom12_1,6,"Medium term · 1 month, rebalance monthly"));
   if(R.mom_nse)rows.push(...facRow(R.mom_nse,6,"Long term · 6–12 months, review monthly"));
   if(!rows.length)return`<p class="mn">No momentum picks yet: setups fire on the daily close and the factor lab runs nightly.</p>`;
-  let last="";const body=rows.map(z=>{const h=z.hz!==last?`<tr class="gsep"><td colspan="8">${E(z.hz)}</td></tr>`:"";last=z.hz;
-    return h+`<tr><td>${lnk(z.s)}</td><td class="mn2" style="white-space:normal">${E(z.rule)}</td><td class="mn2" style="white-space:normal;min-width:220px">${z.grade}</td><td class="n">${F(z.e)}</td><td class="n down">${F(z.st)}</td><td class="n up">${z.tg==null?"–":F(z.tg)}</td><td class="n">${z.q==null?"–":z.q}</td><td style="white-space:normal">${valCell(z.s)}</td></tr>`}).join("");
+  let last="";const body=rows.map(z=>{const h=z.hz!==last?`<tr class="gsep"><td colspan="9">${E(z.hz)}</td></tr>`:"";last=z.hz;
+    const d=day(z.s);
+    return h+`<tr><td>${lnk(z.s)}</td><td class="n">${F(d.ltp)}${d.c!=null?` <small class="${UD(d.c)}">${P(d.c,2)}</small>`:""}</td><td class="mn2" style="white-space:normal">${E(z.rule)}</td><td class="mn2" style="white-space:normal;min-width:220px">${z.grade}</td><td class="n">${F(z.e)}</td><td class="n down">${F(z.st)}</td><td class="n up">${z.tg==null?"–":F(z.tg)}</td><td class="n">${z.q==null?"–":z.q}</td><td style="white-space:normal">${valCell(z.s)}</td></tr>`}).join("");
   const sz=f.sizing||{};
-  return tbl([["Stock"],["Rule"],["Back-test grade"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Value"]],[body])+
-   `<p class="mn">Short term: entry at the last close, stop under the setup, target 2× risk, quantity from the Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)}. Medium and long term: ${sz.names||30}-name baskets, Rs ${F(sz.per_name||16667,0)} a name, ${Math.round((sz.stop_pct||0.15)*100)}% stop, no fixed target (sell when a name leaves the top ${sz.names||30} at the monthly rebalance). "Leaning, not proven" = positive out of sample but not significant after testing many ideas. Value = the desk's value model (cheap / fair / expensive) and P/E vs its sector.</p>`}
+  return tbl([["Stock"],["Live",1],["Rule"],["Back-test grade"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Value"]],[body])+
+   `<p class="mn">Live = latest Dhan price and today's change (updates every 5 s in market hours). Short term: entry at the last close, stop under the setup, target 2× risk, quantity from the Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)}. Medium and long term: ${sz.names||30}-name baskets, Rs ${F(sz.per_name||16667,0)} a name, ${Math.round((sz.stop_pct||0.15)*100)}% stop, no fixed target (sell when a name leaves the top ${sz.names||30} at the monthly rebalance). "Leaning, not proven" = positive out of sample but not significant after testing many ideas. Value = the desk's value model (cheap / fair / expensive) and P/E vs its sector.</p>`}
 
 /* every back-test in one place (ADARSH 30 Nov: "keep all of the back testing on the trading terminal only") */
 function bt(){const Y=window.PLAY||{},M=window.MVIEW||{},f=window.FPICK||{},R=f.rules||{},cnt=(a,k)=>(a||[]).filter(x=>x.v===k).length;

@@ -113,16 +113,20 @@ function wire(){document.addEventListener("click",e=>{const root=e.target.closes
   if(own){e.stopPropagation();window.azGo(k.dataset.mk)}},true)}
 
 /* live ticks: refresh glances and any open card at most every 5 s */
-let last=0;
-function onLive(){const n=Date.now();if(n-last<5000)return;last=n;
+/* 12 Dec (ADARSH: "make sure prices update on all three tabs"): the Value tab's lead table is repainted too, a tick that lands
+   inside the 5 s window is painted when the window ends instead of being dropped, and switching tabs repaints at once. */
+let last=0,due=null;
+function onLive(force){const n=Date.now();if(!force&&n-last<5000){if(!due)due=setTimeout(()=>{due=null;onLive(true)},5000-(n-last));return}last=n;
   document.querySelectorAll(".scard").forEach(d=>{setGl(d);if(d.open&&d._fn)paint(d)});
   const pt=$("pg-term");if(pt&&pt.style.display!=="none")["imap","sect","mov","brdt","most","lvi","mom","vdp","ival","perf"].forEach(paintOne);
-  document.querySelectorAll("#pg-tech>.slead .sb").forEach(b=>{try{b.innerHTML=M.mom()}catch(e){}})}
+  document.querySelectorAll("#pg-tech>.slead .sb").forEach(b=>{try{b.innerHTML=M.mom()}catch(e){}});
+  document.querySelectorAll("#pg-val>.slead .sb").forEach(b=>{try{b.innerHTML=M.vdp()}catch(e){}})}
 
 let tries=0;const t=setInterval(()=>{M=window.AJM;
   const ready=M&&$("pg-term")&&$("pg-tech")&&$("pg-val")&&$("sbar")&&$("tm-move");
   if(!ready&&++tries<60)return;clearInterval(t);if(!M)return;
   for(const f of [chrome,terminal,technical,value]){try{f()}catch(e){console.error("simple",f.name,e)}}
-  wire();document.addEventListener("tlive",onLive);
+  wire();document.addEventListener("tlive",()=>onLive(false));
+  document.addEventListener("click",e=>{const b=e.target.closest(".tabs .tab");if(b&&!b.dataset.t&&window.TLIVE)setTimeout(()=>onLive(true),0)});
   setTimeout(()=>{if(scrollY<1200)scrollTo(0,0)},50)},150);   // open at the top: other scripts' scrollIntoView ran on hidden panels
 })();
