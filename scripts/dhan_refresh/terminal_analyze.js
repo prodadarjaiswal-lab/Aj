@@ -169,7 +169,9 @@ function riskHtml(x){const R=riskStats(x);if(!R)return`<p class="note">Needs at 
    tile("Calmar ratio",F(R.calmar,2),R.calmar==null?"":R.calmar>=1?"good":R.calmar<0?"bad":"warn","yearly return ÷ max drawdown"),
    tile("1-day VaR (95%)",P(-R.var95),"","1 day in 20 is worse than this"),tile("CVaR (95%)",P(-R.cvar),"","average of those worst days"),
    tile("Beta vs Nifty",R.beta==null?"–":F(R.beta,2),"",R.corr==null?"":"correlation "+F(R.corr,2))];
-  return`<div class="azg">${T.join("")}</div><p class="note" style="margin-top:6px">Last ${R.n} trading days of closes. Cash rate ${(((D.quant||{}).rf||0.07)*100).toFixed(1)}%.</p>`}
+  let gq=null;try{gq=window.AJM&&window.AJM.gq(x.k)}catch(e){}   /* 12 Dec (ADARSH): the same stock through Goldman's gs-quant, as a second opinion */
+  const gl=gq?`<p class="note" style="margin-top:4px">Checked with gs-quant (Goldman Sachs' open-source library), last year of Dhan closes: Sharpe ${F(gq.sharpe,2)} · beta ${F(gq.beta,2)} · 20-day volatility ${gq.vol20==null?"–":F(gq.vol20,1)+"%"} · worst fall ${gq.mdd==null?"–":F(gq.mdd,1)+"%"} · RSI ${F(gq.rsi,0)} · ${gq.macd>0?"MACD above signal":gq.macd<0?"MACD below signal":""}. gs-quant's Sharpe divides yearly return by volatility, so it reads a little different from the one above.</p>`:"";
+  return`<div class="azg">${T.join("")}</div><p class="note" style="margin-top:6px">Last ${R.n} trading days of closes. Cash rate ${(((D.quant||{}).rf||0.07)*100).toFixed(1)}%.</p>${gl}`}
 /* ---------- tiles ---------- */
 const tile=(k,v,cl,sub)=>`<div class="azt ${cl||""}"><span>${E(k)}</span><b>${v}</b>${sub?`<small>${sub}</small>`:""}</div>`;
 function techTiles(x,f){const g=(v,a,b)=>v==null?"":v>a?"good":v<b?"bad":"warn";

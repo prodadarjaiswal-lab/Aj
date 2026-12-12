@@ -595,6 +595,13 @@ def run_full(dhan, root: Path) -> dict:
         print(risklab.run(data, nifty, root, ser))
     except Exception as e:
         print(f"  risk lab failed: {str(e)[:200]}")
+    try:                                                # gs-quant (Goldman's open-source library) on the same closes
+        import gs_quant_lab
+        import refresh as R
+        nset = R.read_nset((root / "docs/nse-terminal.html").read_text(encoding="utf-8"))
+        print(gs_quant_lab.run(data, nifty, root, float(nset.get("gsec") or 6.5) / 100))
+    except Exception as e:
+        print(f"  gs-quant lab failed: {str(e)[:200]}")
     try:                                                # trade plan for stocks with a new tested signal (never sends orders)
         import tradeplan
         print(tradeplan.run(data, nifty, root))

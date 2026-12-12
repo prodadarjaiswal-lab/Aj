@@ -136,6 +136,21 @@ function mom(){const S=X.SETUPS||{},Y=window.PLAY||{},mt=Y.type||"rising",L=(Y.s
   return tbl([["Stock"],["Live",1],["Rule"],["Back-test grade"],["Entry",1],["Stop",1],["Target",1],["Qty",1],["Value"]],[body])+
    `<p class="mn">Live = latest Dhan price and today's change (updates every 5 s in market hours). Short term: entry at the last close, stop under the setup, target 2× risk, quantity from the Rs ${F(((window.CFG||{}).max_loss_per_trade)||5000,0)} max loss on Rs ${F(((window.CFG||{}).capital)||500000,0)}. Medium and long term: ${sz.names||30}-name baskets, Rs ${F(sz.per_name||16667,0)} a name, ${Math.round((sz.stop_pct||0.15)*100)}% stop, no fixed target (sell when a name leaves the top ${sz.names||30} at the monthly rebalance). "Leaning, not proven" = positive out of sample but not significant after testing many ideas. Value = the desk's value model (cheap / fair / expensive) and P/E vs its sector.</p>`}
 
+/* gs-quant (ADARSH 12 Dec: "install all of the quants in that GitHub repo, without the Goldman account"): Goldman's open-source
+   gs-quant timeseries toolkit run nightly on our Dhan closes (gs_quant_lab.py -> window.GSQ). Live column from the Dhan feed. */
+const gq=s=>{const G=window.GSQ||{},r=(G.r||{})[s];if(!r)return null;const o={};(G.f||[]).forEach((k,i)=>o[k]=r[i]);o.n=r[(G.f||[]).length];return o};
+function gsq(){const G=window.GSQ||{};if(!G.r||!Object.keys(G.r).length)return`<p class="mn">gs-quant numbers arrive with the next nightly run${G.note?` (${E(G.note)})`:""}.</p>`;
+  const N=gq("Nifty 50")||{},sh=x=>x==null?"–":`<b class="${x>=1?"up":x<0?"down":"warn"}">${F(x,2)}</b>`,
+    row=s=>{const g=gq(s);if(!g)return"";const d=day(s);
+      return`<tr><td>${lnk(s)}</td><td class="n">${F(d.ltp)}${d.c!=null?` <small class="${UD(d.c)}">${P(d.c,2)}</small>`:""}</td><td class="n">${sh(g.sharpe)}</td><td class="n">${F(g.beta,2)}</td><td class="n">${g.vol20==null?"–":F(g.vol20,1)+"%"}</td><td class="n ${g.mdd<-30?"down":""}">${g.mdd==null?"–":F(g.mdd,1)+"%"}</td><td class="n ${g.rsi>70||g.rsi<30?"warn":""}">${F(g.rsi,0)}</td><td class="n ${Math.abs(g.z20)>2?"warn":""}">${F(g.z20,2)}</td><td class="n ${g.macd>0?"up":g.macd<0?"down":""}">${g.macd>0?"Above":g.macd<0?"Below":"–"}</td></tr>`};
+  let T=[];try{const seen=new Set();T=X.techPicks(30).filter(z=>!seen.has(z.s)&&seen.add(z.s)).slice(0,6).map(z=>z.s)}catch(e){}
+  const top=Object.keys(G.r).filter(s=>s!=="Nifty 50"&&STK.includes(s)).map(s=>[s,gq(s)]).filter(([s,g])=>g.sharpe!=null&&g.n>=200).sort((a,b)=>b[1].sharpe-a[1].sharpe).slice(0,10).map(z=>z[0]);
+  const sep=t=>`<tr class="gsep"><td colspan="9">${E(t)}</td></tr>`;
+  const body=(T.length?sep("Today's momentum picks")+T.map(row).join(""):"")+sep("Best 1-year Sharpe in the Nifty 500")+top.map(row).join("");
+  return`<p class="mn">Nifty 50: 20-day volatility ${F(N.vol20,1)}% · worst fall in a year ${F(N.mdd,1)}% · RSI ${F(N.rsi,0)} · 1-year Sharpe ${F(N.sharpe,2)}. Data to ${E(G.asof||"–")}, ${E(G.lib||"gs-quant")}.</p>`+
+   tbl([["Stock"],["Live",1],["Sharpe 1y",1],["Beta",1],["Vol 20d",1],["Worst fall 1y",1],["RSI 14",1],["vs 20-day (z)",1],["MACD",1]],[body])+
+   `<p class="mn">Worked out each night by Goldman Sachs' open-source gs-quant library on Dhan daily closes for the last year, with the Nifty 50 as the benchmark and a ${F((G.rf||0.065)*100,1)}% cash rate. Sharpe here is gs-quant's own: yearly return above cash ÷ yearly volatility. Beta 1 = moves with the Nifty. z above 2 or below −2 = stretched from the 20-day average. MACD = 12/26 line vs its 9-day signal. Left out because they need a Goldman account: ${E((G.ng||[]).length?"Goldman's risk-free curves, Marquee portfolio reports, factor risk models and Goldman market data":"none")}.</p>`}
+
 /* every back-test in one place (ADARSH 30 Nov: "keep all of the back testing on the trading terminal only") */
 function bt(){const Y=window.PLAY||{},M=window.MVIEW||{},f=window.FPICK||{},R=f.rules||{},cnt=(a,k)=>(a||[]).filter(x=>x.v===k).length;
   const st=(ok,lean)=>ok?`<b class="up">Proven</b>`:lean?`<b class="warn">Leaning, not proven</b>`:`<b class="down">Nothing proven</b>`;
@@ -165,5 +180,5 @@ function ival(){let I=[];try{I=X.ivRows?X.ivRows():[]}catch(e){}if(!I.length)ret
 
 /* 30 Nov (ADARSH): no Monitor tab any more. The Terminal tab (terminal_simple.js) shows each of these as a card that
    renders only when opened. */
-window.AJM={rows,imap,ival,sect,perf,corr,vdp,mom,bt,brdt,most,lvi,mov,own,eco,setIM:m=>{IM=m}};
+window.AJM={rows,imap,ival,sect,perf,corr,vdp,mom,gsq,gq,bt,brdt,most,lvi,mov,own,eco,setIM:m=>{IM=m}};
 })();

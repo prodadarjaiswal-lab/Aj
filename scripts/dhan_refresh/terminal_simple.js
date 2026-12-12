@@ -83,6 +83,7 @@ function technical(){const pg=$("pg-tech");if(!pg||pg.querySelector("#sg-tech"))
     card(g,{k:"cards",title:"Setup cards with Time Machine odds",glance:"10,000 replays per setup, after charges",el:box})}
   if(rule)card(g,{k:"rule",title:"Which setup to use now",glance:"tested by kind of market",el:rule});
   if(screens)card(g,{k:"screens",title:"Every screen",glance:"all technical screens on Nifty 500",el:screens});
+  card(g,{k:"gsq",title:"Risk check with gs-quant",glance:()=>{const G=window.GSQ||{},n=Object.keys(G.r||{}).length;return n?`Goldman Sachs' open-source quant library · ${n} stocks · data to ${E(G.asof||"")}`:"Goldman Sachs' open-source quant library · arrives with the next nightly run"},fn:()=>M.gsq()});   // ADARSH 12 Dec
   pg._lead=top}
 
 function value(){const pg=$("pg-val");if(!pg||pg.querySelector("#sg-val"))return;

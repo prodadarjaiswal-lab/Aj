@@ -433,6 +433,18 @@ def mview_summary(root: Path) -> dict | None:
             "risk": [{"k": r["k"], **r["oos"]} for r in v.get("risk") or []][:24], "sectors": (v.get("sectors_today") or [])[:6]}
 
 
+GSQ_F = ("vol20", "vol60", "mdd", "sharpe", "beta", "corr", "rsi", "z20", "bb", "macd")
+
+
+def gsq_summary(root: Path) -> dict:
+    """docs/gsquant.json (gs_quant_lab.py, Goldman's open-source gs-quant on Dhan closes), rows cut to arrays in GSQ_F order."""
+    g = _load(root / "docs/gsquant.json") or {}
+    rows = g.get("rows") or {}
+    return {"asof": g.get("asof"), "lib": g.get("lib"), "rf": g.get("rf"), "note": g.get("note"), "f": list(GSQ_F),
+            "ng": list((g.get("needs_goldman") or {}).keys()),
+            "r": {s: [v.get(k) for k in GSQ_F] + [v.get("n")] for s, v in rows.items()}}
+
+
 def play_summary(root: Path) -> dict | None:
     """Today's playbook from the desk journal (journal/playbook.json): the market type, what the indicator back-test
     favours and warns against in it, and the stocks where those indicators fired on the last session."""
@@ -578,6 +590,7 @@ def build_site(site: Path, root: Path = ROOT) -> dict:
     mac_js = json.dumps(macro_summary(root), separators=(",", ":")).replace("</", "<\\/")
     lab_js = json.dumps(lab_summary(root, bool(working(root).get("correction"))), separators=(",", ":")).replace("</", "<\\/")
     play_js = json.dumps(play_summary(root), separators=(",", ":")).replace("</", "<\\/")
+    gsq_js = json.dumps(gsq_summary(root), separators=(",", ":")).replace("</", "<\\/")
     mv_js = json.dumps(mview_summary(root), separators=(",", ":")).replace("</", "<\\/")
     try:                                            # 120-day closes per stock for the Terminal's sparklines and swing stops, scaled to last = 1000
         _cd = _load(root / "docs/chart-data.json") or {}
@@ -588,7 +601,7 @@ def build_site(site: Path, root: Path = ROOT) -> dict:
     news_js = json.dumps(_load(root / "docs/news.json") or {}, separators=(",", ":")).replace("</", "<\\/")
     iinv_js = json.dumps(_load(root / "docs/index-invest.json") or {}, separators=(",", ":")).replace("</", "<\\/")
     fpick_js = json.dumps(_load(root / "journal/factor-picks.json") or {}, separators=(",", ":")).replace("</", "<\\/")
-    html = html[:j] + f"<script>window.SPK={spk_js};window.NEWS={news_js};window.IINV={iinv_js};window.FPICK={fpick_js};window.LAB=/*LAB*/{lab_js}/*LAB*/;window.MACRO=/*MACRO*/{mac_js}/*MACRO*/;window.PLAY=/*PLAY*/{play_js}/*PLAY*/;window.MVIEW=/*MVIEW*/{mv_js}/*MVIEW*/;</script>\n<script>\n" + VALUE_JS + "\n</script>\n<script>\n" + AZ_JS.read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[j:]
+    html = html[:j] + f"<script>window.SPK={spk_js};window.NEWS={news_js};window.IINV={iinv_js};window.FPICK={fpick_js};window.LAB=/*LAB*/{lab_js}/*LAB*/;window.MACRO=/*MACRO*/{mac_js}/*MACRO*/;window.PLAY=/*PLAY*/{play_js}/*PLAY*/;window.GSQ=/*GSQ*/{gsq_js}/*GSQ*/;window.MVIEW=/*MVIEW*/{mv_js}/*MVIEW*/;</script>\n<script>\n" + VALUE_JS + "\n</script>\n<script>\n" + AZ_JS.read_text(encoding="utf-8").replace("</", "<\\/") + "\n</script>\n" + html[j:]
     # Terminal look: dark by default; the button in the tab bar switches light/dark and the choice is kept in this browser.
     html = html.replace('<div class="tabs" role="tablist">',
                         '<div class="tabs" role="tablist"><button class="tab" id="thbtn" title="Light or dark" aria-label="Switch light or dark">Light</button>', 1)
