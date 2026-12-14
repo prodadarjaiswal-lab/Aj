@@ -342,9 +342,6 @@
   "weak": [
    "gap"
   ],
-  "changes": [
-   "no longer passes in weak markets: Oversold: RSI(14) under 30 (trader-scanner)",
-   "no longer passes in rising markets: Downtrend: below a falling 200-day average and 50-day below 200-day (warning)"
-  ]
+  "changes": []
  }
 ]

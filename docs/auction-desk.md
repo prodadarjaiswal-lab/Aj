@@ -2154,6 +2154,14 @@ Built from Dhan 1-minute bars. **Exact:** VWAP, Initial Balance, TPO profile, si
 - 5-day composite: POC 3697.5, value 3625 to 3880
 - TPO: POC 3692.5, value 3680 to 3745; Initial Balance 3675.0 to 3726.2, extension both; single prints -; excess high, poor low
 
+## KFINTECH · close 984.95
+- Volume profile (derived): POC 966.5, value 960 to 981; high-volume [970.5, 983.5], low-volume [977.5]
+- VWAP 971.85 (bands 964.13 to 979.57); price is 1.7 sd from VWAP, state: above for 192 min
+- Delta (estimate): cumulative 78095, buy share 0.568
+- Yesterday's value 976 to 987, POC 978.5. Open was inside value: balance: opened and stayed in yesterday's value
+- 5-day composite: POC 978.5, value 962 to 981
+- TPO: POC 966.5, value 960 to 977; Initial Balance 961.15 to 978.0, extension both; single prints -; poor high, excess low
+
 ## KIMS · close 748.1
 - Volume profile (derived): POC 751.5, value 749 to 756; high-volume -, low-volume -
 - VWAP 752.76 (bands 750.37 to 755.14); price is -1.96 sd from VWAP, state: below for 192 min
@@ -2714,7 +2722,7 @@ Built from Dhan 1-minute bars. **Exact:** VWAP, Initial Balance, TPO profile, si
 - 5-day composite: POC 381.25, value 370.0 to 382.5
 - TPO: POC 373.25, value 371.0 to 375.5; Initial Balance 364.9 to 375.0, extension up; single prints -; poor high, excess low
 
-## Nifty 50 · close 25921.8
+## Nifty 50 · close 25941.95
 - Volume profile (derived): POC 25775.0, value 25750 to 26100; high-volume [25975.0], low-volume -
 - VWAP 25874.55 (bands 25763.78 to 25985.31); price is 1.3 sd from VWAP, state: above for 244 min
 - Delta (estimate): cumulative 192946, buy share 0.528
@@ -2723,7 +2731,7 @@ Built from Dhan 1-minute bars. **Exact:** VWAP, Initial Balance, TPO profile, si
 - TPO: POC 25675.0, value 25650 to 26000; Initial Balance 25549.9 to 25754.45, extension up; single prints -; poor high, excess low
 - index: VWAP, volume profile and delta from the NIFTY-Dec2026-FUT future (the index has no volume); market profile from the index
 
-## Nifty Bank · close 64552.9
+## Nifty Bank · close 64599.55
 - Volume profile (derived): POC 63950.0, value 63700 to 64800; high-volume -, low-volume [64350.0]
 - VWAP 64350.14 (bands 63994.57 to 64705.71); price is 1.22 sd from VWAP, state: above for 208 min
 - Delta (estimate): cumulative 71806, buy share 0.556

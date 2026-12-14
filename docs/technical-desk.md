@@ -1,18 +1,18 @@
 # Technical desk · data to 2026-12-11
 
-Back-test: 497 Nifty 500 stocks from 2015-11-16; first years in-sample, from 2024-12-11 out-of-sample. A signal is used only if it beat the average stock in both periods (t >= 2, 100+ cases, better ATR-trade result). Excess = return minus Nifty 50 over 10 trading days after the signal first appears. Re-tested daily.
+Back-test: 497 Nifty 500 stocks from 2015-11-17; first years in-sample, from 2024-12-11 out-of-sample. A signal is used only if it beat the average stock in both periods (t >= 2, 100+ cases, better ATR-trade result). Excess = return minus Nifty 50 over 10 trading days after the signal first appears. Re-tested daily.
 
 ## Signals that passed
 
 | Signal | Market | Cases (last 2y) | Beat Nifty | Avg excess 10d | Typical stock |
 |---|---|---|---|---|---|
-| New 52-week closing high on 1.5x average volume | rising | 1,016 | 54% | +1.37% | +0.15% |
-| Tightest range in 7 days, inside the prior bar, in an uptrend | rising | 3,116 | 51% | +0.63% | +0.15% |
-| Donchian breakout: close above the 55-day high (turtle rule) | rising | 2,522 | 50% | +0.70% | +0.15% |
-| Relative strength line at a 1-year high before the price is | rising | 244 | 53% | +1.35% | +0.15% |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | rising | 739 | 54% | +0.85% | +0.15% |
-| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | rising | 1,990 | 52% | +1.08% | +0.15% |
-| Gap up of 3% or more that holds into the close on 2x volume | weak | 289 | 50% | +1.15% | +0.10% |
+| New 52-week closing high on 1.5x average volume | rising | 1,016 | 54% | +1.37% | +0.18% |
+| Tightest range in 7 days, inside the prior bar, in an uptrend | rising | 3,116 | 51% | +0.63% | +0.18% |
+| Donchian breakout: close above the 55-day high (turtle rule) | rising | 2,522 | 50% | +0.70% | +0.18% |
+| Relative strength line at a 1-year high before the price is | rising | 244 | 53% | +1.35% | +0.18% |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | rising | 739 | 54% | +0.85% | +0.18% |
+| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | rising | 1,990 | 52% | +1.08% | +0.18% |
+| Gap up of 3% or more that holds into the close on 2x volume | weak | 289 | 50% | +1.15% | +0.04% |
 
 ## Signals that failed (do not use for a verdict)
 
@@ -312,7 +312,7 @@ KARURVYSYA: 325.8 | new qdrop10 | RSI 36.6 | ADX 24.1 sellers | ST down | MACD b
 KAYNES: 2696.6 | new - | RSI 37.6 | ADX 21.2 sellers | ST down | MACD above signal | -13.0/-22.5 | hi -45.6 | RS -36.0 | vol 0.34x | ATR 3.96%
 KEC: 311.6 | new - | RSI 50.8 | ADX 31.3 buyers | ST up | MACD above signal | -5.2/-32.0 | hi -59.3 | RS -31.4 | vol 3.73x | ATR 3.88%
 KEI: 3765.0 | new - | RSI 44.0 | ADX 30.4 sellers | ST down | MACD above signal | -6.9/-20.8 | hi -36.2 | RS -30.0 | vol 0.58x | ATR 3.67%
-KFINTECH: 979.8 | new accum | RSI 59.7 | ADX 33.4 buyers | ST up | MACD below signal | 8.2/7.9 | hi -12.2 | RS -2.9 | vol 0.53x | ATR 3.03%
+KFINTECH: 986.9 | new accum | RSI 61.3 | ADX 33.3 buyers | ST up | MACD below signal | 8.7/8.7 | hi -11.6 | RS -1.9 | vol 0.58x | ATR 3.02%
 KIMS: 751.2 | new - | RSI 46.7 | ADX 28.6 buyers | ST up | MACD below signal | 2.7/1.0 | hi -12.4 | RS -12.0 | vol 0.27x | ATR 2.62%
 KIRLOSBROS: 1601.2 | new - | RSI 49.0 | ADX 14.3 buyers | ST up | MACD above signal | -2.4/-7.0 | hi -26.9 | RS -24.1 | vol 0.44x | ATR 2.95%
 KIRLOSENG: 1636.7 | new qdrop10 | RSI 39.0 | ADX 13.8 sellers | ST down | MACD above signal | -11.4/-13.1 | hi -39.8 | RS -36.9 | vol 0.4x | ATR 4.38%
@@ -422,7 +422,7 @@ PWL: 145.8 | new - | RSI 63.8 | ADX 20.7 buyers | ST up | MACD above signal | 9.
 RADICO: 4650.4 | new - | RSI 53.5 | ADX 17.2 buyers | ST up | MACD below signal | 3.6/19.6 | hi -3.3 | RS -5.3 | vol 0.61x | ATR 2.59%
 RAILTEL: 243.0 | new - | RSI 48.1 | ADX 11.4 buyers | ST up | MACD below signal | -0.7/-14.4 | hi -37.9 | RS -18.5 | vol 3.32x | ATR 3.63%
 RAINBOW: 1310.3 | new - | RSI 54.9 | ADX 21.2 buyers | ST up | MACD above signal | 4.0/-1.7 | hi -18.6 | RS -20.3 | vol 0.81x | ATR 2.9%
-RAMCOCEM: 783.0 | new - | RSI 41.5 | ADX 38.7 sellers | ST up | MACD below signal | -2.2/-13.0 | hi -35.5 | RS -20.3 | vol 1.43x | ATR 3.58%
+RAMCOCEM: 784.0 | new - | RSI 42.0 | ADX 38.7 sellers | ST up | MACD below signal | -2.1/-12.9 | hi -35.4 | RS -20.2 | vol 1.43x | ATR 3.57%
 RBLBANK: 416.0 | new - | RSI 64.7 | ADX 29.4 buyers | ST up | MACD above signal | 7.7/15.0 | hi -3.2 | RS -10.6 | vol 1.49x | ATR 2.87%
 RECLTD: 288.2 | new - | RSI 40.9 | ADX 11.2 sellers | ST up | MACD below signal | -3.0/-13.2 | hi -25.7 | RS -19.0 | vol 0.36x | ATR 2.39%
 REDINGTON: 310.8 | new qdd | RSI 40.4 | ADX 21.1 sellers | ST down | MACD above signal | -11.7/5.1 | hi -25.9 | RS -28.4 | vol 0.35x | ATR 4.55%

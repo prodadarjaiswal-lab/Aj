@@ -338,7 +338,7 @@
      "qty": 6,
      "stop": 2074.0,
      "vol": 0.189,
-     "score": 2.818
+     "score": 2.82
     },
     {
      "sym": "ATHERENERG",
@@ -354,7 +354,7 @@
      "qty": 8,
      "stop": 1712.07,
      "vol": 0.372,
-     "score": 2.683
+     "score": 2.685
     },
     {
      "sym": "SONACOMS",
@@ -362,7 +362,7 @@
      "qty": 16,
      "stop": 835.21,
      "vol": 0.325,
-     "score": 2.573
+     "score": 2.575
     },
     {
      "sym": "WELSPUNLIV",
@@ -370,7 +370,7 @@
      "qty": 58,
      "stop": 240.97,
      "vol": 0.466,
-     "score": 2.407
+     "score": 2.408
     },
     {
      "sym": "RUBICON",
@@ -386,7 +386,7 @@
      "qty": 7,
      "stop": 1872.21,
      "vol": 0.468,
-     "score": 2.216
+     "score": 2.218
     },
     {
      "sym": "AETHER",
@@ -394,7 +394,7 @@
      "qty": 8,
      "stop": 1637.02,
      "vol": 0.431,
-     "score": 2.194
+     "score": 2.195
     },
     {
      "sym": "NAVINFLUOR",
@@ -402,7 +402,7 @@
      "qty": 1,
      "stop": 9695.1,
      "vol": 0.364,
-     "score": 2.118
+     "score": 2.119
     },
     {
      "sym": "PVRINOX",
@@ -410,7 +410,7 @@
      "qty": 10,
      "stop": 1399.87,
      "vol": 0.328,
-     "score": 2.065
+     "score": 2.066
     },
     {
      "sym": "CRAFTSMAN",
@@ -418,7 +418,7 @@
      "qty": 1,
      "stop": 11565.1,
      "vol": 0.374,
-     "score": 1.912
+     "score": 1.913
     },
     {
      "sym": "FLUOROCHEM",
@@ -426,7 +426,7 @@
      "qty": 2,
      "stop": 4817.46,
      "vol": 0.323,
-     "score": 1.911
+     "score": 1.912
     },
     {
      "sym": "CPPLUS",
@@ -434,7 +434,7 @@
      "qty": 3,
      "stop": 3662.91,
      "vol": 0.429,
-     "score": 1.855
+     "score": 1.854
     },
     {
      "sym": "GLAND",
@@ -442,7 +442,7 @@
      "qty": 5,
      "stop": 2822.42,
      "vol": 0.348,
-     "score": 1.823
+     "score": 1.824
     },
     {
      "sym": "HEGAM",
@@ -450,7 +450,7 @@
      "qty": 46,
      "stop": 307.91,
      "vol": 0.548,
-     "score": 1.806
+     "score": 1.807
     },
     {
      "sym": "ETERNAL",
@@ -458,7 +458,7 @@
      "qty": 40,
      "stop": 346.8,
      "vol": 0.345,
-     "score": 1.782
+     "score": 1.783
     },
     {
      "sym": "ACUTAAS",
@@ -466,7 +466,7 @@
      "qty": 3,
      "stop": 3612.5,
      "vol": 0.46,
-     "score": 1.741
+     "score": 1.742
     },
     {
      "sym": "SHYAMMETL",
@@ -474,7 +474,7 @@
      "qty": 12,
      "stop": 1147.75,
      "vol": 0.296,
-     "score": 1.737
+     "score": 1.738
     },
     {
      "sym": "BOSCHLTD",
@@ -482,7 +482,7 @@
      "qty": 0,
      "stop": 48365.0,
      "vol": 0.312,
-     "score": 1.717
+     "score": 1.718
     },
     {
      "sym": "MCX",
@@ -490,7 +490,7 @@
      "qty": 4,
      "stop": 3490.53,
      "vol": 0.412,
-     "score": 1.696
+     "score": 1.697
     },
     {
      "sym": "LENSKART",
@@ -498,7 +498,7 @@
      "qty": 23,
      "stop": 608.73,
      "vol": 0.338,
-     "score": 1.667
+     "score": 1.668
     },
     {
      "sym": "NYKAA",
@@ -506,7 +506,7 @@
      "qty": 44,
      "stop": 320.02,
      "vol": 0.279,
-     "score": 1.663
+     "score": 1.664
     },
     {
      "sym": "KALYANKJIL",
@@ -530,7 +530,7 @@
      "qty": 8,
      "stop": 1616.02,
      "vol": 0.268,
-     "score": 1.477
+     "score": 1.478
     },
     {
      "sym": "HONASA",
@@ -538,7 +538,7 @@
      "qty": 31,
      "stop": 447.4,
      "vol": 0.338,
-     "score": 1.476
+     "score": 1.477
     }
    ]
   },
@@ -864,7 +864,7 @@
      "qty": 6,
      "stop": 2074.0,
      "vol": 0.189,
-     "score": 2.818
+     "score": 2.82
     },
     {
      "sym": "ATHERENERG",
@@ -880,7 +880,7 @@
      "qty": 8,
      "stop": 1712.07,
      "vol": 0.372,
-     "score": 2.683
+     "score": 2.685
     },
     {
      "sym": "SONACOMS",
@@ -888,7 +888,7 @@
      "qty": 16,
      "stop": 835.21,
      "vol": 0.325,
-     "score": 2.573
+     "score": 2.575
     },
     {
      "sym": "WELSPUNLIV",
@@ -896,7 +896,7 @@
      "qty": 58,
      "stop": 240.97,
      "vol": 0.466,
-     "score": 2.407
+     "score": 2.408
     },
     {
      "sym": "RUBICON",
@@ -912,7 +912,7 @@
      "qty": 7,
      "stop": 1872.21,
      "vol": 0.468,
-     "score": 2.216
+     "score": 2.218
     },
     {
      "sym": "AETHER",
@@ -920,7 +920,7 @@
      "qty": 8,
      "stop": 1637.02,
      "vol": 0.431,
-     "score": 2.194
+     "score": 2.195
     },
     {
      "sym": "NAVINFLUOR",
@@ -928,7 +928,7 @@
      "qty": 1,
      "stop": 9695.1,
      "vol": 0.364,
-     "score": 2.118
+     "score": 2.119
     },
     {
      "sym": "PVRINOX",
@@ -936,7 +936,7 @@
      "qty": 10,
      "stop": 1399.87,
      "vol": 0.328,
-     "score": 2.065
+     "score": 2.066
     },
     {
      "sym": "CRAFTSMAN",
@@ -944,7 +944,7 @@
      "qty": 1,
      "stop": 11565.1,
      "vol": 0.374,
-     "score": 1.912
+     "score": 1.913
     },
     {
      "sym": "FLUOROCHEM",
@@ -952,7 +952,7 @@
      "qty": 2,
      "stop": 4817.46,
      "vol": 0.323,
-     "score": 1.911
+     "score": 1.912
     },
     {
      "sym": "CPPLUS",
@@ -960,7 +960,7 @@
      "qty": 3,
      "stop": 3662.91,
      "vol": 0.429,
-     "score": 1.855
+     "score": 1.854
     },
     {
      "sym": "GLAND",
@@ -968,7 +968,7 @@
      "qty": 5,
      "stop": 2822.42,
      "vol": 0.348,
-     "score": 1.823
+     "score": 1.824
     },
     {
      "sym": "HEGAM",
@@ -976,7 +976,7 @@
      "qty": 46,
      "stop": 307.91,
      "vol": 0.548,
-     "score": 1.806
+     "score": 1.807
     },
     {
      "sym": "ETERNAL",
@@ -984,7 +984,7 @@
      "qty": 40,
      "stop": 346.8,
      "vol": 0.345,
-     "score": 1.782
+     "score": 1.783
     },
     {
      "sym": "ACUTAAS",
@@ -992,7 +992,7 @@
      "qty": 3,
      "stop": 3612.5,
      "vol": 0.46,
-     "score": 1.741
+     "score": 1.742
     },
     {
      "sym": "SHYAMMETL",
@@ -1000,7 +1000,7 @@
      "qty": 12,
      "stop": 1147.75,
      "vol": 0.296,
-     "score": 1.737
+     "score": 1.738
     },
     {
      "sym": "BOSCHLTD",
@@ -1008,7 +1008,7 @@
      "qty": 0,
      "stop": 48365.0,
      "vol": 0.312,
-     "score": 1.717
+     "score": 1.718
     },
     {
      "sym": "MCX",
@@ -1016,7 +1016,7 @@
      "qty": 4,
      "stop": 3490.53,
      "vol": 0.412,
-     "score": 1.696
+     "score": 1.697
     },
     {
      "sym": "LENSKART",
@@ -1024,7 +1024,7 @@
      "qty": 23,
      "stop": 608.73,
      "vol": 0.338,
-     "score": 1.667
+     "score": 1.668
     },
     {
      "sym": "NYKAA",
@@ -1032,7 +1032,7 @@
      "qty": 44,
      "stop": 320.02,
      "vol": 0.279,
-     "score": 1.663
+     "score": 1.664
     },
     {
      "sym": "KALYANKJIL",
@@ -1056,7 +1056,7 @@
      "qty": 8,
      "stop": 1616.02,
      "vol": 0.268,
-     "score": 1.477
+     "score": 1.478
     },
     {
      "sym": "HONASA",
@@ -1064,7 +1064,7 @@
      "qty": 31,
      "stop": 447.4,
      "vol": 0.338,
-     "score": 1.476
+     "score": 1.477
     }
    ]
   }

@@ -7,7 +7,7 @@
   {
    "k": "hi52_vol",
    "name": "New 52-week closing high on 1.5x average volume",
-   "abn": 0.01821,
+   "abn": 0.0182,
    "net": 0.02337,
    "t": 3.04,
    "n": 4154,
@@ -19,7 +19,7 @@
   {
    "k": "rs_hi",
    "name": "Relative strength line vs Nifty at a 1-year high",
-   "abn": 0.01401,
+   "abn": 0.014,
    "net": 0.01917,
    "t": 2.66,
    "n": 2821,
@@ -43,7 +43,7 @@
   {
    "k": "rs3m_10",
    "name": "Beats the Nifty by 10%+ over 3 months, first day",
-   "abn": 0.0099,
+   "abn": 0.00989,
    "net": 0.0169,
    "t": 2.52,
    "n": 3013,
@@ -55,7 +55,7 @@
   {
    "k": "vol2_up",
    "name": "Up day on 2x the 50-day average volume",
-   "abn": 0.00422,
+   "abn": 0.00421,
    "net": 0.01032,
    "t": 1.69,
    "n": 8159,
@@ -69,7 +69,7 @@
   {
    "k": "bb_reenter",
    "name": "Close back inside the lower Bollinger band",
-   "abn": -0.01819,
+   "abn": -0.0182,
    "net": -0.00587,
    "t": -2.28,
    "n": 2475,
@@ -81,19 +81,19 @@
   {
    "k": "xs_mom12_low",
    "name": "Factor: bottom 10% by 12-1 month return (losers)",
-   "abn": -0.01374,
-   "net": -0.00499,
-   "t": -1.93,
-   "n": 571,
-   "in_abn": -0.00423,
-   "in_t": -0.64,
-   "win": 0.37,
+   "abn": -0.01224,
+   "net": -0.00432,
+   "t": -1.72,
+   "n": 525,
+   "in_abn": -0.00587,
+   "in_t": -0.86,
+   "win": 0.398,
    "grade": "avoid"
   },
   {
    "k": "above200_rising",
    "name": "Close above a rising 200-day average, first day",
-   "abn": -0.0112,
+   "abn": -0.01121,
    "net": -0.00281,
    "t": -2.36,
    "n": 1216,
@@ -129,7 +129,7 @@
   {
    "k": "x_sma200",
    "name": "Close crosses above the 200-day average",
-   "abn": -0.00775,
+   "abn": -0.00776,
    "net": 0.00013,
    "t": -1.62,
    "n": 1785,
@@ -141,7 +141,7 @@
   {
    "k": "supertrend_up",
    "name": "Supertrend(10, 3) turns up",
-   "abn": -0.00595,
+   "abn": -0.00596,
    "net": -0.00026,
    "t": -1.62,
    "n": 1530,
@@ -165,7 +165,7 @@
   {
    "k": "obv_x20",
    "name": "OBV crosses above its 20-day EMA",
-   "abn": -0.00358,
+   "abn": -0.00359,
    "net": 0.00516,
    "t": -1.83,
    "n": 6592,
