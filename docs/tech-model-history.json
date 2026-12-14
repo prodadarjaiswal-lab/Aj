@@ -343,5 +343,20 @@
    "gap"
   ],
   "changes": []
+ },
+ {
+  "asof": "2026-12-14",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "don55",
+   "rsnew",
+   "qdrop10",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "changes": []
  }
 ]
