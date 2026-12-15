@@ -358,5 +358,25 @@
    "gap"
   ],
   "changes": []
+ },
+ {
+  "asof": "2026-12-15",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "volbreak",
+   "don55",
+   "macd0",
+   "rsnew",
+   "qdrop10",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "changes": [
+   "now passes in rising markets: Volume breakout above the 20-day high (existing setup)",
+   "now passes in rising markets: MACD crosses above its signal line while above zero"
+  ]
  }
 ]

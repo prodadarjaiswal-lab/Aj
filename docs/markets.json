@@ -1,135 +1,135 @@
 {
- "asof": "2026-12-14 16:21",
+ "asof": "2026-12-15 16:21",
  "source": "Dhan",
  "futures": {
   "GOLD": {
    "name": "Gold (MCX, Rs/10 g)",
    "contract": "GOLD-05FEB2027-FUT",
    "expiry": "2027-02-05",
-   "ltp": 126299.0,
-   "prev": 127688.0,
-   "chg": -0.01088,
-   "oi": 12810,
-   "high": 127350,
-   "low": 126093
+   "ltp": 126560.0,
+   "prev": 125647.0,
+   "chg": 0.00727,
+   "oi": 12859,
+   "high": 126950,
+   "low": 126181
   },
   "SILVER": {
    "name": "Silver (MCX, Rs/kg)",
    "contract": "SILVER-05MAR2027-FUT",
    "expiry": "2027-03-05",
-   "ltp": 150739.0,
-   "prev": 153624.0,
-   "chg": -0.01878,
-   "oi": 18181,
-   "high": 153021,
-   "low": 150055
+   "ltp": 150763.0,
+   "prev": 148409.0,
+   "chg": 0.01586,
+   "oi": 18605,
+   "high": 151099,
+   "low": 149209
   },
   "CRUDEOIL": {
    "name": "Crude oil (MCX, Rs/bbl)",
    "contract": "CRUDEOIL-18DEC2026-FUT",
    "expiry": "2026-12-18",
-   "ltp": 7225.0,
-   "prev": 7146.0,
-   "chg": 0.01106,
-   "oi": 10643,
-   "high": 7248,
-   "low": 7138
+   "ltp": 7079.0,
+   "prev": 7183.0,
+   "chg": -0.01448,
+   "oi": 11295,
+   "high": 7201,
+   "low": 7038
   },
   "NATURALGAS": {
    "name": "Natural gas (MCX, Rs/mmBtu)",
    "contract": "NATURALGAS-28DEC2026-FUT",
    "expiry": "2026-12-28",
-   "ltp": 360.6,
-   "prev": 372.8,
-   "chg": -0.03273,
-   "oi": 24703,
-   "high": 366.9,
-   "low": 358.8
+   "ltp": 358.2,
+   "prev": 358.2,
+   "chg": 0.0,
+   "oi": 21702,
+   "high": 364.6,
+   "low": 355.8
   },
   "COPPER": {
    "name": "Copper (MCX, Rs/kg)",
    "contract": "COPPER-31DEC2026-FUT",
    "expiry": "2026-12-31",
-   "ltp": 1136.25,
-   "prev": 1147.0,
-   "chg": -0.00937,
-   "oi": 8048,
-   "high": 1146.75,
-   "low": 1135
+   "ltp": 1120.65,
+   "prev": 1123.4,
+   "chg": -0.00245,
+   "oi": 7906,
+   "high": 1127.5,
+   "low": 1116.2
   }
  },
  "news": {},
  "movers": [
   {
-   "s": "OLAELEC",
-   "r1": -0.0716,
-   "last": 30.99,
-   "headlines": []
-  },
-  {
-   "s": "SWIGGY",
-   "r1": -0.0599,
-   "last": 204.21,
-   "headlines": []
-  },
-  {
-   "s": "CUPID",
-   "r1": -0.059,
-   "last": 437.75,
-   "headlines": []
-  },
-  {
-   "s": "EMMVEE",
-   "r1": -0.0529,
-   "last": 247.0,
-   "headlines": []
-  },
-  {
-   "s": "COHANCE",
-   "r1": -0.0523,
-   "last": 543.15,
-   "headlines": []
-  },
-  {
-   "s": "UNIONBANK",
-   "r1": -0.0505,
-   "last": 202.56,
-   "headlines": []
-  },
-  {
-   "s": "AVANTIFEED",
-   "r1": 0.1109,
-   "last": 798.7,
-   "headlines": []
-  },
-  {
-   "s": "TATACOMM",
-   "r1": 0.0864,
-   "last": 1884.3,
-   "headlines": []
-  },
-  {
-   "s": "MINDACORP",
-   "r1": 0.0785,
-   "last": 780.6,
-   "headlines": []
-  },
-  {
-   "s": "ENDURANCE",
-   "r1": 0.0771,
-   "last": 2970.4,
-   "headlines": []
-  },
-  {
-   "s": "PARADEEP",
-   "r1": 0.0764,
-   "last": 148.45,
+   "s": "GAIL",
+   "r1": -0.0708,
+   "last": 186.65,
    "headlines": []
   },
   {
    "s": "PATANJALI",
-   "r1": 0.0613,
-   "last": 353.95,
+   "r1": -0.0691,
+   "last": 329.5,
+   "headlines": []
+  },
+  {
+   "s": "NUVOCO",
+   "r1": -0.0562,
+   "last": 332.5,
+   "headlines": []
+  },
+  {
+   "s": "GESHIP",
+   "r1": -0.053,
+   "last": 1553.0,
+   "headlines": []
+  },
+  {
+   "s": "PETRONET",
+   "r1": -0.049,
+   "last": 330.9,
+   "headlines": []
+  },
+  {
+   "s": "BALRAMCHIN",
+   "r1": -0.0484,
+   "last": 661.15,
+   "headlines": []
+  },
+  {
+   "s": "SHRIPISTON",
+   "r1": 0.0814,
+   "last": 4737.9,
+   "headlines": []
+  },
+  {
+   "s": "RKFORGE",
+   "r1": 0.0693,
+   "last": 913.7,
+   "headlines": []
+  },
+  {
+   "s": "SJVN",
+   "r1": 0.0624,
+   "last": 55.2,
+   "headlines": []
+  },
+  {
+   "s": "SWIGGY",
+   "r1": 0.0578,
+   "last": 216.02,
+   "headlines": []
+  },
+  {
+   "s": "AVANTIFEED",
+   "r1": 0.0558,
+   "last": 843.25,
+   "headlines": []
+  },
+  {
+   "s": "JUBLFOOD",
+   "r1": 0.0482,
+   "last": 429.3,
    "headlines": []
   }
  ],
@@ -140,17 +140,17 @@
   "news CURRENCY: /data/newsheadline returned 401: {\"errorType\":\"Invalid_Acces",
   "news GLOBAL: /data/newsheadline returned 401: {\"errorType\":\"Invalid_Acces",
   "news INDIAN_ECONOMY: /data/newsheadline returned 401: {\"errorType\":\"Invalid_Acces",
-  "news OLAELEC: /data/newsheadline returned 401: {\"error",
+  "news GAIL: /data/newsheadline returned 401: {\"error",
+  "news PATANJALI: /data/newsheadline returned 401: {\"error",
+  "news NUVOCO: /data/newsheadline returned 401: {\"error",
+  "news GESHIP: /data/newsheadline returned 401: {\"error",
+  "news PETRONET: /data/newsheadline returned 401: {\"error",
+  "news BALRAMCHIN: /data/newsheadline returned 401: {\"error",
+  "news SHRIPISTON: /data/newsheadline returned 401: {\"error",
+  "news RKFORGE: /data/newsheadline returned 401: {\"error",
+  "news SJVN: /data/newsheadline returned 401: {\"error",
   "news SWIGGY: /data/newsheadline returned 401: {\"error",
-  "news CUPID: /data/newsheadline returned 401: {\"error",
-  "news EMMVEE: /data/newsheadline returned 401: {\"error",
-  "news COHANCE: /data/newsheadline returned 401: {\"error",
-  "news UNIONBANK: /data/newsheadline returned 401: {\"error",
   "news AVANTIFEED: /data/newsheadline returned 401: {\"error",
-  "news TATACOMM: /data/newsheadline returned 401: {\"error",
-  "news MINDACORP: /data/newsheadline returned 401: {\"error",
-  "news ENDURANCE: /data/newsheadline returned 401: {\"error",
-  "news PARADEEP: /data/newsheadline returned 401: {\"error",
-  "news PATANJALI: /data/newsheadline returned 401: {\"error"
+  "news JUBLFOOD: /data/newsheadline returned 401: {\"error"
  ]
 }
