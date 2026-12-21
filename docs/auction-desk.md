@@ -2722,7 +2722,7 @@ Built from Dhan 1-minute bars. **Exact:** VWAP, Initial Balance, TPO profile, si
 - 5-day composite: POC 375.25, value 370.0 to 381.5
 - TPO: POC 382.75, value 379.5 to 384.0; Initial Balance 377.55 to 383.3, extension up; single prints -; excess high, poor low
 
-## Nifty 50 · close 25728.55
+## Nifty 50 · close 25808.1
 - Volume profile (derived): POC 25775.0, value 25650 to 25900; high-volume -, low-volume -
 - VWAP 25760.18 (bands 25689.66 to 25830.7); price is 0.6 sd from VWAP, state: above for 357 min
 - Delta (estimate): cumulative 190530, buy share 0.54
@@ -2731,13 +2731,13 @@ Built from Dhan 1-minute bars. **Exact:** VWAP, Initial Balance, TPO profile, si
 - TPO: POC 25775.0, value 25650 to 25800; Initial Balance 25543.3 to 25716.7, extension up; single prints -; poor high, poor low
 - index: VWAP, volume profile and delta from the NIFTY-Dec2026-FUT future (the index has no volume); market profile from the index
 
-## Nifty Bank · close 63909.6
+## Nifty Bank · close 63985.15
 - Volume profile (derived): POC 64050.0, value 63800 to 64200; high-volume -, low-volume -
 - VWAP 63918.44 (bands 63712.29 to 64124.59); price is 0.71 sd from VWAP, state: above for 137 min
 - Delta (estimate): cumulative -4611, buy share 0.495; divergence bearish: price at the high, estimated buying is not
 - Yesterday's value 63300 to 64000, POC 63750.0. Open was inside value: breakout above yesterday's value
 - 5-day composite: POC 63550.0, value 63500 to 64600
-- TPO: POC 63850.0, value 63600 to 64100; Initial Balance 63229.0 to 63713.65, extension up; single prints -; poor high, poor low
+- TPO: POC 63850.0, value 63400 to 64100; Initial Balance 63229.0 to 63713.65, extension up; single prints -; poor high, poor low
 - index: VWAP, volume profile and delta from the BANKNIFTY-Dec2026-FUT future (the index has no volume); market profile from the index
 
 ## OBEROIRLTY · close 1839.3

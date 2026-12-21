@@ -1,19 +1,18 @@
 # Technical desk · data to 2026-12-18
 
-Back-test: 497 Nifty 500 stocks from 2015-11-23; first years in-sample, from 2024-12-18 out-of-sample. A signal is used only if it beat the average stock in both periods (t >= 2, 100+ cases, better ATR-trade result). Excess = return minus Nifty 50 over 10 trading days after the signal first appears. Re-tested daily.
+Back-test: 497 Nifty 500 stocks from 2015-11-24; first years in-sample, from 2024-12-18 out-of-sample. A signal is used only if it beat the average stock in both periods (t >= 2, 100+ cases, better ATR-trade result). Excess = return minus Nifty 50 over 10 trading days after the signal first appears. Re-tested daily.
 
 ## Signals that passed
 
 | Signal | Market | Cases (last 2y) | Beat Nifty | Avg excess 10d | Typical stock |
 |---|---|---|---|---|---|
-| New 52-week closing high on 1.5x average volume | rising | 1,005 | 53% | +1.31% | +0.11% |
-| Tightest range in 7 days, inside the prior bar, in an uptrend | rising | 3,100 | 51% | +0.62% | +0.11% |
-| Donchian breakout: close above the 55-day high (turtle rule) | rising | 2,523 | 50% | +0.67% | +0.11% |
-| MACD crosses above its signal line while above zero | rising | 1,696 | 48% | +0.41% | +0.11% |
-| Relative strength line at a 1-year high before the price is | rising | 233 | 53% | +1.32% | +0.11% |
-| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | rising | 744 | 53% | +0.83% | +0.11% |
-| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | rising | 2,045 | 51% | +0.95% | +0.11% |
-| Gap up of 3% or more that holds into the close on 2x volume | weak | 289 | 50% | +1.15% | +0.10% |
+| New 52-week closing high on 1.5x average volume | rising | 1,005 | 53% | +1.31% | +0.15% |
+| Tightest range in 7 days, inside the prior bar, in an uptrend | rising | 3,100 | 51% | +0.62% | +0.15% |
+| Donchian breakout: close above the 55-day high (turtle rule) | rising | 2,523 | 50% | +0.67% | +0.15% |
+| Relative strength line at a 1-year high before the price is | rising | 233 | 53% | +1.32% | +0.15% |
+| Proven stock (beat the Nifty by 20%+ over 2 years) falls 10%+ within 10 days | rising | 744 | 53% | +0.83% | +0.15% |
+| Bull flag: up 10%+ over 10 days, then 5 days inside a 5% range (trader-scanner) | rising | 2,045 | 51% | +0.95% | +0.15% |
+| Gap up of 3% or more that holds into the close on 2x volume | weak | 289 | 50% | +1.15% | +0.04% |
 
 ## Signals that failed (do not use for a verdict)
 
@@ -25,6 +24,7 @@ Back-test: 497 Nifty 500 stocks from 2015-11-23; first years in-sample, from 202
 - Accumulation: up-day volume 1.5x down-day volume over 50 days, above the 50-day average
 - Volume breakout above the 20-day high (existing setup)
 - Pullback in an uptrend (existing setup)
+- MACD crosses above its signal line while above zero
 - Bollinger squeeze breakout: band width in its lowest 20% of 6 months, close above the upper band
 - Three down closes in a row while above the 200-day average
 - Closes in the bottom 20% of its day's range while above the 200-day average

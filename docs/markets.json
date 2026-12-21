@@ -1,61 +1,61 @@
 {
- "asof": "2026-12-18 16:22",
+ "asof": "2026-12-18 23:59",
  "source": "Dhan",
  "futures": {
   "GOLD": {
    "name": "Gold (MCX, Rs/10 g)",
    "contract": "GOLD-05FEB2027-FUT",
    "expiry": "2027-02-05",
-   "ltp": 125504.0,
-   "prev": 127073.0,
-   "chg": -0.01235,
-   "oi": 12852,
-   "high": 126198,
-   "low": 125129
+   "ltp": 125271.0,
+   "prev": 125721.0,
+   "chg": -0.00358,
+   "oi": 13145,
+   "high": 125527,
+   "low": 125229
   },
   "SILVER": {
    "name": "Silver (MCX, Rs/kg)",
    "contract": "SILVER-05MAR2027-FUT",
    "expiry": "2027-03-05",
-   "ltp": 150190.0,
-   "prev": 152725.0,
-   "chg": -0.0166,
-   "oi": 17583,
-   "high": 151479,
-   "low": 149600
-  },
-  "CRUDEOIL": {
-   "name": "Crude oil (MCX, Rs/bbl)",
-   "contract": "CRUDEOIL-18DEC2026-FUT",
-   "expiry": "2026-12-18",
-   "ltp": 7418.0,
-   "prev": 7505.0,
-   "chg": -0.01159,
-   "oi": 6054,
-   "high": 7525,
-   "low": 7415
+   "ltp": 150955.0,
+   "prev": 151417.0,
+   "chg": -0.00305,
+   "oi": 17559,
+   "high": 153700,
+   "low": 150950
   },
   "NATURALGAS": {
    "name": "Natural gas (MCX, Rs/mmBtu)",
    "contract": "NATURALGAS-28DEC2026-FUT",
    "expiry": "2026-12-28",
-   "ltp": 333.5,
-   "prev": 334.0,
-   "chg": -0.0015,
-   "oi": 21614,
-   "high": 336.5,
-   "low": 329.3
+   "ltp": 325.5,
+   "prev": 330.6,
+   "chg": -0.01543,
+   "oi": 19166,
+   "high": 327.6,
+   "low": 324.3
+  },
+  "CRUDEOIL": {
+   "name": "Crude oil (MCX, Rs/bbl)",
+   "contract": "CRUDEOIL-19JAN2027-FUT",
+   "expiry": "2027-01-19",
+   "ltp": 7525.0,
+   "prev": 7529.0,
+   "chg": -0.00053,
+   "oi": 7189,
+   "high": 7529,
+   "low": 7513
   },
   "COPPER": {
    "name": "Copper (MCX, Rs/kg)",
    "contract": "COPPER-31DEC2026-FUT",
    "expiry": "2026-12-31",
-   "ltp": 1140.05,
-   "prev": 1144.95,
-   "chg": -0.00428,
-   "oi": 6356,
-   "high": 1144,
-   "low": 1135.5
+   "ltp": 1150.2,
+   "prev": 1144.5,
+   "chg": 0.00498,
+   "oi": 6013,
+   "high": 1152.5,
+   "low": 1148.8
   }
  },
  "news": {},
