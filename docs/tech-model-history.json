@@ -431,5 +431,20 @@
   "changes": [
    "no longer passes in rising markets: MACD crosses above its signal line while above zero"
   ]
+ },
+ {
+  "asof": "2026-12-21",
+  "rising": [
+   "hi52v",
+   "nr7",
+   "don55",
+   "rsnew",
+   "qdrop10",
+   "flag"
+  ],
+  "weak": [
+   "gap"
+  ],
+  "changes": []
  }
 ]

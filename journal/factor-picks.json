@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-21",
  "keep": [],
  "leaning": [
   "mom12_1",
@@ -39,243 +39,243 @@
    "picks": [
     {
      "sym": "STLTECH",
-     "px": 531.85,
+     "px": 536.05,
      "qty": 31,
-     "stop": 452.07,
+     "stop": 455.64,
      "vol": 0.655,
-     "score": 5.881
+     "score": 5.506
     },
     {
      "sym": "CUPID",
-     "px": 442.85,
-     "qty": 37,
-     "stop": 376.42,
-     "vol": 0.58,
-     "score": 3.604
-    },
-    {
-     "sym": "HFCL",
-     "px": 180.08,
-     "qty": 92,
-     "stop": 153.07,
-     "vol": 0.549,
-     "score": 1.955
+     "px": 431.7,
+     "qty": 38,
+     "stop": 366.94,
+     "vol": 0.581,
+     "score": 3.644
     },
     {
      "sym": "ATHERENERG",
-     "px": 2200.1,
+     "px": 2205.0,
      "qty": 7,
-     "stop": 1870.08,
+     "stop": 1874.25,
      "vol": 0.483,
-     "score": 1.941
+     "score": 1.984
+    },
+    {
+     "sym": "HFCL",
+     "px": 175.77,
+     "qty": 94,
+     "stop": 149.4,
+     "vol": 0.549,
+     "score": 1.921
     },
     {
      "sym": "WELCORP",
-     "px": 2333.3,
+     "px": 2362.4,
      "qty": 7,
-     "stop": 1983.31,
+     "stop": 2008.04,
      "vol": 0.47,
-     "score": 1.796
+     "score": 1.804
     },
     {
      "sym": "SANSERA",
-     "px": 5263.6,
+     "px": 5270.6,
      "qty": 3,
-     "stop": 4474.06,
+     "stop": 4480.01,
      "vol": 0.438,
-     "score": 1.683
+     "score": 1.778
     },
     {
      "sym": "RUBICON",
-     "px": 2191.0,
-     "qty": 7,
-     "stop": 1862.35,
-     "vol": 0.439,
-     "score": 1.599
+     "px": 2079.4,
+     "qty": 8,
+     "stop": 1767.49,
+     "vol": 0.442,
+     "score": 1.707
     },
     {
      "sym": "CPPLUS",
-     "px": 4435.8,
+     "px": 4319.9,
      "qty": 3,
-     "stop": 3770.43,
-     "vol": 0.428,
-     "score": 1.567
+     "stop": 3671.91,
+     "vol": 0.429,
+     "score": 1.587
     },
     {
      "sym": "MTARTECH",
-     "px": 7177.5,
+     "px": 7299.0,
      "qty": 2,
-     "stop": 6100.88,
+     "stop": 6204.15,
      "vol": 0.634,
-     "score": 1.541
+     "score": 1.538
     },
     {
      "sym": "ACUTAAS",
-     "px": 4253.6,
+     "px": 4356.1,
      "qty": 3,
-     "stop": 3615.56,
+     "stop": 3702.69,
      "vol": 0.459,
-     "score": 1.405
+     "score": 1.39
     },
     {
      "sym": "LAURUSLABS",
-     "px": 2719.7,
+     "px": 2690.6,
      "qty": 6,
-     "stop": 2311.74,
+     "stop": 2287.01,
      "vol": 0.337,
-     "score": 1.279
-    },
-    {
-     "sym": "HONASA",
-     "px": 572.3,
-     "qty": 29,
-     "stop": 486.45,
-     "vol": 0.335,
-     "score": 1.046
+     "score": 1.278
     },
     {
      "sym": "SYRMA",
-     "px": 1708.5,
-     "qty": 9,
-     "stop": 1452.22,
-     "vol": 0.455,
-     "score": 1.012
+     "px": 1663.0,
+     "qty": 10,
+     "stop": 1413.55,
+     "vol": 0.456,
+     "score": 1.053
+    },
+    {
+     "sym": "HONASA",
+     "px": 559.85,
+     "qty": 29,
+     "stop": 475.87,
+     "vol": 0.336,
+     "score": 1.026
     },
     {
      "sym": "SAILIFE",
-     "px": 2112.3,
+     "px": 2151.5,
      "qty": 7,
-     "stop": 1795.46,
+     "stop": 1828.77,
      "vol": 0.374,
-     "score": 0.979
-    },
-    {
-     "sym": "GLAND",
-     "px": 3349.5,
-     "qty": 4,
-     "stop": 2847.07,
-     "vol": 0.347,
-     "score": 0.909
+     "score": 0.988
     },
     {
      "sym": "AETHER",
-     "px": 2015.6,
+     "px": 2030.4,
      "qty": 8,
-     "stop": 1713.26,
+     "stop": 1725.84,
      "vol": 0.426,
-     "score": 0.888
+     "score": 0.962
     },
     {
-     "sym": "TDPOWERSYS",
-     "px": 628.15,
-     "qty": 26,
-     "stop": 533.93,
-     "vol": 0.57,
-     "score": 0.863
-    },
-    {
-     "sym": "WELSPUNLIV",
-     "px": 290.9,
-     "qty": 57,
-     "stop": 247.26,
-     "vol": 0.461,
-     "score": 0.861
+     "sym": "GLAND",
+     "px": 3289.0,
+     "qty": 5,
+     "stop": 2795.65,
+     "vol": 0.347,
+     "score": 0.962
     },
     {
      "sym": "INOXINDIA",
-     "px": 2675.4,
+     "px": 2683.4,
      "qty": 6,
-     "stop": 2274.09,
+     "stop": 2280.89,
      "vol": 0.462,
-     "score": 0.86
+     "score": 0.865
+    },
+    {
+     "sym": "TDPOWERSYS",
+     "px": 614.0,
+     "qty": 27,
+     "stop": 521.9,
+     "vol": 0.57,
+     "score": 0.857
+    },
+    {
+     "sym": "WELSPUNLIV",
+     "px": 275.35,
+     "qty": 60,
+     "stop": 234.05,
+     "vol": 0.464,
+     "score": 0.843
     },
     {
      "sym": "SONACOMS",
-     "px": 984.2,
+     "px": 985.0,
      "qty": 16,
-     "stop": 836.57,
-     "vol": 0.325,
-     "score": 0.84
-    },
-    {
-     "sym": "MCX",
-     "px": 4140.5,
-     "qty": 4,
-     "stop": 3519.42,
-     "vol": 0.411,
-     "score": 0.821
-    },
-    {
-     "sym": "ACMESOLAR",
-     "px": 405.1,
-     "qty": 41,
-     "stop": 344.34,
-     "vol": 0.389,
-     "score": 0.81
+     "stop": 837.25,
+     "vol": 0.324,
+     "score": 0.832
     },
     {
      "sym": "LENSKART",
-     "px": 729.3,
-     "qty": 22,
-     "stop": 619.9,
-     "vol": 0.336,
-     "score": 0.803
+     "px": 713.0,
+     "qty": 23,
+     "stop": 606.05,
+     "vol": 0.337,
+     "score": 0.827
     },
     {
-     "sym": "DIVISLAB",
-     "px": 12655.0,
-     "qty": 1,
-     "stop": 10756.75,
-     "vol": 0.262,
-     "score": 0.718
+     "sym": "MCX",
+     "px": 4054.2,
+     "qty": 4,
+     "stop": 3446.07,
+     "vol": 0.411,
+     "score": 0.793
+    },
+    {
+     "sym": "ACMESOLAR",
+     "px": 399.95,
+     "qty": 41,
+     "stop": 339.96,
+     "vol": 0.389,
+     "score": 0.792
     },
     {
      "sym": "BBOX",
-     "px": 1101.55,
-     "qty": 15,
-     "stop": 936.32,
-     "vol": 0.506,
-     "score": 0.713
+     "px": 1122.6,
+     "qty": 14,
+     "stop": 954.21,
+     "vol": 0.507,
+     "score": 0.757
     },
     {
-     "sym": "NAVINFLUOR",
-     "px": 12090.0,
+     "sym": "DIVISLAB",
+     "px": 12600.0,
      "qty": 1,
-     "stop": 10276.5,
-     "vol": 0.36,
-     "score": 0.701
+     "stop": 10710.0,
+     "vol": 0.262,
+     "score": 0.739
     },
     {
      "sym": "MAHABANK",
-     "px": 94.0,
-     "qty": 177,
-     "stop": 79.9,
-     "vol": 0.382,
-     "score": 0.671
+     "px": 87.84,
+     "qty": 189,
+     "stop": 74.66,
+     "vol": 0.388,
+     "score": 0.718
     },
     {
-     "sym": "SHYAMMETL",
-     "px": 1283.0,
-     "qty": 12,
-     "stop": 1090.55,
-     "vol": 0.296,
-     "score": 0.658
+     "sym": "CRAFTSMAN",
+     "px": 13025.0,
+     "qty": 1,
+     "stop": 11071.25,
+     "vol": 0.376,
+     "score": 0.7
     },
     {
-     "sym": "EMCURE",
-     "px": 2324.8,
-     "qty": 7,
-     "stop": 1976.08,
-     "vol": 0.336,
-     "score": 0.657
+     "sym": "NAVINFLUOR",
+     "px": 11736.0,
+     "qty": 1,
+     "stop": 9975.6,
+     "vol": 0.361,
+     "score": 0.666
     },
     {
-     "sym": "ANANDRATHI",
-     "px": 2540.0,
-     "qty": 6,
-     "stop": 2159.0,
-     "vol": 0.192,
-     "score": 0.647
+     "sym": "CEMPRO",
+     "px": 1398.9,
+     "qty": 11,
+     "stop": 1189.07,
+     "vol": 0.525,
+     "score": 0.66
+    },
+    {
+     "sym": "GABRIEL",
+     "px": 1477.3,
+     "qty": 11,
+     "stop": 1255.7,
+     "vol": 0.489,
+     "score": 0.638
     }
    ]
   },
@@ -302,243 +302,243 @@
    "picks": [
     {
      "sym": "ATHERENERG",
-     "px": 2200.1,
+     "px": 2205.0,
      "qty": 7,
-     "stop": 1870.08,
+     "stop": 1874.25,
      "vol": 0.483,
      "score": 3.0
     },
     {
      "sym": "CUPID",
-     "px": 442.85,
-     "qty": 37,
-     "stop": 376.42,
-     "vol": 0.58,
+     "px": 431.7,
+     "qty": 38,
+     "stop": 366.94,
+     "vol": 0.581,
      "score": 3.0
     },
     {
      "sym": "LAURUSLABS",
-     "px": 2719.7,
+     "px": 2690.6,
      "qty": 6,
-     "stop": 2311.74,
+     "stop": 2287.01,
      "vol": 0.337,
      "score": 3.0
     },
     {
-     "sym": "ANANDRATHI",
-     "px": 2540.0,
-     "qty": 6,
-     "stop": 2159.0,
-     "vol": 0.192,
-     "score": 2.99
+     "sym": "SAILIFE",
+     "px": 2151.5,
+     "qty": 7,
+     "stop": 1828.77,
+     "vol": 0.374,
+     "score": 3.0
     },
     {
      "sym": "DIVISLAB",
-     "px": 12655.0,
+     "px": 12600.0,
      "qty": 1,
-     "stop": 10756.75,
+     "stop": 10710.0,
      "vol": 0.262,
-     "score": 2.95
+     "score": 2.984
     },
     {
      "sym": "SANSERA",
-     "px": 5263.6,
+     "px": 5270.6,
      "qty": 3,
-     "stop": 4474.06,
+     "stop": 4480.01,
      "vol": 0.438,
-     "score": 2.816
+     "score": 2.824
     },
     {
-     "sym": "SAILIFE",
-     "px": 2112.3,
-     "qty": 7,
-     "stop": 1795.46,
-     "vol": 0.374,
-     "score": 2.811
+     "sym": "ANANDRATHI",
+     "px": 2510.0,
+     "qty": 6,
+     "stop": 2133.5,
+     "vol": 0.191,
+     "score": 2.822
     },
     {
      "sym": "SONACOMS",
-     "px": 984.2,
+     "px": 985.0,
      "qty": 16,
-     "stop": 836.57,
-     "vol": 0.325,
-     "score": 2.592
-    },
-    {
-     "sym": "RUBICON",
-     "px": 2191.0,
-     "qty": 7,
-     "stop": 1862.35,
-     "vol": 0.439,
-     "score": 2.576
-    },
-    {
-     "sym": "WELCORP",
-     "px": 2333.3,
-     "qty": 7,
-     "stop": 1983.31,
-     "vol": 0.47,
-     "score": 2.496
+     "stop": 837.25,
+     "vol": 0.324,
+     "score": 2.607
     },
     {
      "sym": "AETHER",
-     "px": 2015.6,
+     "px": 2030.4,
      "qty": 8,
-     "stop": 1713.26,
+     "stop": 1725.84,
      "vol": 0.426,
-     "score": 2.414
+     "score": 2.56
     },
     {
-     "sym": "NAVINFLUOR",
-     "px": 12090.0,
-     "qty": 1,
-     "stop": 10276.5,
-     "vol": 0.36,
-     "score": 2.339
+     "sym": "WELCORP",
+     "px": 2362.4,
+     "qty": 7,
+     "stop": 2008.04,
+     "vol": 0.47,
+     "score": 2.536
     },
     {
-     "sym": "HONASA",
-     "px": 572.3,
-     "qty": 29,
-     "stop": 486.45,
-     "vol": 0.335,
-     "score": 2.292
+     "sym": "RUBICON",
+     "px": 2079.4,
+     "qty": 8,
+     "stop": 1767.49,
+     "vol": 0.442,
+     "score": 2.381
     },
     {
      "sym": "PVRINOX",
-     "px": 1712.7,
+     "px": 1671.4,
      "qty": 9,
-     "stop": 1455.8,
-     "vol": 0.33,
-     "score": 2.188
+     "stop": 1420.69,
+     "vol": 0.331,
+     "score": 2.177
+    },
+    {
+     "sym": "NAVINFLUOR",
+     "px": 11736.0,
+     "qty": 1,
+     "stop": 9975.6,
+     "vol": 0.361,
+     "score": 2.156
     },
     {
      "sym": "GLAND",
-     "px": 3349.5,
-     "qty": 4,
-     "stop": 2847.07,
+     "px": 3289.0,
+     "qty": 5,
+     "stop": 2795.65,
      "vol": 0.347,
-     "score": 2.135
+     "score": 2.152
     },
     {
-     "sym": "WELSPUNLIV",
-     "px": 290.9,
-     "qty": 57,
-     "stop": 247.26,
-     "vol": 0.461,
-     "score": 2.105
+     "sym": "HONASA",
+     "px": 559.85,
+     "qty": 29,
+     "stop": 475.87,
+     "vol": 0.336,
+     "score": 2.125
     },
     {
      "sym": "GLENMARK",
-     "px": 3246.5,
+     "px": 3290.0,
      "qty": 5,
-     "stop": 2759.53,
+     "stop": 2796.5,
      "vol": 0.298,
-     "score": 2.019
-    },
-    {
-     "sym": "CPPLUS",
-     "px": 4435.8,
-     "qty": 3,
-     "stop": 3770.43,
-     "vol": 0.428,
-     "score": 1.921
+     "score": 2.075
     },
     {
      "sym": "ACUTAAS",
-     "px": 4253.6,
+     "px": 4356.1,
      "qty": 3,
-     "stop": 3615.56,
+     "stop": 3702.69,
      "vol": 0.459,
-     "score": 1.866
+     "score": 1.98
     },
     {
-     "sym": "INOXINDIA",
-     "px": 2675.4,
-     "qty": 6,
-     "stop": 2274.09,
-     "vol": 0.462,
-     "score": 1.834
+     "sym": "WELSPUNLIV",
+     "px": 275.35,
+     "qty": 60,
+     "stop": 234.05,
+     "vol": 0.464,
+     "score": 1.95
     },
     {
      "sym": "PPLPHARMA",
-     "px": 273.77,
-     "qty": 60,
-     "stop": 232.7,
+     "px": 269.74,
+     "qty": 61,
+     "stop": 229.28,
      "vol": 0.387,
-     "score": 1.822
+     "score": 1.845
     },
     {
-     "sym": "LENSKART",
-     "px": 729.3,
-     "qty": 22,
-     "stop": 619.9,
-     "vol": 0.336,
-     "score": 1.811
+     "sym": "CPPLUS",
+     "px": 4319.9,
+     "qty": 3,
+     "stop": 3671.91,
+     "vol": 0.429,
+     "score": 1.833
+    },
+    {
+     "sym": "INOXINDIA",
+     "px": 2683.4,
+     "qty": 6,
+     "stop": 2280.89,
+     "vol": 0.462,
+     "score": 1.81
     },
     {
      "sym": "MCX",
-     "px": 4140.5,
+     "px": 4054.2,
      "qty": 4,
-     "stop": 3519.42,
+     "stop": 3446.07,
      "vol": 0.411,
-     "score": 1.801
-    },
-    {
-     "sym": "AUROPHARMA",
-     "px": 1929.4,
-     "qty": 8,
-     "stop": 1639.99,
-     "vol": 0.266,
-     "score": 1.796
-    },
-    {
-     "sym": "BOSCHLTD",
-     "px": 59100.0,
-     "qty": 0,
-     "stop": 50235.0,
-     "vol": 0.313,
-     "score": 1.769
+     "score": 1.756
     },
     {
      "sym": "FLUOROCHEM",
-     "px": 5607.5,
-     "qty": 2,
-     "stop": 4766.38,
+     "px": 5543.9,
+     "qty": 3,
+     "stop": 4712.31,
      "vol": 0.318,
-     "score": 1.716
+     "score": 1.75
     },
     {
-     "sym": "HEGAM",
-     "px": 362.1,
-     "qty": 46,
-     "stop": 307.79,
-     "vol": 0.552,
-     "score": 1.698
+     "sym": "AUROPHARMA",
+     "px": 1939.2,
+     "qty": 8,
+     "stop": 1648.32,
+     "vol": 0.266,
+     "score": 1.74
+    },
+    {
+     "sym": "LENSKART",
+     "px": 713.0,
+     "qty": 23,
+     "stop": 606.05,
+     "vol": 0.337,
+     "score": 1.736
     },
     {
      "sym": "RKFORGE",
-     "px": 924.7,
+     "px": 908.05,
      "qty": 18,
-     "stop": 786.0,
+     "stop": 771.84,
      "vol": 0.403,
-     "score": 1.697
+     "score": 1.716
     },
     {
-     "sym": "CRAFTSMAN",
-     "px": 13348.0,
-     "qty": 1,
-     "stop": 11345.8,
-     "vol": 0.375,
-     "score": 1.656
+     "sym": "SHYAMMETL",
+     "px": 1293.6,
+     "qty": 12,
+     "stop": 1099.56,
+     "vol": 0.296,
+     "score": 1.638
     },
     {
-     "sym": "ETERNAL",
-     "px": 410.25,
-     "qty": 40,
-     "stop": 348.71,
-     "vol": 0.342,
-     "score": 1.599
+     "sym": "HEGAM",
+     "px": 345.8,
+     "qty": 48,
+     "stop": 293.93,
+     "vol": 0.555,
+     "score": 1.634
+    },
+    {
+     "sym": "BOSCHLTD",
+     "px": 56600.0,
+     "qty": 0,
+     "stop": 48110.0,
+     "vol": 0.316,
+     "score": 1.605
+    },
+    {
+     "sym": "CYIENT",
+     "px": 1464.8,
+     "qty": 11,
+     "stop": 1245.08,
+     "vol": 0.379,
+     "score": 1.571
     }
    ]
   },
@@ -565,243 +565,243 @@
    "picks": [
     {
      "sym": "STLTECH",
-     "px": 531.85,
+     "px": 536.05,
      "qty": 31,
-     "stop": 452.07,
+     "stop": 455.64,
      "vol": 0.655,
-     "score": 3.463
+     "score": 3.356
     },
     {
      "sym": "CUPID",
-     "px": 442.85,
-     "qty": 37,
-     "stop": 376.42,
-     "vol": 0.58,
-     "score": 3.088
-    },
-    {
-     "sym": "ANANDRATHI",
-     "px": 2540.0,
-     "qty": 6,
-     "stop": 2159.0,
-     "vol": 0.192,
-     "score": 2.956
+     "px": 431.7,
+     "qty": 38,
+     "stop": 366.94,
+     "vol": 0.581,
+     "score": 3.096
     },
     {
      "sym": "LAURUSLABS",
-     "px": 2719.7,
+     "px": 2690.6,
      "qty": 6,
-     "stop": 2311.74,
+     "stop": 2287.01,
      "vol": 0.337,
-     "score": 2.942
+     "score": 2.926
     },
     {
      "sym": "SANSERA",
-     "px": 5263.6,
+     "px": 5270.6,
      "qty": 3,
-     "stop": 4474.06,
+     "stop": 4480.01,
      "vol": 0.438,
-     "score": 2.766
+     "score": 2.832
     },
     {
-     "sym": "WELCORP",
-     "px": 2333.3,
-     "qty": 7,
-     "stop": 1983.31,
-     "vol": 0.47,
-     "score": 2.594
+     "sym": "ANANDRATHI",
+     "px": 2510.0,
+     "qty": 6,
+     "stop": 2133.5,
+     "vol": 0.191,
+     "score": 2.829
     },
     {
      "sym": "ATHERENERG",
-     "px": 2200.1,
+     "px": 2205.0,
      "qty": 7,
-     "stop": 1870.08,
+     "stop": 1874.25,
      "vol": 0.483,
-     "score": 2.583
+     "score": 2.61
     },
     {
-     "sym": "HONASA",
-     "px": 572.3,
-     "qty": 29,
-     "stop": 486.45,
-     "vol": 0.335,
-     "score": 2.56
-    },
-    {
-     "sym": "CPPLUS",
-     "px": 4435.8,
-     "qty": 3,
-     "stop": 3770.43,
-     "vol": 0.428,
-     "score": 2.554
+     "sym": "WELCORP",
+     "px": 2362.4,
+     "qty": 7,
+     "stop": 2008.04,
+     "vol": 0.47,
+     "score": 2.591
     },
     {
      "sym": "RUBICON",
-     "px": 2191.0,
-     "qty": 7,
-     "stop": 1862.35,
-     "vol": 0.439,
-     "score": 2.494
+     "px": 2079.4,
+     "qty": 8,
+     "stop": 1767.49,
+     "vol": 0.442,
+     "score": 2.582
+    },
+    {
+     "sym": "CPPLUS",
+     "px": 4319.9,
+     "qty": 3,
+     "stop": 3671.91,
+     "vol": 0.429,
+     "score": 2.566
+    },
+    {
+     "sym": "HONASA",
+     "px": 559.85,
+     "qty": 29,
+     "stop": 475.87,
+     "vol": 0.336,
+     "score": 2.516
     },
     {
      "sym": "DIVISLAB",
-     "px": 12655.0,
+     "px": 12600.0,
      "qty": 1,
-     "stop": 10756.75,
+     "stop": 10710.0,
      "vol": 0.262,
-     "score": 2.472
+     "score": 2.512
     },
     {
      "sym": "SONACOMS",
-     "px": 984.2,
+     "px": 985.0,
      "qty": 16,
-     "stop": 836.57,
-     "vol": 0.325,
-     "score": 2.444
+     "stop": 837.25,
+     "vol": 0.324,
+     "score": 2.407
     },
     {
      "sym": "HFCL",
-     "px": 180.08,
-     "qty": 92,
-     "stop": 153.07,
+     "px": 175.77,
+     "qty": 94,
+     "stop": 149.4,
      "vol": 0.549,
-     "score": 2.421
-    },
-    {
-     "sym": "ACUTAAS",
-     "px": 4253.6,
-     "qty": 3,
-     "stop": 3615.56,
-     "vol": 0.459,
-     "score": 2.258
-    },
-    {
-     "sym": "SAILIFE",
-     "px": 2112.3,
-     "qty": 7,
-     "stop": 1795.46,
-     "vol": 0.374,
-     "score": 2.204
-    },
-    {
-     "sym": "SHYAMMETL",
-     "px": 1283.0,
-     "qty": 12,
-     "stop": 1090.55,
-     "vol": 0.296,
-     "score": 2.197
+     "score": 2.385
     },
     {
      "sym": "GLAND",
-     "px": 3349.5,
-     "qty": 4,
-     "stop": 2847.07,
+     "px": 3289.0,
+     "qty": 5,
+     "stop": 2795.65,
      "vol": 0.347,
-     "score": 2.16
+     "score": 2.234
     },
     {
-     "sym": "LENSKART",
-     "px": 729.3,
-     "qty": 22,
-     "stop": 619.9,
-     "vol": 0.336,
-     "score": 2.036
+     "sym": "ACUTAAS",
+     "px": 4356.1,
+     "qty": 3,
+     "stop": 3702.69,
+     "vol": 0.459,
+     "score": 2.232
+    },
+    {
+     "sym": "SAILIFE",
+     "px": 2151.5,
+     "qty": 7,
+     "stop": 1828.77,
+     "vol": 0.374,
+     "score": 2.205
     },
     {
      "sym": "MAHABANK",
-     "px": 94.0,
-     "qty": 177,
-     "stop": 79.9,
-     "vol": 0.382,
-     "score": 2.035
+     "px": 87.84,
+     "qty": 189,
+     "stop": 74.66,
+     "vol": 0.388,
+     "score": 2.107
+    },
+    {
+     "sym": "LENSKART",
+     "px": 713.0,
+     "qty": 23,
+     "stop": 606.05,
+     "vol": 0.337,
+     "score": 2.067
+    },
+    {
+     "sym": "SHYAMMETL",
+     "px": 1293.6,
+     "qty": 12,
+     "stop": 1099.56,
+     "vol": 0.296,
+     "score": 2.063
     },
     {
      "sym": "SYRMA",
-     "px": 1708.5,
-     "qty": 9,
-     "stop": 1452.22,
-     "vol": 0.455,
-     "score": 1.955
-    },
-    {
-     "sym": "MTARTECH",
-     "px": 7177.5,
-     "qty": 2,
-     "stop": 6100.88,
-     "vol": 0.634,
-     "score": 1.932
-    },
-    {
-     "sym": "MCX",
-     "px": 4140.5,
-     "qty": 4,
-     "stop": 3519.42,
-     "vol": 0.411,
-     "score": 1.879
-    },
-    {
-     "sym": "AUROPHARMA",
-     "px": 1929.4,
-     "qty": 8,
-     "stop": 1639.99,
-     "vol": 0.266,
-     "score": 1.863
-    },
-    {
-     "sym": "PVRINOX",
-     "px": 1712.7,
-     "qty": 9,
-     "stop": 1455.8,
-     "vol": 0.33,
-     "score": 1.846
+     "px": 1663.0,
+     "qty": 10,
+     "stop": 1413.55,
+     "vol": 0.456,
+     "score": 1.991
     },
     {
      "sym": "AETHER",
-     "px": 2015.6,
+     "px": 2030.4,
      "qty": 8,
-     "stop": 1713.26,
+     "stop": 1725.84,
      "vol": 0.426,
-     "score": 1.837
+     "score": 1.925
+    },
+    {
+     "sym": "MTARTECH",
+     "px": 7299.0,
+     "qty": 2,
+     "stop": 6204.15,
+     "vol": 0.634,
+     "score": 1.921
+    },
+    {
+     "sym": "MCX",
+     "px": 4054.2,
+     "qty": 4,
+     "stop": 3446.07,
+     "vol": 0.411,
+     "score": 1.824
+    },
+    {
+     "sym": "PVRINOX",
+     "px": 1671.4,
+     "qty": 9,
+     "stop": 1420.69,
+     "vol": 0.331,
+     "score": 1.808
+    },
+    {
+     "sym": "AUROPHARMA",
+     "px": 1939.2,
+     "qty": 8,
+     "stop": 1648.32,
+     "vol": 0.266,
+     "score": 1.8
+    },
+    {
+     "sym": "CRAFTSMAN",
+     "px": 13025.0,
+     "qty": 1,
+     "stop": 11071.25,
+     "vol": 0.376,
+     "score": 1.781
     },
     {
      "sym": "NAVINFLUOR",
-     "px": 12090.0,
+     "px": 11736.0,
      "qty": 1,
-     "stop": 10276.5,
-     "vol": 0.36,
-     "score": 1.811
-    },
-    {
-     "sym": "EMCURE",
-     "px": 2324.8,
-     "qty": 7,
-     "stop": 1976.08,
-     "vol": 0.336,
-     "score": 1.783
+     "stop": 9975.6,
+     "vol": 0.361,
+     "score": 1.735
     },
     {
      "sym": "ACMESOLAR",
-     "px": 405.1,
+     "px": 399.95,
      "qty": 41,
-     "stop": 344.34,
+     "stop": 339.96,
      "vol": 0.389,
-     "score": 1.758
-    },
-    {
-     "sym": "WELSPUNLIV",
-     "px": 290.9,
-     "qty": 57,
-     "stop": 247.26,
-     "vol": 0.461,
      "score": 1.729
     },
     {
-     "sym": "KARURVYSYA",
-     "px": 331.4,
-     "qty": 50,
-     "stop": 281.69,
-     "vol": 0.389,
-     "score": 1.708
+     "sym": "EMCURE",
+     "px": 2216.2,
+     "qty": 7,
+     "stop": 1883.77,
+     "vol": 0.339,
+     "score": 1.724
+    },
+    {
+     "sym": "NYKAA",
+     "px": 383.65,
+     "qty": 43,
+     "stop": 326.1,
+     "vol": 0.279,
+     "score": 1.692
     }
    ]
   },
@@ -828,243 +828,243 @@
    "picks": [
     {
      "sym": "ATHERENERG",
-     "px": 2200.1,
+     "px": 2205.0,
      "qty": 7,
-     "stop": 1870.08,
+     "stop": 1874.25,
      "vol": 0.483,
      "score": 3.0
     },
     {
      "sym": "CUPID",
-     "px": 442.85,
-     "qty": 37,
-     "stop": 376.42,
-     "vol": 0.58,
+     "px": 431.7,
+     "qty": 38,
+     "stop": 366.94,
+     "vol": 0.581,
      "score": 3.0
     },
     {
      "sym": "LAURUSLABS",
-     "px": 2719.7,
+     "px": 2690.6,
      "qty": 6,
-     "stop": 2311.74,
+     "stop": 2287.01,
      "vol": 0.337,
      "score": 3.0
     },
     {
-     "sym": "ANANDRATHI",
-     "px": 2540.0,
-     "qty": 6,
-     "stop": 2159.0,
-     "vol": 0.192,
-     "score": 2.99
+     "sym": "SAILIFE",
+     "px": 2151.5,
+     "qty": 7,
+     "stop": 1828.77,
+     "vol": 0.374,
+     "score": 3.0
     },
     {
      "sym": "DIVISLAB",
-     "px": 12655.0,
+     "px": 12600.0,
      "qty": 1,
-     "stop": 10756.75,
+     "stop": 10710.0,
      "vol": 0.262,
-     "score": 2.95
+     "score": 2.984
     },
     {
      "sym": "SANSERA",
-     "px": 5263.6,
+     "px": 5270.6,
      "qty": 3,
-     "stop": 4474.06,
+     "stop": 4480.01,
      "vol": 0.438,
-     "score": 2.816
+     "score": 2.824
     },
     {
-     "sym": "SAILIFE",
-     "px": 2112.3,
-     "qty": 7,
-     "stop": 1795.46,
-     "vol": 0.374,
-     "score": 2.811
+     "sym": "ANANDRATHI",
+     "px": 2510.0,
+     "qty": 6,
+     "stop": 2133.5,
+     "vol": 0.191,
+     "score": 2.822
     },
     {
      "sym": "SONACOMS",
-     "px": 984.2,
+     "px": 985.0,
      "qty": 16,
-     "stop": 836.57,
-     "vol": 0.325,
-     "score": 2.592
-    },
-    {
-     "sym": "RUBICON",
-     "px": 2191.0,
-     "qty": 7,
-     "stop": 1862.35,
-     "vol": 0.439,
-     "score": 2.576
-    },
-    {
-     "sym": "WELCORP",
-     "px": 2333.3,
-     "qty": 7,
-     "stop": 1983.31,
-     "vol": 0.47,
-     "score": 2.496
+     "stop": 837.25,
+     "vol": 0.324,
+     "score": 2.607
     },
     {
      "sym": "AETHER",
-     "px": 2015.6,
+     "px": 2030.4,
      "qty": 8,
-     "stop": 1713.26,
+     "stop": 1725.84,
      "vol": 0.426,
-     "score": 2.414
+     "score": 2.56
     },
     {
-     "sym": "NAVINFLUOR",
-     "px": 12090.0,
-     "qty": 1,
-     "stop": 10276.5,
-     "vol": 0.36,
-     "score": 2.339
+     "sym": "WELCORP",
+     "px": 2362.4,
+     "qty": 7,
+     "stop": 2008.04,
+     "vol": 0.47,
+     "score": 2.536
     },
     {
-     "sym": "HONASA",
-     "px": 572.3,
-     "qty": 29,
-     "stop": 486.45,
-     "vol": 0.335,
-     "score": 2.292
+     "sym": "RUBICON",
+     "px": 2079.4,
+     "qty": 8,
+     "stop": 1767.49,
+     "vol": 0.442,
+     "score": 2.381
     },
     {
      "sym": "PVRINOX",
-     "px": 1712.7,
+     "px": 1671.4,
      "qty": 9,
-     "stop": 1455.8,
-     "vol": 0.33,
-     "score": 2.188
+     "stop": 1420.69,
+     "vol": 0.331,
+     "score": 2.177
+    },
+    {
+     "sym": "NAVINFLUOR",
+     "px": 11736.0,
+     "qty": 1,
+     "stop": 9975.6,
+     "vol": 0.361,
+     "score": 2.156
     },
     {
      "sym": "GLAND",
-     "px": 3349.5,
-     "qty": 4,
-     "stop": 2847.07,
+     "px": 3289.0,
+     "qty": 5,
+     "stop": 2795.65,
      "vol": 0.347,
-     "score": 2.135
+     "score": 2.152
     },
     {
-     "sym": "WELSPUNLIV",
-     "px": 290.9,
-     "qty": 57,
-     "stop": 247.26,
-     "vol": 0.461,
-     "score": 2.105
+     "sym": "HONASA",
+     "px": 559.85,
+     "qty": 29,
+     "stop": 475.87,
+     "vol": 0.336,
+     "score": 2.125
     },
     {
      "sym": "GLENMARK",
-     "px": 3246.5,
+     "px": 3290.0,
      "qty": 5,
-     "stop": 2759.53,
+     "stop": 2796.5,
      "vol": 0.298,
-     "score": 2.019
-    },
-    {
-     "sym": "CPPLUS",
-     "px": 4435.8,
-     "qty": 3,
-     "stop": 3770.43,
-     "vol": 0.428,
-     "score": 1.921
+     "score": 2.075
     },
     {
      "sym": "ACUTAAS",
-     "px": 4253.6,
+     "px": 4356.1,
      "qty": 3,
-     "stop": 3615.56,
+     "stop": 3702.69,
      "vol": 0.459,
-     "score": 1.866
+     "score": 1.98
     },
     {
-     "sym": "INOXINDIA",
-     "px": 2675.4,
-     "qty": 6,
-     "stop": 2274.09,
-     "vol": 0.462,
-     "score": 1.834
+     "sym": "WELSPUNLIV",
+     "px": 275.35,
+     "qty": 60,
+     "stop": 234.05,
+     "vol": 0.464,
+     "score": 1.95
     },
     {
      "sym": "PPLPHARMA",
-     "px": 273.77,
-     "qty": 60,
-     "stop": 232.7,
+     "px": 269.74,
+     "qty": 61,
+     "stop": 229.28,
      "vol": 0.387,
-     "score": 1.822
+     "score": 1.845
     },
     {
-     "sym": "LENSKART",
-     "px": 729.3,
-     "qty": 22,
-     "stop": 619.9,
-     "vol": 0.336,
-     "score": 1.811
+     "sym": "CPPLUS",
+     "px": 4319.9,
+     "qty": 3,
+     "stop": 3671.91,
+     "vol": 0.429,
+     "score": 1.833
+    },
+    {
+     "sym": "INOXINDIA",
+     "px": 2683.4,
+     "qty": 6,
+     "stop": 2280.89,
+     "vol": 0.462,
+     "score": 1.81
     },
     {
      "sym": "MCX",
-     "px": 4140.5,
+     "px": 4054.2,
      "qty": 4,
-     "stop": 3519.42,
+     "stop": 3446.07,
      "vol": 0.411,
-     "score": 1.801
-    },
-    {
-     "sym": "AUROPHARMA",
-     "px": 1929.4,
-     "qty": 8,
-     "stop": 1639.99,
-     "vol": 0.266,
-     "score": 1.796
-    },
-    {
-     "sym": "BOSCHLTD",
-     "px": 59100.0,
-     "qty": 0,
-     "stop": 50235.0,
-     "vol": 0.313,
-     "score": 1.769
+     "score": 1.756
     },
     {
      "sym": "FLUOROCHEM",
-     "px": 5607.5,
-     "qty": 2,
-     "stop": 4766.38,
+     "px": 5543.9,
+     "qty": 3,
+     "stop": 4712.31,
      "vol": 0.318,
-     "score": 1.716
+     "score": 1.75
     },
     {
-     "sym": "HEGAM",
-     "px": 362.1,
-     "qty": 46,
-     "stop": 307.79,
-     "vol": 0.552,
-     "score": 1.698
+     "sym": "AUROPHARMA",
+     "px": 1939.2,
+     "qty": 8,
+     "stop": 1648.32,
+     "vol": 0.266,
+     "score": 1.74
+    },
+    {
+     "sym": "LENSKART",
+     "px": 713.0,
+     "qty": 23,
+     "stop": 606.05,
+     "vol": 0.337,
+     "score": 1.736
     },
     {
      "sym": "RKFORGE",
-     "px": 924.7,
+     "px": 908.05,
      "qty": 18,
-     "stop": 786.0,
+     "stop": 771.84,
      "vol": 0.403,
-     "score": 1.697
+     "score": 1.716
     },
     {
-     "sym": "CRAFTSMAN",
-     "px": 13348.0,
-     "qty": 1,
-     "stop": 11345.8,
-     "vol": 0.375,
-     "score": 1.656
+     "sym": "SHYAMMETL",
+     "px": 1293.6,
+     "qty": 12,
+     "stop": 1099.56,
+     "vol": 0.296,
+     "score": 1.638
     },
     {
-     "sym": "ETERNAL",
-     "px": 410.25,
-     "qty": 40,
-     "stop": 348.71,
-     "vol": 0.342,
-     "score": 1.599
+     "sym": "HEGAM",
+     "px": 345.8,
+     "qty": 48,
+     "stop": 293.93,
+     "vol": 0.555,
+     "score": 1.634
+    },
+    {
+     "sym": "BOSCHLTD",
+     "px": 56600.0,
+     "qty": 0,
+     "stop": 48110.0,
+     "vol": 0.316,
+     "score": 1.605
+    },
+    {
+     "sym": "CYIENT",
+     "px": 1464.8,
+     "qty": 11,
+     "stop": 1245.08,
+     "vol": 0.379,
+     "score": 1.571
     }
    ]
   }
