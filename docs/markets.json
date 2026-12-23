@@ -1,135 +1,135 @@
 {
- "asof": "2026-12-22 16:22",
+ "asof": "2026-12-23 16:21",
  "source": "Dhan",
  "futures": {
   "GOLD": {
    "name": "Gold (MCX, Rs/10 g)",
    "contract": "GOLD-05FEB2027-FUT",
    "expiry": "2027-02-05",
-   "ltp": 123880.0,
-   "prev": 124587.0,
-   "chg": -0.00567,
-   "oi": 13200,
-   "high": 124886,
-   "low": 123532
+   "ltp": 124305.0,
+   "prev": 123942.0,
+   "chg": 0.00293,
+   "oi": 13124,
+   "high": 124721,
+   "low": 123701
   },
   "SILVER": {
    "name": "Silver (MCX, Rs/kg)",
    "contract": "SILVER-05MAR2027-FUT",
    "expiry": "2027-03-05",
-   "ltp": 146289.0,
-   "prev": 148818.0,
-   "chg": -0.01699,
-   "oi": 19187,
-   "high": 148792,
-   "low": 145900
+   "ltp": 147086.0,
+   "prev": 146260.0,
+   "chg": 0.00565,
+   "oi": 19386,
+   "high": 147284,
+   "low": 145381
   },
   "NATURALGAS": {
    "name": "Natural gas (MCX, Rs/mmBtu)",
    "contract": "NATURALGAS-28DEC2026-FUT",
    "expiry": "2026-12-28",
-   "ltp": 333.0,
-   "prev": 324.8,
-   "chg": 0.02525,
-   "oi": 16232,
-   "high": 339.1,
-   "low": 323.5
+   "ltp": 327.2,
+   "prev": 332.0,
+   "chg": -0.01446,
+   "oi": 15058,
+   "high": 331.5,
+   "low": 324.4
   },
   "CRUDEOIL": {
    "name": "Crude oil (MCX, Rs/bbl)",
    "contract": "CRUDEOIL-19JAN2027-FUT",
    "expiry": "2027-01-19",
-   "ltp": 7680.0,
-   "prev": 7541.0,
-   "chg": 0.01843,
-   "oi": 8173,
-   "high": 7716,
-   "low": 7544
+   "ltp": 7579.0,
+   "prev": 7848.0,
+   "chg": -0.03428,
+   "oi": 7276,
+   "high": 7843,
+   "low": 7558
   },
   "COPPER": {
    "name": "Copper (MCX, Rs/kg)",
    "contract": "COPPER-31DEC2026-FUT",
    "expiry": "2026-12-31",
-   "ltp": 1142.95,
-   "prev": 1149.4,
-   "chg": -0.00561,
-   "oi": 5685,
-   "high": 1151.5,
-   "low": 1142
+   "ltp": 1146.25,
+   "prev": 1146.9,
+   "chg": -0.00057,
+   "oi": 5362,
+   "high": 1148.3,
+   "low": 1141.6
   }
  },
  "news": {},
  "movers": [
   {
-   "s": "CGCL",
-   "r1": -0.1649,
-   "last": 199.04,
-   "headlines": []
-  },
-  {
-   "s": "CUPID",
-   "r1": -0.0667,
-   "last": 402.9,
-   "headlines": []
-  },
-  {
-   "s": "ANURAS",
-   "r1": -0.0626,
-   "last": 1350.5,
-   "headlines": []
-  },
-  {
-   "s": "BLS",
-   "r1": -0.0577,
-   "last": 277.44,
-   "headlines": []
-  },
-  {
-   "s": "WELSPUNLIV",
-   "r1": -0.0514,
-   "last": 261.2,
-   "headlines": []
-  },
-  {
-   "s": "AARTIIND",
-   "r1": -0.0504,
-   "last": 437.35,
-   "headlines": []
-  },
-  {
-   "s": "SJVN",
-   "r1": 0.1998,
-   "last": 63.82,
-   "headlines": []
-  },
-  {
    "s": "SCI",
-   "r1": 0.1287,
-   "last": 232.86,
+   "r1": -0.0616,
+   "last": 218.51,
    "headlines": []
   },
   {
-   "s": "LAURUSLABS",
-   "r1": 0.063,
-   "last": 2860.0,
+   "s": "CONCORDBIO",
+   "r1": -0.0398,
+   "last": 557.45,
    "headlines": []
   },
   {
-   "s": "REDINGTON",
-   "r1": 0.047,
-   "last": 321.05,
+   "s": "BLUESTARCO",
+   "r1": -0.0358,
+   "last": 1637.2,
    "headlines": []
   },
   {
-   "s": "LTTS",
-   "r1": 0.0446,
-   "last": 4709.8,
+   "s": "DOMS",
+   "r1": -0.0343,
+   "last": 2330.9,
    "headlines": []
   },
   {
-   "s": "BHARATCOAL",
-   "r1": 0.0421,
-   "last": 29.43,
+   "s": "BBOX",
+   "r1": -0.0326,
+   "last": 1083.6,
+   "headlines": []
+  },
+  {
+   "s": "CHOICEIN",
+   "r1": -0.0314,
+   "last": 367.6,
+   "headlines": []
+  },
+  {
+   "s": "JBMA",
+   "r1": 0.1999,
+   "last": 492.45,
+   "headlines": []
+  },
+  {
+   "s": "BOSCHLTD",
+   "r1": 0.1948,
+   "last": 3270.0,
+   "headlines": []
+  },
+  {
+   "s": "OLECTRA",
+   "r1": 0.148,
+   "last": 1029.4,
+   "headlines": []
+  },
+  {
+   "s": "CGCL",
+   "r1": 0.1342,
+   "last": 225.76,
+   "headlines": []
+  },
+  {
+   "s": "MANAPPURAM",
+   "r1": 0.078,
+   "last": 257.65,
+   "headlines": []
+  },
+  {
+   "s": "MAHABANK",
+   "r1": 0.0655,
+   "last": 89.9,
    "headlines": []
   }
  ],
@@ -140,17 +140,17 @@
   "news CURRENCY: /data/newsheadline returned 401: {\"errorType\":\"Invalid_Acces",
   "news GLOBAL: /data/newsheadline returned 401: {\"errorType\":\"Invalid_Acces",
   "news INDIAN_ECONOMY: /data/newsheadline returned 401: {\"errorType\":\"Invalid_Acces",
-  "news CGCL: /data/newsheadline returned 401: {\"error",
-  "news CUPID: /data/newsheadline returned 401: {\"error",
-  "news ANURAS: /data/newsheadline returned 401: {\"error",
-  "news BLS: /data/newsheadline returned 401: {\"error",
-  "news WELSPUNLIV: /data/newsheadline returned 401: {\"error",
-  "news AARTIIND: /data/newsheadline returned 401: {\"error",
-  "news SJVN: /data/newsheadline returned 401: {\"error",
   "news SCI: /data/newsheadline returned 401: {\"error",
-  "news LAURUSLABS: /data/newsheadline returned 401: {\"error",
-  "news REDINGTON: /data/newsheadline returned 401: {\"error",
-  "news LTTS: /data/newsheadline returned 401: {\"error",
-  "news BHARATCOAL: /data/newsheadline returned 401: {\"error"
+  "news CONCORDBIO: /data/newsheadline returned 401: {\"error",
+  "news BLUESTARCO: /data/newsheadline returned 401: {\"error",
+  "news DOMS: /data/newsheadline returned 401: {\"error",
+  "news BBOX: /data/newsheadline returned 401: {\"error",
+  "news CHOICEIN: /data/newsheadline returned 401: {\"error",
+  "news JBMA: /data/newsheadline returned 401: {\"error",
+  "news BOSCHLTD: /data/newsheadline returned 401: {\"error",
+  "news OLECTRA: /data/newsheadline returned 401: {\"error",
+  "news CGCL: /data/newsheadline returned 401: {\"error",
+  "news MANAPPURAM: /data/newsheadline returned 401: {\"error",
+  "news MAHABANK: /data/newsheadline returned 401: {\"error"
  ]
 }
