@@ -1,6 +1,6 @@
-# Weekly re-test of every idea (2015-12-24 to 2026-12-22, 575 weeks)
+# Weekly re-test of every idea (2015-12-24 to 2026-12-23, 575 weeks)
 
-Market type on weekly candles: **Rising market**. Out of sample from 2023-12-23. 0 of 25 hold after the many-ideas correction.
+Market type on weekly candles: **Rising market**. Out of sample from 2023-12-24. 0 of 25 hold after the many-ideas correction.
 
 | Idea | Verdict | Before: avg / right | Out of sample: avg / right | Months OOS | Daily verdict |
 |---|---|---|---|---|---|
@@ -12,22 +12,22 @@ Market type on weekly candles: **Rising market**. Out of sample from 2023-12-23.
 | After a sharp weekly rise the Nifty gives some back | UNPROVEN | +1.22% / 36% | +0.92% / 29% | 7 | UNPROVEN |
 | Last month's worst sector bounces | FAILS | +0.35% / 49% | -2.12% / 29% | 35 | UNPROVEN |
 | The strongest sector keeps winning | FAILS | -0.14% / 47% | -0.27% / 45% | 35 | UNPROVEN |
-| A sector that lagged for a year catches up ('IT is cheap') | FAILS | +0.88% / 41% | -2.23% / 48% | 27 | FAILS |
-| Sector vs Nifty spread snaps back (weekly) | FAILS | -0.16% / 51% | -0.15% / 43% | 32 | FAILS |
+| A sector that lagged for a year catches up ('IT is cheap') | FAILS | +0.88% / 41% | -2.30% / 48% | 27 | FAILS |
+| Sector vs Nifty spread snaps back (weekly) | FAILS | -0.16% / 51% | -0.17% / 42% | 32 | FAILS |
 | Long Bank Nifty, short Nifty in a slow market (weekly) | UNPROVEN | +0.74% / 59% | +0.18% / 54% | 12 | UNPROVEN |
 | Monthly Nifty iron condor, 2-sigma wings | FAILS | +0.66% / 79% | -0.11% / 76% | 35 | UNPROVEN |
 | Narrow Nifty iron condor, wings 100 points | FAILS | -4.27% / 76% | -17.43% / 71% | 35 | FAILS |
 | Nifty 50: Hold only above the 40-week average (Faber's 10-month rule) | FAILS | -0.38% / 10% | -0.00% / 19% | 36 | FAILS |
 | Nifty 50: Buy a 26-week high, sell a 13-week low (weekly breakout) | UNPROVEN | -0.42% / 21% | +0.10% / 25% | 36 | FAILS |
-| Nifty 50: Buy when weekly RSI(2) is under 10 above the 40-week average, sell over 70 | UNPROVEN | -0.26% / 50% | +0.06% / 58% | 36 | FAILS |
+| Nifty 50: Buy when weekly RSI(2) is under 10 above the 40-week average, sell over 70 | UNPROVEN | -0.26% / 50% | +0.05% / 58% | 36 | FAILS |
 | Nifty 50: Buy the week India VIX reaches its top 10% of the past year, hold 4 weeks | UNPROVEN | -0.89% / 35% | +0.43% / 53% | 36 | UNPROVEN |
 | Nifty Bank: Hold only above the 40-week average (Faber's 10-month rule) | FAILS | -0.28% / 14% | -0.43% / 17% | 36 | FAILS |
 | Nifty Bank: Buy a 26-week high, sell a 13-week low (weekly breakout) | FAILS | -0.52% / 25% | -0.32% / 25% | 36 | FAILS |
-| Nifty Bank: Buy when weekly RSI(2) is under 10 above the 40-week average, sell over 70 | FAILS | -0.72% / 45% | -0.47% / 56% | 36 | FAILS |
-| Nifty Bank: Buy the week India VIX reaches its top 10% of the past year, hold 4 weeks | UNPROVEN | -1.15% / 37% | +0.07% / 53% | 36 | UNPROVEN |
+| Nifty Bank: Buy when weekly RSI(2) is under 10 above the 40-week average, sell over 70 | FAILS | -0.72% / 45% | -0.48% / 56% | 36 | FAILS |
+| Nifty Bank: Buy the week India VIX reaches its top 10% of the past year, hold 4 weeks | UNPROVEN | -1.15% / 37% | +0.06% / 53% | 36 | UNPROVEN |
 | Nifty Midcap 100: Hold only above the 40-week average (Faber's 10-month rule) | FAILS | -0.08% / 19% | -0.46% / 11% | 36 | FAILS |
-| Nifty Midcap 100: Buy a 26-week high, sell a 13-week low (weekly breakout) | FAILS | -0.36% / 25% | -0.47% / 14% | 36 | FAILS |
+| Nifty Midcap 100: Buy a 26-week high, sell a 13-week low (weekly breakout) | FAILS | -0.36% / 25% | -0.48% / 14% | 36 | FAILS |
 | Nifty Midcap 100: Buy when weekly RSI(2) is under 10 above the 40-week average, sell over 70 | FAILS | -0.77% / 37% | -0.26% / 44% | 36 | FAILS |
-| Nifty Midcap 100: Buy the week India VIX reaches its top 10% of the past year, hold 4 weeks | UNPROVEN | -1.30% / 33% | +0.29% / 42% | 36 | UNPROVEN |
+| Nifty Midcap 100: Buy the week India VIX reaches its top 10% of the past year, hold 4 weeks | UNPROVEN | -1.30% / 33% | +0.28% / 42% | 36 | UNPROVEN |
 
 Weekly candles from Dhan daily index history (close of each week's last session; the latest week may still be open). Research software, not advice.
