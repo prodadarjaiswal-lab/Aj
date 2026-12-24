@@ -34,8 +34,8 @@ Research software, not advice. Dhan daily history 2010-01-04 to 2026-12-23; out 
 | Nifty500 LowVol50 index beats the Nifty | **UNPROVEN** | n/a, t None | +0.16%, t 0.51, 54% | 18 |
 | Nifty500 Qlty50 index beats the Nifty | **FAILS** | n/a, t None | -0.22%, t -0.32, 40% | 18 |
 | Nifty500 Value 50 index beats the Nifty | **UNPROVEN** | n/a, t None | +0.40%, t 0.54, 58% | 18 |
-| Low risk, high return screen (calm half, best trailing Sharpe) | **UNPROVEN** | +0.99%, t 2.97 | +0.22%, t 0.43, 62% | 33 |
-| The calmest stocks beat the Nifty (low-volatility effect) | **FAILS** | +0.31%, t 1.72 | -0.11%, t -0.38, 44% | 33 |
+| Low risk, high return screen (calm half, best trailing Sharpe) | **UNPROVEN** | +1.03%, t 3.12 | +0.24%, t 0.47, 62% | 33 |
+| The calmest stocks beat the Nifty (low-volatility effect) | **FAILS** | +0.32%, t 1.69 | -0.11%, t -0.38, 47% | 33 |
 
 Worked = share of cases where the belief was right. Averages are per case, over the belief's horizon (1 month, 5 sessions for the lead and bounce beliefs, 6 months for the laggard belief).
 
