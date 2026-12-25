@@ -13,7 +13,9 @@
     "credit": 175.4,
     "max_loss": 1274.6
    },
-   "exit": null
+   "exit": "2026-12-24",
+   "exit_px": 25280.4,
+   "pnl": 165.1
   },
   {
    "k": "nifty_condor_tight",
@@ -27,39 +29,69 @@
     "credit": 26.0,
     "max_loss": 74.0
    },
+   "exit": "2026-12-24",
+   "exit_px": 25280.4,
+   "pnl": 15.7
+  },
+  {
+   "k": "nifty_condor",
+   "d": "2026-12-24",
+   "px": 25280.4,
+   "legs": {
+    "sc": 26200,
+    "sp": 24350,
+    "lc": 27200,
+    "lp": 23500,
+    "credit": 122.0,
+    "max_loss": 878.0
+   },
+   "exit": null
+  },
+  {
+   "k": "nifty_condor_tight",
+   "d": "2026-12-24",
+   "px": 25280.4,
+   "legs": {
+    "sc": 26200,
+    "sp": 24350,
+    "lc": 26300,
+    "lp": 24250,
+    "credit": 25.1,
+    "max_loss": 74.9
+   },
    "exit": null
   }
  ],
  "summary": {
   "nifty_condor": {
-   "closed": 0,
-   "won": 0,
-   "pts": 0,
+   "closed": 1,
+   "won": 1,
+   "pts": 165.1,
    "open": {
-    "d": "2026-11-25",
+    "d": "2026-12-24",
     "legs": {
-     "sc": 27150,
-     "sp": 24550,
-     "lc": 28600,
-     "lp": 23300,
-     "credit": 175.4,
-     "max_loss": 1274.6
+     "sc": 26200,
+     "sp": 24350,
+     "lc": 27200,
+     "lp": 23500,
+     "credit": 122.0,
+     "max_loss": 878.0
     }
    }
   },
   "nifty_condor_tight": {
-   "closed": 0,
-   "won": 0,
-   "pts": 0,
+   "closed": 1,
+   "won": 1,
+   "pts": 15.7,
    "open": {
-    "d": "2026-11-25",
+    "d": "2026-12-24",
     "legs": {
-     "sc": 27150,
-     "sp": 24550,
-     "lc": 27250,
-     "lp": 24450,
-     "credit": 26.0,
-     "max_loss": 74.0
+     "sc": 26200,
+     "sp": 24350,
+     "lc": 26300,
+     "lp": 24250,
+     "credit": 25.1,
+     "max_loss": 74.9
     }
    }
   }
