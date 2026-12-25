@@ -1,0 +1,5 @@
+journal.db
+.cache/
+__pycache__/
+.pytest_cache/
+mlruns/

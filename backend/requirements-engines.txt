@@ -1,0 +1,10 @@
+# Optional engines. Install what you want; GET /engines shows what the server can see.
+# CPU-only torch first keeps the download small:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch
+pyqlib==0.9.7             # microsoft/qlib
+finrl==0.3.7              # AI4Finance-Foundation/FinRL (only its env module is used)
+stable-baselines3==2.9.2
+gymnasium==1.4.0
+openbb==5.0.0             # OpenBB-finance/OpenBB data provider
+openbb-yfinance==2.1.0
+lean==1.0.234             # QuantConnect LEAN CLI; also needs Docker, `lean login` and `lean init`
